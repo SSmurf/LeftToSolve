@@ -24,6 +24,7 @@ for ID in "$@"; do
   if [ "$KIND" = statements ]; then BR="oma/statement-$ID"; MSG="statement: $ID"; else BR="oma/$ID"; MSG="proof: $ID"; fi
   if [ "$REPL" = 1 ]; then BR="oma/shorter-$ID"; fi
   ONMAIN=0; if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then ONMAIN=1; fi
+  if [ "$KIND" = proofs ] && ! gh api "repos/$UP/contents/statements/$ID.lean" >/dev/null 2>&1; then echo "$ID WAIT: its statement is not on upstream main yet"; continue; fi
   if [ "$ONMAIN" = 1 ] && [ "$REPL" = 0 ]; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
   if [ "$ONMAIN" = 0 ] && [ "$REPL" = 1 ]; then echo "$ID SKIP: $F is not on upstream main, nothing to replace"; continue; fi
   OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state all --json number,author,state,title \
@@ -61,5 +62,5 @@ Problem: https://lefttosolve.com/p/$ID
 $NOTE
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)")" && echo "$ID OK $URL" || echo "$ID FAIL: gh pr create"
-  sleep 4
+  sleep 1
 done
