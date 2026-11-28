@@ -1,0 +1,1 @@
+Shorter proof: replaces the merged proofs/oeis-a079279.lean (7974 against 10250 characters by tools/prooflen.py, 22% shorter).

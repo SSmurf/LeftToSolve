@@ -1,13 +1,15 @@
 #!/usr/bin/env bash
 # Open lefttosolve pull requests for files already checked in the cloud.
-# usage: bash batch.sh statements|proofs|proofs-any <id>...
+# usage: bash batch.sh statements|proofs|proofs-any|proofs-shorter <id>...
+# proofs-shorter: replaces a proof already merged on upstream main by a shorter one (edits the existing file).
 # proofs-any: like proofs, but does not skip when someone else has a pull request with the id in
 # its title (for problems whose only other pull requests are the merged statement and a rejected proof).
 # Reads <kind>/<id>.lean from SSmurf/LeftToSolve (thread branch), puts each on its own branch of the
 # fork SSmurf/open-math-agents (cut from upstream main) and opens one pull request per file.
 set -uo pipefail
 KIND="$1"; shift
-ANY=0; if [ "$KIND" = proofs-any ]; then KIND=proofs; ANY=1; fi
+ANY=0; REPL=0; if [ "$KIND" = proofs-any ]; then KIND=proofs; ANY=1; fi
+if [ "$KIND" = proofs-shorter ]; then KIND=proofs; ANY=1; REPL=1; fi
 SRC=SSmurf/LeftToSolve; REF=claude/project-thread-27ogg0
 UP=lefttosolve2/open-math-agents; FORK=SSmurf/open-math-agents
 case "$KIND" in statements|proofs) ;; *) echo "kind must be statements or proofs"; exit 2;; esac
@@ -20,7 +22,9 @@ SUMS="$(gh api -H "Accept: application/vnd.github.raw" "repos/$SRC/contents/subm
 for ID in "$@"; do
   F="$KIND/$ID.lean"
   if [ "$KIND" = statements ]; then BR="oma/statement-$ID"; MSG="statement: $ID"; else BR="oma/$ID"; MSG="proof: $ID"; fi
-  if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
+  ONMAIN=0; if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then ONMAIN=1; fi
+  if [ "$ONMAIN" = 1 ] && [ "$REPL" = 0 ]; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
+  if [ "$ONMAIN" = 0 ] && [ "$REPL" = 1 ]; then echo "$ID SKIP: $F is not on upstream main, nothing to replace"; continue; fi
   OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state all --json number,author,state,title \
     --jq '[.[] | select(.author.login != "SSmurf") | "#\(.number) \(.author.login) \(.state)"] | join(", ")' 2>/dev/null || true)"
   if [ -n "$OTHERS" ] && [ "$ANY" = 1 ]; then echo "$ID note: other pull requests: $OTHERS"; OTHERS=""; fi
@@ -36,7 +40,8 @@ for ID in "$@"; do
   # The fork may lag behind upstream main by a moment: sync and retry once.
   mkbranch "$BR" || { sleep 3; sync_fork; BASE_SHA="$(gh api "repos/$UP/git/ref/heads/main" --jq .object.sha)"; sleep 2; mkbranch "$BR"; } \
     || { echo "$ID FAIL: cannot create branch $BR"; continue; }
-  gh api -X PUT "repos/$FORK/contents/$F" -f message="$MSG" -f branch="$BR" -f content="$B64" >/dev/null \
+  SHAARG=(); if [ "$REPL" = 1 ]; then OLD="$(gh api "repos/$FORK/contents/$F?ref=$BR" --jq .sha)" || { echo "$ID FAIL: cannot read the merged file on $BR"; continue; }; SHAARG=(-f sha="$OLD"); MSG="shorter proof: $ID"; fi
+  gh api -X PUT "repos/$FORK/contents/$F" -f message="$MSG" -f branch="$BR" -f content="$B64" "${SHAARG[@]}" >/dev/null \
     || { echo "$ID FAIL: cannot write $F on $BR"; continue; }
   NUM="${ID#oeis-a}"
   if [ "$KIND" = statements ]; then
