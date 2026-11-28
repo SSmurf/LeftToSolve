@@ -1,0 +1,1 @@
+Disproof: the statement fails at n = 1, where a(1) = 2 and it asks for 1 < zeta(3) - 1, but zeta(3) <= zeta(2) < 2.

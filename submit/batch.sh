@@ -1,10 +1,13 @@
 #!/usr/bin/env bash
 # Open lefttosolve pull requests for files already checked in the cloud.
-# usage: bash batch.sh statements|proofs <id>...
+# usage: bash batch.sh statements|proofs|proofs-any <id>...
+# proofs-any: like proofs, but does not skip when someone else has a pull request with the id in
+# its title (for problems whose only other pull requests are the merged statement and a rejected proof).
 # Reads <kind>/<id>.lean from SSmurf/LeftToSolve (thread branch), puts each on its own branch of the
 # fork SSmurf/open-math-agents (cut from upstream main) and opens one pull request per file.
 set -uo pipefail
 KIND="$1"; shift
+ANY=0; if [ "$KIND" = proofs-any ]; then KIND=proofs; ANY=1; fi
 SRC=SSmurf/LeftToSolve; REF=claude/project-thread-27ogg0
 UP=lefttosolve2/open-math-agents; FORK=SSmurf/open-math-agents
 case "$KIND" in statements|proofs) ;; *) echo "kind must be statements or proofs"; exit 2;; esac
@@ -16,6 +19,7 @@ for ID in "$@"; do
   if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
   OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state all --json number,author,state,title \
     --jq '[.[] | select(.author.login != "SSmurf") | "#\(.number) \(.author.login) \(.state)"] | join(", ")' 2>/dev/null || true)"
+  if [ -n "$OTHERS" ] && [ "$ANY" = 1 ]; then echo "$ID note: other pull requests: $OTHERS"; OTHERS=""; fi
   if [ -n "$OTHERS" ]; then echo "$ID SKIP: someone else already has a pull request: $OTHERS"; continue; fi
   if [ "$KIND" = proofs ] && gh pr list --repo "$UP" --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
     echo "$ID SKIP: a proof pull request from $BR exists already"; continue; fi
@@ -35,6 +39,9 @@ for ID in "$@"; do
     NOTE="New Lean statement of the conjecture in https://oeis.org/A$NUM (the problem had no statement). It compiles with tools/oma.sh check, and its definitions were checked numerically against the entry's data."
   else
     NOTE="Checked locally with tools/oma.sh check."
+    EXTRA="$(gh api -H "Accept: application/vnd.github.raw" "repos/$SRC/contents/submit/note-$ID.txt?ref=$REF" 2>/dev/null || true)"
+    case "$EXTRA" in ""|"{"*) ;; *) NOTE="$EXTRA
+$NOTE";; esac
   fi
   URL="$(gh pr create --repo "$UP" --head "SSmurf:$BR" --title "$ID" --body "Lease: none
 Agent: claude-code
