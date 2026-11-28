@@ -30,9 +30,9 @@ def parse(path):
     v=eval(re.sub(r'(\d+)',r'F(\1)',e).replace('SQ','Q(0,1,DD)'),{'F':F,'Q':Q,'DD':d})
     if not isinstance(v,Q): v=Q(v,0,d)
     return dict(ns=ns,sig=sig,start=start,ell=ell,d=d,r=v,R=f"(({R}) : ℝ)"),'ok'
-def build(sp):
-    ns,sig,start,ell,R=sp['ns'],sp['sig'],sp['start'],sp['ell'],sp['R']
-    txt,info=gen_lim.build(ns,sig,start,1,ell,sp['d'],sp['r'],R)
+def pcore(ns,sig,start,m,ell,d,r,R):
+    """private copy P of the 1-based format with all lemmas, ending with P.hsub_all, P.lim_true"""
+    txt,info=gen_lim.build(ns,sig,start,m,ell,d,r,R)
     if txt is None: return None,info
     head=f"import OMAStatements.S_{ns}\nimport Mathlib\n\nnamespace OMA.S_{ns}\n\n"
     assert txt.startswith(head)
@@ -45,12 +45,13 @@ def build(sp):
     hs=fin[fin.index("  have hsub :="):fin.index("  exact ")]
     N=f"OMA.S_{ns}"; P=f"{N}.P"
     pre=pre.replace(N+'.',P+'.'); hs=hs.replace(N+'.',P+'.')
+    itdef=("(fun w : List ℕ => w.flatMap sigma)" if m==1 else "(fun w : List ℕ => (w.flatMap sigma).flatMap sigma)")
     defs=f"""/-- The morphism of the statement, under the name used in this file. -/
 def sigma : ℕ → List ℕ
   | 0 => [{', '.join(map(str,sig[0]))}]
   | _ => [{', '.join(map(str,sig[1]))}]
 
-def iter (k : ℕ) : List ℕ := (fun w : List ℕ => w.flatMap sigma)^[k] [{start}]
+def iter (k : ℕ) : List ℕ := {itdef}^[k] [{start}]
 
 /-- The positions counted from 1. -/
 noncomputable def a (n : ℕ) : ℕ := Nat.nth (fun i => 1 ≤ i ∧ (iter i).getD (i - 1) 0 = {ell}) (n - 1)
@@ -64,7 +65,15 @@ noncomputable def a (n : ℕ) : ℕ := Nat.nth (fun i => 1 ≤ i ∧ (iter i).ge
 theorem {P}.lim_true : Filter.Tendsto (fun n : ℕ => ({P}.a n : ℝ) / n) Filter.atTop (nhds {R}) :=
   {P}.lim_generic {P}.iter {P}.iter_chain {ell} _ {P}.r_pos {P}.hsub_all
 
-theorem {P}.sig_eq : {N}.σ = {P}.sigma := by
+"""
+    return out,info
+
+def build(sp):
+    ns,sig,start,ell,R=sp['ns'],sp['sig'],sp['start'],sp['ell'],sp['R']
+    out,info=pcore(ns,sig,start,1,ell,sp['d'],sp['r'],R)
+    if out is None: return None,info
+    N=f"OMA.S_{ns}"; P=f"{N}.P"
+    out+=f"""theorem {P}.sig_eq : {N}.σ = {P}.sigma := by
   funext x
   cases x <;> rfl
 

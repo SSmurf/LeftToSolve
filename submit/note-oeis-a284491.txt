@@ -1,0 +1,1 @@
+Disproof: the limit exists but equals (((3/2) + (1/2) * Real.sqrt 3)) = 2.366025..., not the stated (7 + sqrt 13) / 6 = 1.767592...; the file proves the true limit and uses uniqueness of limits.

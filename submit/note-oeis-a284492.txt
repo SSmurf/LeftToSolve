@@ -1,0 +1,1 @@
+Disproof: the limit exists but equals (((0) + (1) * Real.sqrt 3)) = 1.732051..., not the stated (1 + sqrt 13) / 2 = 2.302776...; the file proves the true limit and uses uniqueness of limits.
