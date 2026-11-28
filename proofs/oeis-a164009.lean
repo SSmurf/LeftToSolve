@@ -56,7 +56,7 @@ theorem key (n i : ℕ) (hn : 12 < n) (hi : i ≤ 8) : lowerDiv (n * (n + i)) = 
   have ht : t ≤ 5 := by omega
   interval_cases s <;> interval_cases t <;> omega
 
-theorem main' : ∀ n : ℕ, 12 < n → a n = n * (n + 8) := by
+theorem conj : ∀ n : ℕ, 12 < n → a n = n * (n + 8) := by
   intro n hn
   have hn0 : 0 < n := by omega
   have hset : (Finset.range (n * (n + 8))).filter (fun j => lowerDiv j = n) =
@@ -88,4 +88,4 @@ theorem main' : ∀ n : ℕ, 12 < n → a n = n * (n + 8) := by
 end OMA.S_oeis_a164009
 
 theorem OMA.solution : type_of% @OMA.S_oeis_a164009.main :=
-  OMA.S_oeis_a164009.main'
+  OMA.S_oeis_a164009.conj
