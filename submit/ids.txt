@@ -62,3 +62,7 @@ oeis-a287723
 oeis-a287724
 oeis-a287726
 oeis-a287727
+oeis-a285126
+oeis-a285127
+oeis-a285129
+oeis-a285130

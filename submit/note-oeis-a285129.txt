@@ -1,0 +1,1 @@
+Disproof: for every r whose decimal expansion begins 1.3903, the inequality fails at n = 2 (a(2) = 4).
