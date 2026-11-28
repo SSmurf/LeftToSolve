@@ -38,3 +38,5 @@ class Q:
     def __float__(s): return float(s.a)+float(s.b)*math.sqrt(s.d)
     def __repr__(s): return f"({s.a}+{s.b}√{s.d})"
     def __hash__(s): return hash((s.a,s.b,s.d))
+def _rtruediv(s,o): return s._c(o)/s
+Q.__rtruediv__=_rtruediv

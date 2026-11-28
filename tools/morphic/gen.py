@@ -123,9 +123,12 @@ def {Wd} (i : ℕ) : ℕ := ((fib i).flatMap phi).getD (i - 1) 0
         'A287727':'(15 - Real.sqrt 5) / 10'}
     RL.update(globals().get('RL_EXTRA',{}))
     RL.update({'A284535':'Real.sqrt 3','A284589':'(3 + Real.sqrt 3) / 2','A285597':'(5 + Real.sqrt 17) / 2','A285600':'(5 + Real.sqrt 17) / 2'})
-    Rp=f"({RL[ID]})"
-    C1=SQn(c1); C2=SQn(c2) if c2.b==0 else (RL[ID] if c2==r else SQn(c2))
-    assert c1.b==0
+    if 'rlean' in sp:
+        Rp=f"({sp['rlean']})"; C1=sp['c1lean']; C2=sp['c2lean']
+    else:
+        Rp=f"({RL[ID]})"
+        C1=SQn(c1); C2=SQn(c2) if c2.b==0 else (RL[ID] if c2==r else SQn(c2))
+        assert c1.b==0
     a8=", ".join(str(x) for x in sp['a8'])
     if sp.get('mode')=='limit':
         title=title.replace(' stays near n * r','').replace('the n-th','a(n)/n -> r for the n-th')
@@ -513,6 +516,24 @@ def meta(sp):
 * The entry's comment does not give the range of n; `main` takes every n >= 1, the range of the
   sequence (offset 1)."""
 
+def run_auto(ids):
+    import auto
+    done=[]
+    for id_ in ids:
+        sp,why=auto.build('oeis-'+id_)
+        if sp is None: print(id_,'SKIP',why); continue
+        res=analyze(sp)
+        if not res['ok'] or not res['holds']: print(id_,'NOT HOLDS'); continue
+        meta(sp)
+        st,stm=statement(sp)
+        n=sp['id'].lower()
+        open(f'/tmp/claude-0/work/open-math-agents/statements/oeis-{n}.lean','w').write(st)
+        open(f'/tmp/claude-0/work/open-math-agents/proofs/oeis-{n}.lean','w').write(proof(sp,res,stm))
+        done.append(n)
+    print('written',len(done))
+
+if __name__=='__main__' and len(sys.argv)>1 and sys.argv[1]=='auto':
+    run_auto(sys.argv[2:]); sys.exit()
 if __name__=='__main__':
     want=sys.argv[1:]
     from specs import LIMSPECS
