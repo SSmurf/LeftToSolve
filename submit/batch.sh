@@ -21,9 +21,9 @@ for ID in "$@"; do
     --jq '[.[] | select(.author.login != "SSmurf") | "#\(.number) \(.author.login) \(.state)"] | join(", ")' 2>/dev/null || true)"
   if [ -n "$OTHERS" ] && [ "$ANY" = 1 ]; then echo "$ID note: other pull requests: $OTHERS"; OTHERS=""; fi
   if [ -n "$OTHERS" ]; then echo "$ID SKIP: someone else already has a pull request: $OTHERS"; continue; fi
-  if [ "$KIND" = proofs ] && gh pr list --repo "$UP" --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
+  if [ "$KIND" = proofs ] && gh pr list --repo "$UP" --author SSmurf --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
     echo "$ID SKIP: a proof pull request from $BR exists already"; continue; fi
-  if [ "$KIND" = statements ] && gh pr list --repo "$UP" --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
+  if [ "$KIND" = statements ] && gh pr list --repo "$UP" --author SSmurf --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
     echo "$ID SKIP: a statement pull request from $BR exists already"; continue; fi
   B64="$(gh api "repos/$SRC/contents/$F?ref=$REF" --jq .content | tr -d '\n')" || { echo "$ID FAIL: cannot read $F"; continue; }
   GOT="$(printf '%s' "$B64" | base64 -d | sha256sum | cut -d' ' -f1)"
