@@ -121,9 +121,10 @@ def {Wd} (i : ℕ) : ℕ := ((fib i).flatMap phi).getD (i - 1) 0
         'A285210':'1 + Real.sqrt 3','A285342':'2 + Real.sqrt 2','A285420':'(1 + Real.sqrt 3) / 2',
         'A285423':'(1 + Real.sqrt 3) / 2','A287676':'4 - Real.sqrt 5','A287724':'4 - Real.sqrt 5',
         'A287727':'(15 - Real.sqrt 5) / 10'}
+    RL.update(globals().get('RL_EXTRA',{}))
     Rp=f"({RL[ID]})"
-    C1=SQn(c1); C2=SQn(c2) if c2.b==0 else RL[ID]
-    assert c1.b==0 and (c2.b==0 or c2==r)
+    C1=SQn(c1); C2=SQn(c2) if c2.b==0 else (RL[ID] if c2==r else SQn(c2))
+    assert c1.b==0
     a8=", ".join(str(x) for x in sp['a8'])
     return f"""import Mathlib
 

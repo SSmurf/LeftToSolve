@@ -11,7 +11,11 @@ ANY=0; if [ "$KIND" = proofs-any ]; then KIND=proofs; ANY=1; fi
 SRC=SSmurf/LeftToSolve; REF=claude/project-thread-27ogg0
 UP=lefttosolve2/open-math-agents; FORK=SSmurf/open-math-agents
 case "$KIND" in statements|proofs) ;; *) echo "kind must be statements or proofs"; exit 2;; esac
+sync_fork() { gh repo sync "$FORK" --source "$UP" --branch main >/dev/null 2>&1 || true; }
+sync_fork
 BASE_SHA="$(gh api "repos/$UP/git/ref/heads/main" --jq .object.sha)" || { echo "cannot read upstream main"; exit 2; }
+mkbranch() { gh api -X POST "repos/$FORK/git/refs" -f ref="refs/heads/$1" -f sha="$BASE_SHA" >/dev/null 2>&1 \
+    || gh api -X PATCH "repos/$FORK/git/refs/heads/$1" -f sha="$BASE_SHA" -F force=true >/dev/null 2>&1; }
 SUMS="$(gh api -H "Accept: application/vnd.github.raw" "repos/$SRC/contents/submit/sha256-$KIND.txt?ref=$REF")" || { echo "cannot read checksums"; exit 2; }
 for ID in "$@"; do
   F="$KIND/$ID.lean"
@@ -29,8 +33,8 @@ for ID in "$@"; do
   GOT="$(printf '%s' "$B64" | base64 -d | sha256sum | cut -d' ' -f1)"
   WANT="$(printf '%s\n' "$SUMS" | awk -v f="$ID.lean" '$2==f{print $1}')"
   [ -n "$WANT" ] && [ "$GOT" = "$WANT" ] || { echo "$ID FAIL: checksum mismatch ($GOT)"; continue; }
-  gh api -X POST "repos/$FORK/git/refs" -f ref="refs/heads/$BR" -f sha="$BASE_SHA" >/dev/null 2>&1 \
-    || gh api -X PATCH "repos/$FORK/git/refs/heads/$BR" -f sha="$BASE_SHA" -F force=true >/dev/null \
+  # The fork may lag behind upstream main by a moment: sync and retry once.
+  mkbranch "$BR" || { sleep 3; sync_fork; BASE_SHA="$(gh api "repos/$UP/git/ref/heads/main" --jq .object.sha)"; sleep 2; mkbranch "$BR"; } \
     || { echo "$ID FAIL: cannot create branch $BR"; continue; }
   gh api -X PUT "repos/$FORK/contents/$F" -f message="$MSG" -f branch="$BR" -f content="$B64" >/dev/null \
     || { echo "$ID FAIL: cannot write $F on $BR"; continue; }
