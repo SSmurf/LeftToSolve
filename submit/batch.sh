@@ -2,8 +2,8 @@
 # Open lefttosolve pull requests for files already checked in the cloud.
 # usage: bash batch.sh statements|proofs|proofs-any|proofs-shorter <id>...
 # proofs-shorter: replaces a proof already merged on upstream main by a shorter one (edits the existing file).
-# proofs-any: like proofs, but does not skip when someone else has a pull request with the id in
-# its title (for problems whose only other pull requests are the merged statement and a rejected proof).
+# proofs-any: same as proofs (kept for old command lines). A proof is sent even when someone else has a
+# pull request with the id in its title; those are printed as a note. Statements are skipped in that case.
 # Reads <kind>/<id>.lean from SSmurf/LeftToSolve (thread branch), puts each on its own branch of the
 # fork SSmurf/open-math-agents (cut from upstream main) and opens one pull request per file.
 set -uo pipefail
@@ -29,7 +29,7 @@ for ID in "$@"; do
   if [ "$ONMAIN" = 0 ] && [ "$REPL" = 1 ]; then echo "$ID SKIP: $F is not on upstream main, nothing to replace"; continue; fi
   OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state all --json number,author,state,title \
     --jq '[.[] | select(.author.login != "SSmurf") | "#\(.number) \(.author.login) \(.state)"] | join(", ")' 2>/dev/null || true)"
-  if [ -n "$OTHERS" ] && [ "$ANY" = 1 ]; then echo "$ID note: other pull requests: $OTHERS"; OTHERS=""; fi
+  if [ -n "$OTHERS" ] && [ "$KIND" = proofs ]; then echo "$ID note: other pull requests: $OTHERS"; OTHERS=""; fi
   if [ -n "$OTHERS" ]; then echo "$ID SKIP: someone else already has a pull request: $OTHERS"; continue; fi
   if [ "$KIND" = proofs ] && gh pr list --repo "$UP" --author SSmurf --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
     echo "$ID SKIP: a proof pull request from $BR exists already"; continue; fi
