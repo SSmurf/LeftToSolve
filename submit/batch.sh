@@ -22,6 +22,7 @@ SUMS="$(gh api -H "Accept: application/vnd.github.raw" "repos/$SRC/contents/subm
 for ID in "$@"; do
   F="$KIND/$ID.lean"
   if [ "$KIND" = statements ]; then BR="oma/statement-$ID"; MSG="statement: $ID"; else BR="oma/$ID"; MSG="proof: $ID"; fi
+  if [ "$REPL" = 1 ]; then BR="oma/shorter-$ID"; fi
   ONMAIN=0; if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then ONMAIN=1; fi
   if [ "$ONMAIN" = 1 ] && [ "$REPL" = 0 ]; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
   if [ "$ONMAIN" = 0 ] && [ "$REPL" = 1 ]; then echo "$ID SKIP: $F is not on upstream main, nothing to replace"; continue; fi
