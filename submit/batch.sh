@@ -27,8 +27,11 @@ for ID in "$@"; do
   if [ "$KIND" = proofs ] && ! gh api "repos/$UP/contents/statements/$ID.lean" >/dev/null 2>&1; then echo "$ID WAIT: its statement is not on upstream main yet"; continue; fi
   if [ "$ONMAIN" = 1 ] && [ "$REPL" = 0 ]; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
   if [ "$ONMAIN" = 0 ] && [ "$REPL" = 1 ]; then echo "$ID SKIP: $F is not on upstream main, nothing to replace"; continue; fi
-  OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state all --json number,author,state,title \
+  OTHERS=""
+  if [ "$KIND" = statements ]; then
+    OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state all --json number,author,state,title \
     --jq '[.[] | select(.author.login != "SSmurf") | "#\(.number) \(.author.login) \(.state)"] | join(", ")' 2>/dev/null || true)"
+  fi
   if [ -n "$OTHERS" ] && [ "$KIND" = proofs ]; then echo "$ID note: other pull requests: $OTHERS"; OTHERS=""; fi
   if [ -n "$OTHERS" ]; then echo "$ID SKIP: someone else already has a pull request: $OTHERS"; continue; fi
   if [ "$KIND" = proofs ] && gh pr list --repo "$UP" --author SSmurf --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
