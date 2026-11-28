@@ -1,0 +1,1 @@
+Disproof: the entry's bounds fail at n = 2, where a(2) = 8 and 2*sqrt(2) - 8 < -4.

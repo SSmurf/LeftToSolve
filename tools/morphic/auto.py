@@ -46,12 +46,15 @@ def build(id_):
     mm=re.match(r'Positions of ([01]) in (A\d{6})',name)
     if not mm: return None,'name '+name
     ell=int(mm.group(1)); Wd=mm.group(2)
-    conjs=[c for c in field(s,'C') if 'n*r' in c and 'onjecture' in c]
+    conjs=[c for c in field(s,'C') if re.search(r'n\*(r|s|sqrt\(\d+\))\s*-\s*a\(n\)',c) and 'onjecture' in c]
     if not conjs: return None,'no bound conj'
     conj=conjs[0]
-    mc=re.search(r'Conjecture:\s*(.+?)\s*<\s*n\*r\s*-\s*a\(n\)\s*<\s*(.+?)(?:\s+for n\s*>=\s*1)?,\s*where r = (.+?)\.?\s*$',conj)
-    if not mc: return None,'conj form: '+conj
-    c1t,c2t,rt=mc.group(1),mc.group(2),mc.group(3)
+    mc=re.search(r'Conjecture:\s*(.+?)\s*<\s*n\*[rs]\s*-\s*a\(n\)\s*<\s*(.+?)(?:\s+for n\s*>=\s*1)?,\s*where [rs] = (.+?)\.*\s*$',conj)
+    if mc: c1t,c2t,rt=mc.group(1),mc.group(2),mc.group(3)
+    else:
+        mc=re.fullmatch(r'Conjecture:\s*(.+?)\s*<\s*n\*(sqrt\(\d+\))\s*-\s*a\(n\)\s*<\s*(.+?)\s+for n\s*>=\s*1\.',conj)
+        if not mc: return None,'conj form: '+conj
+        c1t,c2t,rt=mc.group(1),mc.group(3),mc.group(2)
     if 'for n' in c2t: c2t=c2t.split('for n')[0].strip()
     pr=parse_r(rt)
     if not pr: return None,'r form: '+rt
