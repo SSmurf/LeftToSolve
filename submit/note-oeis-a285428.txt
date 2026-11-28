@@ -1,0 +1,1 @@
+Disproof: the limit exists but equals ((5/4) + (1/4) * Real.sqrt 17) = 2.280776..., not the conjectured (61 - sqrt(3))/26 = 2.279537...; the file proves the true limit and uses uniqueness of limits.

@@ -1,0 +1,1 @@
+Disproof: the limit exists but equals ((3/4) + (1/4) * Real.sqrt 17) = 1.780776..., not the conjectured (82 + sqrt(3))/47 = 1.781533...; the file proves the true limit and uses uniqueness of limits.
