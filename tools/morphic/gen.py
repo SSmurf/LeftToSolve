@@ -122,10 +122,28 @@ def {Wd} (i : ℕ) : ℕ := ((fib i).flatMap phi).getD (i - 1) 0
         'A285423':'(1 + Real.sqrt 3) / 2','A287676':'4 - Real.sqrt 5','A287724':'4 - Real.sqrt 5',
         'A287727':'(15 - Real.sqrt 5) / 10'}
     RL.update(globals().get('RL_EXTRA',{}))
+    RL.update({'A284535':'Real.sqrt 3','A284589':'(3 + Real.sqrt 3) / 2','A285597':'(5 + Real.sqrt 17) / 2','A285600':'(5 + Real.sqrt 17) / 2'})
     Rp=f"({RL[ID]})"
     C1=SQn(c1); C2=SQn(c2) if c2.b==0 else (RL[ID] if c2==r else SQn(c2))
     assert c1.b==0
     a8=", ".join(str(x) for x in sp['a8'])
+    if sp.get('mode')=='limit':
+        title=title.replace(' stays near n * r','').replace('the n-th','a(n)/n -> r for the n-th')
+        mainnote=f"""* `main` states that a(n)/n converges to {rtxt} in the reals (`Filter.Tendsto` along
+  `Filter.atTop`). The term at n = 0 (a division by zero, which is 0 in Lean) plays no role in the
+  limit."""
+        maindecl=f"""/-- Kimberling's conjecture: a(n)/n tends to r. -/
+theorem main :
+    Filter.Tendsto (fun n : ℕ => (a n : ℝ) / n) Filter.atTop (nhds {Rp}) := by
+  sorry"""
+    else:
+        mainnote=f"""* `main` states both strict inequalities in the reals, with `Real.sqrt`, for every n >= 1, with
+  r = {rtxt} as in the entry."""
+        maindecl=f"""/-- Kimberling's conjecture. -/
+theorem main : ∀ n : ℕ, 1 ≤ n →
+    {C1} < (n : ℝ) * {Rp} - a n ∧
+      (n : ℝ) * {Rp} - a n < {C2} := by
+  sorry"""
     return f"""import Mathlib
 
 /-!
@@ -143,8 +161,7 @@ Formalization notes:
 * `a n` is the n-th (n >= 1) position i >= 1 with {Wd}(i) = {ell}, counted from 1 as in the
   entry: `Nat.nth` of that set of positions at index n - 1. The first terms are
   a(1..8) = {a8}, the entry's data.
-* `main` states both strict inequalities in the reals, with `Real.sqrt`, for every n >= 1, with
-  r = {rtxt} as in the entry.{sp.get('extra','')}
+{mainnote}{sp.get('extra','')}
 -/
 
 namespace OMA.S_oeis_{n}
@@ -153,11 +170,7 @@ namespace OMA.S_oeis_{n}
 /-- {ID}(n) for n >= 1: the position of the n-th {ell} in {Wd}. -/
 noncomputable def a (n : ℕ) : ℕ := Nat.nth (fun i => 1 ≤ i ∧ {Wd} i = {ell}) (n - 1)
 
-/-- Kimberling's conjecture. -/
-theorem main : ∀ n : ℕ, 1 ≤ n →
-    {C1} < (n : ℝ) * {Rp} - a n ∧
-      (n : ℝ) * {Rp} - a n < {C2} := by
-  sorry
+{maindecl}
 
 end OMA.S_oeis_{n}
 """, (C1,C2,Rp)
@@ -379,6 +392,39 @@ theorem bound (k : ℕ) : Bnd BO {PT} {QT} (w k) :=
 
 """)
     BT=f"B{nm[T]}"
+    LIMIT = sp.get('mode')=='limit'
+    LIMPROOF=""
+    if LIMIT:
+        L_,la,H_,ha=res['range']
+        CC=int(math.ceil(max(abs(float(L_)),abs(float(H_)))))+1
+        C1=f"-{CC}"; C2=f"{CC}"
+        LIMPROOF=f"""
+theorem conjecture :
+    Filter.Tendsto (fun n : ℕ => (a n : ℝ) / n) Filter.atTop (nhds {Rp}) := by
+  have h1 : Filter.Tendsto (fun n : ℕ => {Rp} - ({CC} : ℝ) / (n : ℝ)) Filter.atTop (nhds {Rp}) := by
+    have := (tendsto_const_div_atTop_nhds_zero_nat ({CC} : ℝ)).const_sub {Rp}
+    simpa using this
+  have h2 : Filter.Tendsto (fun n : ℕ => {Rp} + ({CC} : ℝ) / (n : ℝ)) Filter.atTop (nhds {Rp}) := by
+    have := (tendsto_const_div_atTop_nhds_zero_nat ({CC} : ℝ)).const_add {Rp}
+    simpa using this
+  refine tendsto_of_tendsto_of_tendsto_of_le_of_le' h1 h2 ?_ ?_
+  · filter_upwards [Filter.eventually_ge_atTop 1] with n hn
+    have hn' : (0 : ℝ) < n := by exact_mod_cast hn
+    have hb := (bounds n hn).2
+    rw [le_div_iff₀ hn']
+    have e : ({Rp} - ({CC} : ℝ) / (n : ℝ)) * n = {Rp} * n - {CC} := by
+      field_simp
+    rw [e]
+    linarith
+  · filter_upwards [Filter.eventually_ge_atTop 1] with n hn
+    have hn' : (0 : ℝ) < n := by exact_mod_cast hn
+    have hb := (bounds n hn).1
+    rw [div_le_iff₀ hn']
+    have e : ({Rp} + ({CC} : ℝ) / (n : ℝ)) * n = {Rp} * n + {CC} := by
+      field_simp
+    rw [e]
+    linarith
+"""
     LO=F(math.floor(min(float(ex[((T,x),'lo')]) for x in (0,1)))-1)
     R=LQ(r)
     if ell==0:
@@ -407,7 +453,7 @@ theorem w_low (K L : ℕ) (hL : L < (w K).length) :
   rw [hW] at hb
   linarith
 
-theorem conjecture : ∀ n : ℕ, 1 ≤ n →
+theorem {'bounds' if LIMIT else 'conjecture'} : ∀ n : ℕ, 1 ≤ n →
     {C1} < (n : ℝ) * {Rp} - a n ∧ (n : ℝ) * {Rp} - a n < {C2} := by
   intro n hn
   have hinf := chain_inf w w_chain {ell} _ _ r_pos w_low
@@ -429,7 +475,7 @@ theorem conjecture : ∀ n : ℕ, 1 ≤ n →
   rw [han', hn']
   push_cast
   constructor <;> nlinarith
-
+{LIMPROOF}
 end OMA.S_oeis_{n}
 
 theorem OMA.solution : type_of% @OMA.S_oeis_{n}.main :=
@@ -453,6 +499,8 @@ def meta(sp):
     sp['w8']=wd[:8]
     mm=re.search(r'where r = (.*?)\.?$',conj)
     sp['rtxt']=mm.group(1).strip() if mm else '?'
+    if sp.get('mode')=='limit':
+        mm=re.search(r'a\(n\)/n -> (.*?)\.?$',conj); sp['rtxt']=mm.group(1).strip()
     if sp['id']=='A285423':
         sp['rtxt']='(1 + sqrt(3))/2'
         sp['extra']="""
@@ -467,7 +515,8 @@ def meta(sp):
 
 if __name__=='__main__':
     want=sys.argv[1:]
-    for sp in SPECS:
+    from specs import LIMSPECS
+    for sp in SPECS+LIMSPECS:
         if want and sp['id'] not in want: continue
         res=analyze(sp)
         if not res['ok'] or not res['holds']:
