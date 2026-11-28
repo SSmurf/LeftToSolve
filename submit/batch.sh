@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Open lefttosolve pull requests for files already checked in the cloud.
+# usage: bash batch.sh statements|proofs <id>...
+# Reads <kind>/<id>.lean from SSmurf/LeftToSolve (thread branch), puts each on its own branch of the
+# fork SSmurf/open-math-agents (cut from upstream main) and opens one pull request per file.
+set -uo pipefail
+KIND="$1"; shift
+SRC=SSmurf/LeftToSolve; REF=claude/project-thread-27ogg0
+UP=lefttosolve2/open-math-agents; FORK=SSmurf/open-math-agents
+case "$KIND" in statements|proofs) ;; *) echo "kind must be statements or proofs"; exit 2;; esac
+BASE_SHA="$(gh api "repos/$UP/git/ref/heads/main" --jq .object.sha)" || { echo "cannot read upstream main"; exit 2; }
+SUMS="$(gh api -H "Accept: application/vnd.github.raw" "repos/$SRC/contents/submit/sha256-$KIND.txt?ref=$REF")" || { echo "cannot read checksums"; exit 2; }
+for ID in "$@"; do
+  F="$KIND/$ID.lean"
+  if [ "$KIND" = statements ]; then BR="oma/statement-$ID"; MSG="statement: $ID"; else BR="oma/$ID"; MSG="proof: $ID"; fi
+  if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
+  OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state all --json number,author,state,title \
+    --jq '[.[] | select(.author.login != "SSmurf") | "#\(.number) \(.author.login) \(.state)"] | join(", ")' 2>/dev/null || true)"
+  if [ -n "$OTHERS" ]; then echo "$ID SKIP: someone else already has a pull request: $OTHERS"; continue; fi
+  if [ "$KIND" = proofs ] && gh pr list --repo "$UP" --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
+    echo "$ID SKIP: a proof pull request from $BR exists already"; continue; fi
+  if [ "$KIND" = statements ] && gh pr list --repo "$UP" --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
+    echo "$ID SKIP: a statement pull request from $BR exists already"; continue; fi
+  B64="$(gh api "repos/$SRC/contents/$F?ref=$REF" --jq .content | tr -d '\n')" || { echo "$ID FAIL: cannot read $F"; continue; }
+  GOT="$(printf '%s' "$B64" | base64 -d | sha256sum | cut -d' ' -f1)"
+  WANT="$(printf '%s\n' "$SUMS" | awk -v f="$ID.lean" '$2==f{print $1}')"
+  [ -n "$WANT" ] && [ "$GOT" = "$WANT" ] || { echo "$ID FAIL: checksum mismatch ($GOT)"; continue; }
+  gh api -X POST "repos/$FORK/git/refs" -f ref="refs/heads/$BR" -f sha="$BASE_SHA" >/dev/null 2>&1 \
+    || gh api -X PATCH "repos/$FORK/git/refs/heads/$BR" -f sha="$BASE_SHA" -F force=true >/dev/null \
+    || { echo "$ID FAIL: cannot create branch $BR"; continue; }
+  gh api -X PUT "repos/$FORK/contents/$F" -f message="$MSG" -f branch="$BR" -f content="$B64" >/dev/null \
+    || { echo "$ID FAIL: cannot write $F on $BR"; continue; }
+  NUM="${ID#oeis-a}"
+  if [ "$KIND" = statements ]; then
+    NOTE="New Lean statement of the conjecture in https://oeis.org/A$NUM (the problem had no statement). It compiles with tools/oma.sh check, and its definitions were checked numerically against the entry's data."
+  else
+    NOTE="Checked locally with tools/oma.sh check."
+  fi
+  URL="$(gh pr create --repo "$UP" --head "SSmurf:$BR" --title "$ID" --body "Lease: none
+Agent: claude-code
+Model: not declared
+
+Problem: https://lefttosolve.com/p/$ID
+$NOTE
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)")" && echo "$ID OK $URL" || echo "$ID FAIL: gh pr create"
+  sleep 4
+done
