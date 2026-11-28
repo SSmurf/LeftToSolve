@@ -14,9 +14,11 @@ c=G.index("theorem flatMap_ne"); d=G.index("theorem chain_map")
 CHAIN=G[a:b]+G[c:d]
 
 def disproof(sp):
-    ID=sp['id']; n=ID.lower(); ell=sp['ell']; dd=sp['d']; N,A=CE[ID]; m=A-1
+    ID=sp['id']; n=ID.lower(); ell=sp['ell']; dd=sp['d']; N,A=sp.get('ce') or CE[ID]; m=A-1
     sig=sp['sig']; k=sp['kind']
-    s=math.isqrt(dd*10**18)
+    s=math.isqrt(F(dd).numerator*10**18//F(dd).denominator)
+    SQ=gen.sqname(dd)
+    NORM='norm_num' if ID in CE else 'push_cast'
     # find K with w K long enough
     if k=='fix':
         ws=[[sp['start']]]
@@ -81,13 +83,13 @@ theorem a_val (K m n : ℕ) (hm : m < (w K).length) (h1 : ((w K).take m).count {
   exact h3
 
 /-- The counterexample: a({N}) = {A}. -/
-theorem a_ce : a {N} = {A} := a_val {K} {m} {N} (by decide) (by decide) (by decide)
+theorem a_ce : a {N} = {A} := a_val {K} {m} {N} (by decide +kernel) (by decide +kernel) (by decide +kernel)
 
-theorem s_lo : ({s} / 1000000000 : ℝ) < Real.sqrt {dd} := by
+theorem s_lo : ({s} / 1000000000 : ℝ) < {SQ} := by
   rw [Real.lt_sqrt (by norm_num)]
   norm_num
 
-theorem s_hi : Real.sqrt {dd} < ({s+1} / 1000000000 : ℝ) := by
+theorem s_hi : {SQ} < ({s+1} / 1000000000 : ℝ) := by
   rw [Real.sqrt_lt' (by norm_num)]
   norm_num
 
@@ -100,10 +102,41 @@ theorem OMA.disproof : ¬ (type_of% @OMA.S_oeis_{n}.main) := by
   have hlo := OMA.S_oeis_{n}.s_lo
   have hhi := OMA.S_oeis_{n}.s_hi
   obtain ⟨h2, h3⟩ := h1
-  norm_num at h2 h3
+  {NORM} at h2 h3
   linarith
 """
 
+def run_auto(ids):
+    import auto
+    from run_an import word
+    for id_ in ids:
+        sp,why=auto.build('oeis-'+id_)
+        if sp is None: print(id_,'SKIP',why); continue
+        meta(sp)
+        d=sp['d']; sq=math.sqrt(float(d))
+        r=float(sp['r'][0])+float(sp['r'][1])*sq
+        c1=float(sp['c1'][0])+float(sp['c1'][1])*sq; c2=float(sp['c2'][0])+float(sp['c2'][1])*sq
+        w=word(sp,3000); pos=[i+1 for i,y in enumerate(w) if y==sp['ell']]
+        ce=None
+        for N,A in enumerate(pos,1):
+            v=N*r-A
+            if v<c1-1e-3 or v>c2+1e-3: ce=(N,A,v); break
+        if ce is None: print(id_,'no counterexample'); continue
+        N,A,v=ce; sp['ce']=(N,A)
+        side = f"above the upper bound {c2:.4g}" if v>c2 else f"below the lower bound {c1:.4g}"
+        sp['extra']=sp.get('extra','')+f"""
+* As written, the inequality already fails at n = {N}: a({N}) = {A} and
+  {N}*r - a({N}) = {v:.4f}, {side}. `main` is the entry's literal text, so it
+  is expected to be refuted, not proved."""
+        st,stm=statement(sp)
+        st=st.replace(' stays near n * r\n',': the conjectured bounds on n * r - a(n)\n',1)
+        n=sp['id'].lower()
+        open(f'/tmp/claude-0/work/open-math-agents/statements/oeis-{n}.lean','w').write(st)
+        open(f'/tmp/claude-0/work/open-math-agents/proofs/oeis-{n}.lean','w').write(disproof(sp))
+        print(id_,'written, counterexample',ce)
+
+if __name__=='__main__' and len(sys.argv)>1 and sys.argv[1]=='auto':
+    run_auto(sys.argv[2:]); sys.exit()
 if __name__=='__main__':
     gen.RL_EXTRA=RL
     for sp in SPECS:

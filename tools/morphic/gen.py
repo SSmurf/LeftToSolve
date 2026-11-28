@@ -8,9 +8,12 @@ def fr(x):
     x=F(x)
     if x.denominator==1: return f"({x.numerator} : ℝ)"
     return f"({x.numerator}/{x.denominator} : ℝ)"
+def sqname(d):
+    d=F(d)
+    return f"Real.sqrt {d.numerator}" if d.denominator==1 else f"Real.sqrt ({d.numerator} / {d.denominator})"
 def LQ(v):
     if v.b==0: return fr(v.a)
-    return f"({fr(v.a)} + {fr(v.b)} * Real.sqrt {v.d})"
+    return f"({fr(v.a)} + {fr(v.b)} * {sqname(v.d)})"
 def lst(w): return "["+", ".join(str(c) for c in w)+"]"
 def wstr(w): return "".join(str(c) for c in w)
 def flat(f,w): return [y for x in w for y in f[x]]
@@ -182,10 +185,11 @@ def proof(sp, res, stm):
     C1,C2,Rp=stm
     ID=sp['id']; n=ID.lower(); Wd=sp['word']; ell=sp['ell']; d=sp['d']
     r=Q(*sp['r'],d); ex=res['exact']; att=res['att']; wts=res['wts']; mu=res['mu']
-    SQ=f"Real.sqrt {d}"
+    SQ=sqname(d)
     out=[lean_header(sp), open('generic.lean').read(), "\n"]
-    s=math.isqrt(d*10**18)
-    out.append(f"""theorem hs_sq : {SQ} * {SQ} = ({d} : ℝ) := Real.mul_self_sqrt (by norm_num)
+    s=math.isqrt(F(d).numerator*10**18//F(d).denominator)
+    DL=str(d) if F(d).denominator==1 else f"{F(d).numerator} / {F(d).denominator}"
+    out.append(f"""theorem hs_sq : {SQ} * {SQ} = ({DL} : ℝ) := Real.mul_self_sqrt (by norm_num)
 
 theorem s_lo : ({s} / 1000000000 : ℝ) < {SQ} := by
   rw [Real.lt_sqrt (by norm_num)]
@@ -491,7 +495,7 @@ def meta(sp):
     def rd(n): return open(f'/tmp/claude-0/work/oeis/{n}.seq').read()
     s=rd(sp['id'])
     name=[l[11:].strip() for l in s.splitlines() if l.startswith('%N')][0]
-    conj=[l[11:].strip() for l in s.splitlines() if l.startswith('%C') and 'onjecture' in l][0]
+    conj=sp.get('conj_line') or [l[11:].strip() for l in s.splitlines() if l.startswith('%C') and 'onjecture' in l][0]
     auth=[l[11:].strip() for l in s.splitlines() if l.startswith('%A')][0]
     m=re.search(r'([A-Z][a-z]{2} \d\d \d{4})',auth)
     sp['name']=name; sp['conj']=conj; sp['date']=m.group(1); sp['auth']=auth

@@ -11,20 +11,25 @@ def get(n):
     return open(p).read() if os.path.exists(p) else ''
 def field(s,k): return [l[11:].strip() for l in s.splitlines() if l.startswith('%'+k)]
 def parse_r(txt):
-    ds=set(re.findall(r'sqrt\((\d+)\)',txt))
+    txt=re.sub(r',\s*the golden ratio.*$','',txt).strip()
+    ds=set(re.findall(r'sqrt\((\d+(?:/\d+)?)\)',txt))
     if len(ds)!=1: return None
-    d=int(ds.pop())
+    d=F(ds.pop())
+    if d.denominator==1: d=int(d)
     e=txt.replace('^','**')
     if not re.fullmatch(r'[0-9+\-*/() sqrt]+',e): return None
     try:
-        v=eval(re.sub(r'(\d+)',r'F(\1)',re.sub(r'sqrt\((\d+)\)',r'SQ',e)).replace('SQ','Q(0,1,%d)'%d),{'F':F,'Q':Q})
+        v=eval(re.sub(r'(\d+)',r'F(\1)',re.sub(r'sqrt\((\d+(?:/\d+)?)\)',r'SQ',e)).replace('SQ','Q(0,1,DD)'),{'F':F,'Q':Q,'DD':d})
     except Exception as ex: return None
     if not isinstance(v,Q): return None
     return d,v
 def lean_r(txt):
+    txt=re.sub(r',\s*the golden ratio.*$','',txt).strip()
+    txt=re.sub(r'sqrt\((\d+)/(\d+)\)',r'SQRTFRAC_\1_\2_',txt)
     t=re.sub(r'sqrt\((\d+)\)',r'Real.sqrt \1',txt)
     t=re.sub(r'\s*([+\-/])\s*',r' \1 ',t).strip()
     t=re.sub(r'^\- ',r'-',t); t=re.sub(r'\(\s*\- ',r'(-',t)
+    t=re.sub(r'SQRTFRAC_(\d+)_(\d+)_',r'Real.sqrt (\1 / \2)',t)
     return t
 def parse_num(txt,d):
     txt=txt.strip()
@@ -78,6 +83,7 @@ def build(id_):
     sp=S(A,Wd,base,ell,d,(r.a,r.b),(c1[0].a,c1[0].b),(c2[0].a,c2[0].b))
     sp['rlean']=lean_r(rt); sp['c1lean']=c1[1]; sp['c2lean']=c2[1] if c2[1]!='R' else lean_r(rt)
     sp['rtxt_auto']=rt
+    sp['conj_line']=conj
     return sp,'ok'
 if __name__=='__main__':
     cand=json.load(open('/tmp/claude-0/work/scratch/fam_all.json'))
