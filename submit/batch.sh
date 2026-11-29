@@ -12,6 +12,8 @@ KIND="$1"; shift
 ANY=0; REPL=0; if [ "$KIND" = proofs-any ]; then KIND=proofs; ANY=1; fi
 if [ "$KIND" = proofs-shorter ]; then KIND=proofs; ANY=1; REPL=1; fi
 SRC=SSmurf/LeftToSolve; REF=claude/project-thread-27ogg0
+# onmain <path>: prints 1 if the file is on upstream main, 0 on a clean 404, E on any other API error (fail closed)
+onmain() { local out; if out="$(gh api "repos/$UP/contents/$1" --jq .sha 2>&1)"; then echo 1; elif printf '%s' "$out" | grep -q 'HTTP 404'; then echo 0; else echo E; fi; }
 UP=lefttosolve2/open-math-agents; FORK=SSmurf/open-math-agents
 case "$KIND" in statements|proofs|reductions) ;; *) echo "kind must be statements, proofs or reductions"; exit 2;; esac
 sync_fork() { gh repo sync "$FORK" --source "$UP" --branch main >/dev/null 2>&1 || true; }
@@ -25,10 +27,11 @@ for ID in "$@"; do
   F="$KIND/$ID.lean"
   if [ "$KIND" = statements ]; then BR="oma/statement-$ID"; MSG="statement: $ID"; elif [ "$KIND" = reductions ]; then BR="oma/reduction-$ID"; MSG="reduction: $ID"; else BR="oma/$ID"; MSG="proof: $ID"; fi
   if [ "$REPL" = 1 ]; then BR="oma/shorter-$ID"; fi
-  ONMAIN=0; if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then ONMAIN=1; fi
+  ONMAIN=$(onmain "$F"); if [ "$ONMAIN" = E ]; then echo "$ID ERROR: GitHub API failed checking $F; try later"; continue; fi
   if [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then NEED="reductions/${ID%.H*}.lean"; else NEED="statements/$ID.lean"; fi
   if [[ "$ID" =~ \.R[0-9]+$ ]]; then PARENT="${ID%.R*}"; else PARENT="$ID"; fi
-  if [ "$KIND" = proofs ] && ! gh api "repos/$UP/contents/$NEED" >/dev/null 2>&1; then echo "$ID WAIT: $NEED is not on upstream main yet"; continue; fi
+  if [ "$KIND" = proofs ]; then NE=$(onmain "$NEED"); if [ "$NE" = E ]; then echo "$ID ERROR: GitHub API failed checking $NEED; try later"; continue; fi
+    if [ "$NE" = 0 ]; then echo "$ID WAIT: $NEED is not on upstream main yet"; continue; fi; fi
   if [ "$KIND" = proofs ] && [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then
     MAINSUM=$(gh api -H "Accept: application/vnd.github.raw" "repos/$UP/contents/$NEED" 2>/dev/null | sha256sum | cut -d' ' -f1)
     OURSUM="$(printf '%s\n' "$RSUMS" | awk -v f="${ID%.H*}.lean" '$2==f{print $1}')"
