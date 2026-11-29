@@ -32,7 +32,9 @@ for ID in "$@"; do
   if [[ "$ID" =~ \.R[0-9]+$ ]]; then PARENT="${ID%.R*}"; else PARENT="$ID"; fi
   if [ "$KIND" = proofs ]; then NE=$(onmain "$NEED"); if [ "$NE" = E ]; then echo "$ID ERROR: GitHub API failed checking $NEED; try later"; continue; fi
     if [ "$NE" = 0 ]; then echo "$ID WAIT: $NEED is not on upstream main yet"; continue; fi; fi
-  if [ "$KIND" = proofs ] && [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then
+  # Only our own step proofs (plain proofs mode) must match a reduction we wrote; proofs-any and proofs-shorter
+  # target whatever reduction is on main, and were linted against it before staging.
+  if [ "$KIND" = proofs ] && [ "$ANY" = 0 ] && [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then
     MAINSUM=$(gh api -H "Accept: application/vnd.github.raw" "repos/$UP/contents/$NEED" 2>/dev/null | sha256sum | cut -d' ' -f1)
     OURSUM="$(printf '%s\n' "$RSUMS" | awk -v f="${ID%.H*}.lean" '$2==f{print $1}')"
     if [ "$MAINSUM" != "$OURSUM" ]; then echo "$ID SKIP: $NEED on main is a different reduction than ours"; continue; fi
