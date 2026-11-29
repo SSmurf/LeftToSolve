@@ -77,6 +77,8 @@ Model: not declared
 Problem: https://lefttosolve.com/p/$PARENT
 $NOTE
 
-🤖 Generated with [Claude Code](https://claude.com/claude-code)")" && echo "$ID OK $URL" || echo "$ID FAIL: gh pr create"
+🤖 Generated with [Claude Code](https://claude.com/claude-code)")" && echo "$ID OK $URL" || {
+    sleep 10; URL="$(gh pr list --repo "$UP" --author SSmurf --head "$BR" --state all --json url --jq '.[0].url' 2>/dev/null)"
+    if [ -n "$URL" ]; then echo "$ID OK $URL (gh reported an error, but the PR exists)"; else echo "$ID FAIL: gh pr create"; fi; }
   sleep 1
 done
