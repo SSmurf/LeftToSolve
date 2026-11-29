@@ -116,3 +116,5 @@ ea702acd8e9ce786c9aad897a61ac46e1caa29fcc6081196939f392b6512defd  Erdos142.erdos
 af9e6392dfeeafd132b9ad3dba7249724e6492b78983495e9c480ab0fd364e07  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H1.R2.H2.R1.H1.lean
 3b157d732cc1d9daf06119c0b4d20c4e7eeea8a13a84ca2d0d79552b30038623  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R1.H1.R1.H1.lean
 b70c3a48e2679a71e637b2003a72e37d424e1044c04e89110789b8e5279a0529  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R1.H1.R2.H2.R1.H1.lean
+ebb1d6596f0c4ac6f5cae8740dba58a8cbc673dab8b5b0598c17c6189b72da75  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H1.R1.H2.R3.H2.lean
+4dc5ff2d2fb5e87e585f686935eb26c6c8c49473fec6dae4c3ce681c90468f44  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R1.H2.R2.H2.R2.H2.lean
