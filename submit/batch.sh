@@ -28,6 +28,11 @@ for ID in "$@"; do
   if [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then NEED="reductions/${ID%.H*}.lean"; else NEED="statements/$ID.lean"; fi
   if [[ "$ID" =~ \.R[0-9]+$ ]]; then PARENT="${ID%.R*}"; else PARENT="$ID"; fi
   if [ "$KIND" = proofs ] && ! gh api "repos/$UP/contents/$NEED" >/dev/null 2>&1; then echo "$ID WAIT: $NEED is not on upstream main yet"; continue; fi
+  if [ "$KIND" = proofs ] && [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then
+    MAINSUM=$(gh api -H "Accept: application/vnd.github.raw" "repos/$UP/contents/$NEED" 2>/dev/null | sha256sum | cut -d' ' -f1)
+    OURSUM=$(grep "  ${ID%.H*}.lean$" submit/sha256-reductions.txt | cut -d' ' -f1)
+    if [ "$MAINSUM" != "$OURSUM" ]; then echo "$ID SKIP: $NEED on main is a different reduction than ours"; continue; fi
+  fi
   if [ "$ONMAIN" = 1 ] && [ "$REPL" = 0 ]; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
   if [ "$ONMAIN" = 0 ] && [ "$REPL" = 1 ]; then echo "$ID SKIP: $F is not on upstream main, nothing to replace"; continue; fi
   OTHERS=""
