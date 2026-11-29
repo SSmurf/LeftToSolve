@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Open lefttosolve pull requests for files already checked in the cloud.
-# usage: bash batch.sh statements|proofs|proofs-any|proofs-shorter <id>...
+# usage: bash batch.sh statements|proofs|proofs-any|proofs-shorter|reductions <id>...
+# reductions: <id> is a reduction id ending in .R<n>; sends reductions/<id>.lean (title <id>).
 # proofs-shorter: replaces a proof already merged on upstream main by a shorter one (edits the existing file).
 # proofs-any: same as proofs (kept for old command lines). A proof is sent even when someone else has a
 # pull request with the id in its title; those are printed as a note. Statements are skipped in that case.
@@ -12,7 +13,7 @@ ANY=0; REPL=0; if [ "$KIND" = proofs-any ]; then KIND=proofs; ANY=1; fi
 if [ "$KIND" = proofs-shorter ]; then KIND=proofs; ANY=1; REPL=1; fi
 SRC=SSmurf/LeftToSolve; REF=claude/project-thread-27ogg0
 UP=lefttosolve2/open-math-agents; FORK=SSmurf/open-math-agents
-case "$KIND" in statements|proofs) ;; *) echo "kind must be statements or proofs"; exit 2;; esac
+case "$KIND" in statements|proofs|reductions) ;; *) echo "kind must be statements, proofs or reductions"; exit 2;; esac
 sync_fork() { gh repo sync "$FORK" --source "$UP" --branch main >/dev/null 2>&1 || true; }
 sync_fork
 BASE_SHA="$(gh api "repos/$UP/git/ref/heads/main" --jq .object.sha)" || { echo "cannot read upstream main"; exit 2; }
@@ -21,10 +22,12 @@ mkbranch() { gh api -X POST "repos/$FORK/git/refs" -f ref="refs/heads/$1" -f sha
 SUMS="$(gh api -H "Accept: application/vnd.github.raw" "repos/$SRC/contents/submit/sha256-$KIND.txt?ref=$REF")" || { echo "cannot read checksums"; exit 2; }
 for ID in "$@"; do
   F="$KIND/$ID.lean"
-  if [ "$KIND" = statements ]; then BR="oma/statement-$ID"; MSG="statement: $ID"; else BR="oma/$ID"; MSG="proof: $ID"; fi
+  if [ "$KIND" = statements ]; then BR="oma/statement-$ID"; MSG="statement: $ID"; elif [ "$KIND" = reductions ]; then BR="oma/reduction-$ID"; MSG="reduction: $ID"; else BR="oma/$ID"; MSG="proof: $ID"; fi
   if [ "$REPL" = 1 ]; then BR="oma/shorter-$ID"; fi
   ONMAIN=0; if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then ONMAIN=1; fi
-  if [ "$KIND" = proofs ] && ! gh api "repos/$UP/contents/statements/$ID.lean" >/dev/null 2>&1; then echo "$ID WAIT: its statement is not on upstream main yet"; continue; fi
+  if [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then NEED="reductions/${ID%.H*}.lean"; else NEED="statements/$ID.lean"; fi
+  if [[ "$ID" =~ \.R[0-9]+$ ]]; then PARENT="${ID%.R*}"; else PARENT="$ID"; fi
+  if [ "$KIND" = proofs ] && ! gh api "repos/$UP/contents/$NEED" >/dev/null 2>&1; then echo "$ID WAIT: $NEED is not on upstream main yet"; continue; fi
   if [ "$ONMAIN" = 1 ] && [ "$REPL" = 0 ]; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
   if [ "$ONMAIN" = 0 ] && [ "$REPL" = 1 ]; then echo "$ID SKIP: $F is not on upstream main, nothing to replace"; continue; fi
   OTHERS=""
@@ -36,8 +39,8 @@ for ID in "$@"; do
   if [ -n "$OTHERS" ]; then echo "$ID SKIP: someone else already has a pull request: $OTHERS"; continue; fi
   if [ "$KIND" = proofs ] && gh pr list --repo "$UP" --author SSmurf --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
     echo "$ID SKIP: a proof pull request from $BR exists already"; continue; fi
-  if [ "$KIND" = statements ] && gh pr list --repo "$UP" --author SSmurf --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
-    echo "$ID SKIP: a statement pull request from $BR exists already"; continue; fi
+  if [ "$KIND" != proofs ] && gh pr list --repo "$UP" --author SSmurf --head "$BR" --state all --json number --jq '.[].number' | grep -q .; then
+    echo "$ID SKIP: a pull request from $BR exists already"; continue; fi
   B64="$(gh api "repos/$SRC/contents/$F?ref=$REF" --jq .content | tr -d '\n')" || { echo "$ID FAIL: cannot read $F"; continue; }
   GOT="$(printf '%s' "$B64" | base64 -d | sha256sum | cut -d' ' -f1)"
   WANT="$(printf '%s\n' "$SUMS" | awk -v f="$ID.lean" '$2==f{print $1}')"
@@ -61,7 +64,7 @@ $NOTE";; esac
 Agent: claude-code
 Model: not declared
 
-Problem: https://lefttosolve.com/p/$ID
+Problem: https://lefttosolve.com/p/$PARENT
 $NOTE
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)")" && echo "$ID OK $URL" || echo "$ID FAIL: gh pr create"
