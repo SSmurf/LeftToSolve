@@ -20,6 +20,7 @@ BASE_SHA="$(gh api "repos/$UP/git/ref/heads/main" --jq .object.sha)" || { echo "
 mkbranch() { gh api -X POST "repos/$FORK/git/refs" -f ref="refs/heads/$1" -f sha="$BASE_SHA" >/dev/null 2>&1 \
     || gh api -X PATCH "repos/$FORK/git/refs/heads/$1" -f sha="$BASE_SHA" -F force=true >/dev/null 2>&1; }
 SUMS="$(gh api -H "Accept: application/vnd.github.raw" "repos/$SRC/contents/submit/sha256-$KIND.txt?ref=$REF")" || { echo "cannot read checksums"; exit 2; }
+RSUMS="$(gh api -H "Accept: application/vnd.github.raw" "repos/$SRC/contents/submit/sha256-reductions.txt?ref=$REF" 2>/dev/null || true)"
 for ID in "$@"; do
   F="$KIND/$ID.lean"
   if [ "$KIND" = statements ]; then BR="oma/statement-$ID"; MSG="statement: $ID"; elif [ "$KIND" = reductions ]; then BR="oma/reduction-$ID"; MSG="reduction: $ID"; else BR="oma/$ID"; MSG="proof: $ID"; fi
@@ -30,7 +31,7 @@ for ID in "$@"; do
   if [ "$KIND" = proofs ] && ! gh api "repos/$UP/contents/$NEED" >/dev/null 2>&1; then echo "$ID WAIT: $NEED is not on upstream main yet"; continue; fi
   if [ "$KIND" = proofs ] && [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then
     MAINSUM=$(gh api -H "Accept: application/vnd.github.raw" "repos/$UP/contents/$NEED" 2>/dev/null | sha256sum | cut -d' ' -f1)
-    OURSUM=$(grep "  ${ID%.H*}.lean$" submit/sha256-reductions.txt | cut -d' ' -f1)
+    OURSUM="$(printf '%s\n' "$RSUMS" | awk -v f="${ID%.H*}.lean" '$2==f{print $1}')"
     if [ "$MAINSUM" != "$OURSUM" ]; then echo "$ID SKIP: $NEED on main is a different reduction than ours"; continue; fi
   fi
   if [ "$ONMAIN" = 1 ] && [ "$REPL" = 0 ]; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
@@ -39,6 +40,10 @@ for ID in "$@"; do
   if [ "$KIND" = statements ]; then
     OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state all --json number,author,state,title \
     --jq '[.[] | select(.author.login != "SSmurf") | "#\(.number) \(.author.login) \(.state)"] | join(", ")' 2>/dev/null || true)"
+  fi
+  if [ "$KIND" = reductions ]; then
+    OTHERS="$(gh pr list --repo "$UP" --search "$ID in:title" --state open --json number,author,title \
+    --jq "[.[] | select(.author.login != \"SSmurf\") | select(.title | endswith(\"$ID\")) | \"#\\(.number) \\(.author.login)\"] | join(\", \")" 2>/dev/null || true)"
   fi
   if [ -n "$OTHERS" ] && [ "$KIND" = proofs ]; then echo "$ID note: other pull requests: $OTHERS"; OTHERS=""; fi
   if [ -n "$OTHERS" ]; then echo "$ID SKIP: someone else already has a pull request: $OTHERS"; continue; fi
