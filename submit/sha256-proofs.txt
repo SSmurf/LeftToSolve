@@ -119,3 +119,7 @@ b70c3a48e2679a71e637b2003a72e37d424e1044c04e89110789b8e5279a0529  Erdos142.erdos
 ebb1d6596f0c4ac6f5cae8740dba58a8cbc673dab8b5b0598c17c6189b72da75  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H1.R1.H2.R3.H2.lean
 4dc5ff2d2fb5e87e585f686935eb26c6c8c49473fec6dae4c3ce681c90468f44  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R1.H2.R2.H2.R2.H2.lean
 eeedb416eff04c0a825034e679d252a8425ba05b7b2b6d84bad4eb5255ef69d3  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R1.H1.R2.H1.R2.H2.lean
+f7c5d9ad0f804fb682f96abf6944fd6bd3507e8bedd80ccc9dd6b30f85dd9171  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R1.H1.R2.H2.R3.H1.lean
+00eaf114a1643c5199c95612e43cba961ae72df2afd43760b8c1542f8dd6c1bf  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R1.H1.R2.H2.R2.H2.lean
+90182e6b399fc0faf21929ac5242762aa0a09f70bed90f388fe3ae38305798ab  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H1.R2.H2.R2.H1.lean
+8e8b9c9681aae3894a9269cf6b943985d58e792764406b7c979b5d88b3c83fdd  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R1.H1.R2.H1.lean
