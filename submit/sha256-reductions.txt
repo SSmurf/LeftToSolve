@@ -1,2 +1,3 @@
 d889bd664cb9fcc852a7f16ff10cc20fd733a0db42452360b6d592ac074e6431  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R2.lean
 42c550392a9faa4ca488ee790010d72df0b27416d95a6e576c81097e79eccc1b  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R2.H2.R2.lean
+df258a66e5169dc786cbf392dcd778d2ff55be9f180d52e19edd4584febb2bf7  Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R1.H1.R2.H2.R1.lean

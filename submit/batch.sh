@@ -3,7 +3,7 @@
 # usage: bash batch.sh statements|proofs|proofs-any|proofs-shorter|reductions <id>...
 # reductions: <id> is a reduction id ending in .R<n>; sends reductions/<id>.lean (title <id>).
 # proofs-shorter: replaces a proof already merged on upstream main by a shorter one (edits the existing file).
-# proofs-any: like proofs, but also sends a step proof whose parent reduction is still an open PR. A proof is sent even when someone else has a
+# proofs-any: same as proofs (kept for old command lines). A proof is sent even when someone else has a
 # pull request with the id in its title; those are printed as a note. Statements are skipped in that case.
 # Reads <kind>/<id>.lean from SSmurf/LeftToSolve (thread branch), puts each on its own branch of the
 # fork SSmurf/open-math-agents (cut from upstream main) and opens one pull request per file.
@@ -27,7 +27,7 @@ for ID in "$@"; do
   ONMAIN=0; if gh api "repos/$UP/contents/$F" >/dev/null 2>&1; then ONMAIN=1; fi
   if [[ "$ID" =~ \.R[0-9]+\.H[0-9]+$ ]]; then NEED="reductions/${ID%.H*}.lean"; else NEED="statements/$ID.lean"; fi
   if [[ "$ID" =~ \.R[0-9]+$ ]]; then PARENT="${ID%.R*}"; else PARENT="$ID"; fi
-  if [ "$KIND" = proofs ] && [ "$ANY" = 0 ] && ! gh api "repos/$UP/contents/$NEED" >/dev/null 2>&1; then echo "$ID WAIT: $NEED is not on upstream main yet"; continue; fi
+  if [ "$KIND" = proofs ] && ! gh api "repos/$UP/contents/$NEED" >/dev/null 2>&1; then echo "$ID WAIT: $NEED is not on upstream main yet"; continue; fi
   if [ "$ONMAIN" = 1 ] && [ "$REPL" = 0 ]; then echo "$ID SKIP: $F is already on upstream main"; continue; fi
   if [ "$ONMAIN" = 0 ] && [ "$REPL" = 1 ]; then echo "$ID SKIP: $F is not on upstream main, nothing to replace"; continue; fi
   OTHERS=""
