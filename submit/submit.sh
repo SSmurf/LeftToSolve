@@ -10,6 +10,7 @@ KIND="${2:-proofs}"
 case "$KIND" in
   proofs) FILE="$DIR/$ID.lean"; BR="oma/$ID"; WORD=proof; CHECKED="Checked locally with tools/check.sh (accepted; axioms within propext, Classical.choice, Quot.sound)." ;;
   statements) FILE="$DIR/$ID.statement.lean"; BR="oma/statement-$ID"; WORD=statement; CHECKED="Statement only (the body of main is sorry). Checked locally with tools/check.sh: it compiles and passes the lint. The source text was read from the OEIS entry; a proof is ready and will follow once this is merged." ;;
+  reductions) FILE="$DIR/$ID.lean"; BR="oma/$ID"; WORD=reduction; CHECKED="Reduction (2 to 4 hypotheses and a proof of main). Checked locally with tools/check.sh (accepted; axioms within propext, Classical.choice, Quot.sound)." ;;
   *) echo "unknown kind $KIND" >&2; exit 1 ;;
 esac
 [ -f "$FILE" ] || { echo "missing $FILE" >&2; exit 1; }
@@ -23,7 +24,7 @@ gh api -X POST "repos/$FORK/git/refs" -f ref="refs/heads/$BR" -f sha="$SHA" >/de
   || gh api -X PATCH "repos/$FORK/git/refs/heads/$BR" -f sha="$SHA" -F force=true >/dev/null
 MSG="$WORD: $ID
 
-Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_011VoYYTE17J8KMiVZPirSKr"
 UID_GH="$(gh api user --jq .id)"
 gh api -X PUT "repos/$FORK/contents/$KIND/$ID.lean" \
