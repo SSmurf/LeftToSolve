@@ -1,0 +1,9 @@
+import OMAStatements.S_mo_346440
+
+open OMA.S_mo_346440
+
+theorem OMA.disproof : ¬ (type_of% @OMA.S_mo_346440.main) := by
+  intro h
+  apply h 1 le_rfl
+  rw [Matrix.det_unique]
+  simp [x]
