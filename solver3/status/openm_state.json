@@ -1,0 +1,926 @@
+{
+"mo-71234": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-431405": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-102644": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a350417": {
+"points": 29,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-322598": {
+"points": 60,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-210278": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-304295": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-458321": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-220040": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-136886": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-406751": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-390251": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-441614": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-181604": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mse-2069657": {
+"points": 35,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"arxiv-2512.24221": {
+"points": 60,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"arxiv-1905.02246": {
+"points": 56,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-104399": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-497381": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-357473": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-480767": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a398792": {
+"points": 30,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"arxiv-2207.08507": {
+"points": 57,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-444617": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a398795": {
+"points": 29,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mse-5102549": {
+"points": 42,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-278981": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-125564": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-364814": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-355340": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-375068": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a002126": {
+"points": 33,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a007508": {
+"points": 57,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-510869": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-280031": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-206987": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-194606": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-511838": {
+"points": 53,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a002120": {
+"points": 33,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a002123": {
+"points": 33,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-201935": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-103196": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-90824": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-361580": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-41123": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-137321": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-391547": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a185726": {
+"points": 24,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-285932": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-136781": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-121922": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-485549": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-412664": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-296411": {
+"points": 50,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-459413": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-127229": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-145331": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-52355": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-288056": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-333932": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-210206": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-416024": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-107726": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-86546": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-147326": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-82448": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-447167": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-371744": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-204320": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-498818": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-424136": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-447278": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-301400": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a372287": {
+"points": 29,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-484064": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-80753": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-149684": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-191450": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a390878": {
+"points": 29,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-358880": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-321023": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-454661": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-154784": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-119255": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-487112": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-235694": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-312380": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-122546": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-352463": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-134762": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-13472": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-223262": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-275240": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-371240": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-469808": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-44753": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-156515": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-214373": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-250634": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-507683": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-116789": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-51281": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-117296": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-146864": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-92732": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-361217": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-255410": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-356279": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-473264": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-320744": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-82391": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-463808": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-458204": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-281390": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-382643": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-69833": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-271310": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-322136": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-44528": {
+"points": 50,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-261818": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-396641": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-67334": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-279527": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-326936": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-395813": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-322988": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-339869": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mse-698138": {
+"points": 28,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-311969": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-456203": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-491660": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-252059": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-317687": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-411905": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-447455": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"arxiv-2112.01976": {
+"points": 57,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-485597": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-501062": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a211865": {
+"points": 29,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-211274": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-235052": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-441200": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-492698": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-50831": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-488858": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-363869": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a286940": {
+"points": 29,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"oeis-a160487": {
+"points": 23,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-515546": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-370427": {
+"points": 48,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-124475": {
+"points": 47,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-293357": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-358964": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+},
+"mo-479063": {
+"points": 45,
+"sol": null,
+"live": 0,
+"steps": 0
+}
+}
