@@ -1,0 +1,672 @@
+{
+ "proofs/mo-228220.lean": {
+  "pr": 157260,
+  "by": "faddat",
+  "since": "2026-11-30T14:18:28Z"
+ },
+ "proofs/mo-484099.lean": {
+  "pr": 182779,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T09:28:58Z"
+ },
+ "proofs/mo-44410.lean": {
+  "pr": 178885,
+  "by": "yhay81",
+  "since": "2026-12-02T04:03:12Z"
+ },
+ "proofs/mo-105478.lean": {
+  "pr": 129906,
+  "by": "max-otc",
+  "since": "2026-11-30T01:40:15Z"
+ },
+ "proofs/mo-81919.lean": {
+  "pr": 180221,
+  "by": "bry789123-star",
+  "since": "2026-12-02T05:33:44Z"
+ },
+ "proofs/mo-500098.lean": {
+  "pr": 180315,
+  "by": "yhay81",
+  "since": "2026-12-02T05:40:37Z"
+ },
+ "proofs/mo-256795.lean": {
+  "pr": 180087,
+  "by": "yhay81",
+  "since": "2026-12-02T05:24:18Z"
+ },
+ "proofs/mo-99685.lean": {
+  "pr": 179474,
+  "by": "faddat",
+  "since": "2026-12-02T04:46:14Z"
+ },
+ "proofs/mo-221236.lean": {
+  "pr": 178273,
+  "by": "faddat",
+  "since": "2026-12-02T03:21:42Z"
+ },
+ "proofs/mo-76030.lean": {
+  "pr": 178626,
+  "by": "bry789123-star",
+  "since": "2026-12-02T03:47:11Z"
+ },
+ "proofs/mo-499840.lean": {
+  "pr": 178538,
+  "by": "yhay81",
+  "since": "2026-12-02T03:41:16Z"
+ },
+ "proofs/mo-286138.lean": {
+  "pr": 178440,
+  "by": "yhay81",
+  "since": "2026-12-02T03:33:26Z"
+ },
+ "proofs/mo-84076.lean": {
+  "pr": 177839,
+  "by": "yhay81",
+  "since": "2026-12-02T02:52:49Z"
+ },
+ "proofs/mo-91066.lean": {
+  "pr": 177724,
+  "by": "yhay81",
+  "since": "2026-12-02T02:45:28Z"
+ },
+ "proofs/mo-243022.lean": {
+  "pr": 177471,
+  "by": "faddat",
+  "since": "2026-12-02T02:25:44Z"
+ },
+ "proofs/mo-455218.lean": {
+  "pr": 156401,
+  "by": "faddat",
+  "since": "2026-11-30T13:45:03Z"
+ },
+ "proofs/mo-354277.lean": {
+  "pr": 173143,
+  "by": "xor2k",
+  "since": "2026-12-01T19:34:20Z"
+ },
+ "proofs/mo-368605.lean": {
+  "pr": 174273,
+  "by": "yhay81",
+  "since": "2026-12-01T21:17:46Z"
+ },
+ "proofs/arxiv-1801.05674.lean": {
+  "pr": 174256,
+  "by": "Robertboy18",
+  "since": "2026-12-01T21:16:20Z"
+ },
+ "proofs/arxiv-2609.19540.lean": {
+  "pr": 157186,
+  "by": "marcusbuffett",
+  "since": "2026-11-30T14:14:53Z"
+ },
+ "proofs/mo-419680.lean": {
+  "pr": 167052,
+  "by": "zarnab222-dev",
+  "since": "2026-12-01T12:33:10Z"
+ },
+ "proofs/mo-178711.lean": {
+  "pr": 165612,
+  "by": "Interne52105110",
+  "since": "2026-12-01T12:05:04Z"
+ },
+ "proofs/mo-54295.lean": {
+  "pr": 167603,
+  "by": "drdedge",
+  "since": "2026-12-01T12:46:07Z"
+ },
+ "proofs/mo-37363.lean": {
+  "pr": 166418,
+  "by": "Interne52105110",
+  "since": "2026-12-01T12:19:22Z"
+ },
+ "proofs/mo-351457.lean": {
+  "pr": 165186,
+  "by": "drdedge",
+  "since": "2026-12-01T11:56:25Z"
+ },
+ "proofs/mo-420184.lean": {
+  "pr": 164417,
+  "by": "zarnab222-dev",
+  "since": "2026-12-01T01:23:10Z"
+ },
+ "proofs/mo-191593.lean": {
+  "pr": 164343,
+  "by": "zarnab222-dev",
+  "since": "2026-12-01T00:58:33Z"
+ },
+ "proofs/mo-186199.lean": {
+  "pr": 162754,
+  "by": "jaredwilder",
+  "since": "2026-11-30T19:01:29Z"
+ },
+ "proofs/arxiv-2207.00802.lean": {
+  "pr": 156672,
+  "by": "marcusbuffett",
+  "since": "2026-11-30T13:54:51Z"
+ },
+ "proofs/mo-163465.lean": {
+  "pr": 162511,
+  "by": "faddat",
+  "since": "2026-11-30T18:35:24Z"
+ },
+ "proofs/mo-223156.lean": {
+  "pr": 157233,
+  "by": "faddat",
+  "since": "2026-11-30T14:17:17Z"
+ },
+ "proofs/mo-359368.lean": {
+  "pr": 157497,
+  "by": "faddat",
+  "since": "2026-11-30T14:29:20Z"
+ },
+ "proofs/arxiv-1912.05710.lean": {
+  "pr": 157399,
+  "by": "marcusbuffett",
+  "since": "2026-11-30T14:26:17Z"
+ },
+ "proofs/arxiv-2011.07582.lean": {
+  "pr": 156887,
+  "by": "marcusbuffett",
+  "since": "2026-11-30T14:02:52Z"
+ },
+ "proofs/arxiv-2005.08617.lean": {
+  "pr": 156787,
+  "by": "marcusbuffett",
+  "since": "2026-11-30T13:59:26Z"
+ },
+ "proofs/mo-208147.lean": {
+  "pr": 155664,
+  "by": "Genbox",
+  "since": "2026-11-30T13:20:52Z"
+ },
+ "proofs/mo-149701.lean": {
+  "pr": 148315,
+  "by": "Interne52105110",
+  "since": "2026-11-30T09:55:53Z"
+ },
+ "proofs/mo-43552.lean": {
+  "pr": 144189,
+  "by": "scott-cmd11",
+  "since": "2026-11-30T07:56:05Z"
+ },
+ "proofs/mo-312208.lean": {
+  "pr": 176882,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T01:32:54Z"
+ },
+ "proofs/mo-314038.lean": {
+  "pr": 179393,
+  "by": "yhay81",
+  "since": "2026-12-02T04:40:27Z"
+ },
+ "proofs/mo-378880.lean": {
+  "pr": 183577,
+  "by": "cdev9",
+  "since": "2026-12-02T12:09:45Z"
+ },
+ "proofs/mo-202645.lean": {
+  "pr": 183089,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T10:18:16Z"
+ },
+ "proofs/mo-334579.lean": {
+  "pr": 175272,
+  "by": "faddat",
+  "since": "2026-12-01T23:06:41Z"
+ },
+ "proofs/mo-38221.lean": {
+  "pr": 183032,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T10:06:46Z"
+ },
+ "proofs/mo-355861.lean": {
+  "pr": 182784,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T09:29:07Z"
+ },
+ "proofs/mo-279754.lean": {
+  "pr": 182651,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T09:10:33Z"
+ },
+ "proofs/mo-366376.lean": {
+  "pr": 182608,
+  "by": "cdev9",
+  "since": "2026-12-02T09:04:09Z"
+ },
+ "proofs/mo-381946.lean": {
+  "pr": 178912,
+  "by": "faddat",
+  "since": "2026-12-02T04:05:34Z"
+ },
+ "proofs/mo-315973.lean": {
+  "pr": 181772,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T07:39:35Z"
+ },
+ "proofs/mo-381907.lean": {
+  "pr": 175799,
+  "by": "zarnab222-dev",
+  "since": "2026-12-01T23:59:49Z"
+ },
+ "proofs/mo-347833.lean": {
+  "pr": 180462,
+  "by": "yhay81",
+  "since": "2026-12-02T05:50:23Z"
+ },
+ "proofs/mo-256555.lean": {
+  "pr": 180269,
+  "by": "yhay81",
+  "since": "2026-12-02T05:36:31Z"
+ },
+ "proofs/mo-34741.lean": {
+  "pr": 180195,
+  "by": "faddat",
+  "since": "2026-12-02T05:31:28Z"
+ },
+ "proofs/mo-435361.lean": {
+  "pr": 179812,
+  "by": "yhay81",
+  "since": "2026-12-02T05:09:24Z"
+ },
+ "proofs/mo-439600.lean": {
+  "pr": 179709,
+  "by": "faddat",
+  "since": "2026-12-02T05:00:26Z"
+ },
+ "proofs/mo-446170.lean": {
+  "pr": 176928,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T01:36:47Z"
+ },
+ "proofs/mo-372973.lean": {
+  "pr": 179392,
+  "by": "yhay81",
+  "since": "2026-12-02T04:40:26Z"
+ },
+ "proofs/mo-214954.lean": {
+  "pr": 178524,
+  "by": "faddat",
+  "since": "2026-12-02T03:39:51Z"
+ },
+ "proofs/mo-412168.lean": {
+  "pr": 178375,
+  "by": "CydeWeys",
+  "since": "2026-12-02T03:29:14Z"
+ },
+ "proofs/mo-345034.lean": {
+  "pr": 178373,
+  "by": "faddat",
+  "since": "2026-12-02T03:29:12Z"
+ },
+ "proofs/mo-80134.lean": {
+  "pr": 178287,
+  "by": "yhay81",
+  "since": "2026-12-02T03:22:18Z"
+ },
+ "proofs/mo-300271.lean": {
+  "pr": 178275,
+  "by": "faddat",
+  "since": "2026-12-02T03:21:46Z"
+ },
+ "proofs/mo-176179.lean": {
+  "pr": 177850,
+  "by": "yhay81",
+  "since": "2026-12-02T02:52:59Z"
+ },
+ "proofs/mo-415792.lean": {
+  "pr": 176989,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T01:40:47Z"
+ },
+ "proofs/mo-226852.lean": {
+  "pr": 176932,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T01:36:49Z"
+ },
+ "proofs/mo-396913.lean": {
+  "pr": 176613,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T01:06:14Z"
+ },
+ "proofs/mo-436138.lean": {
+  "pr": 176514,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T00:58:51Z"
+ },
+ "proofs/mo-510652.lean": {
+  "pr": 176127,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T00:27:05Z"
+ },
+ "proofs/mo-426940.lean": {
+  "pr": 175972,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T00:15:08Z"
+ },
+ "proofs/mo-143308.lean": {
+  "pr": 174688,
+  "by": "zarnab222-dev",
+  "since": "2026-12-01T22:01:14Z"
+ },
+ "proofs/mo-362200.lean": {
+  "pr": 166529,
+  "by": "pankajarm",
+  "since": "2026-12-01T12:22:30Z"
+ },
+ "proofs/mo-236203.lean": {
+  "pr": 164553,
+  "by": "zhoubobby",
+  "since": "2026-12-01T02:48:05Z"
+ },
+ "proofs/mo-260740.lean": {
+  "pr": 160665,
+  "by": "faddat",
+  "since": "2026-11-30T16:17:38Z"
+ },
+ "proofs/mo-330862.lean": {
+  "pr": 182933,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T09:52:03Z"
+ },
+ "proofs/mo-377575.lean": {
+  "pr": 178182,
+  "by": "yhay81",
+  "since": "2026-12-02T03:16:17Z"
+ },
+ "proofs/mse-69325.lean": {
+  "pr": 156738,
+  "by": "Genbox",
+  "since": "2026-11-30T13:57:21Z"
+ },
+ "proofs/mo-43201.lean": {
+  "pr": 179790,
+  "by": "yhay81",
+  "since": "2026-12-02T05:07:40Z"
+ },
+ "proofs/mo-375913.lean": {
+  "pr": 178851,
+  "by": "faddat",
+  "since": "2026-12-02T04:01:46Z"
+ },
+ "proofs/mo-321982.lean": {
+  "pr": 179024,
+  "by": "yhay81",
+  "since": "2026-12-02T04:14:16Z"
+ },
+ "proofs/mo-488218.lean": {
+  "pr": 178739,
+  "by": "yhay81",
+  "since": "2026-12-02T03:55:06Z"
+ },
+ "proofs/mo-398305.lean": {
+  "pr": 178442,
+  "by": "yhay81",
+  "since": "2026-12-02T03:33:27Z"
+ },
+ "proofs/mo-258016.lean": {
+  "pr": 178230,
+  "by": "yhay81",
+  "since": "2026-12-02T03:19:17Z"
+ },
+ "proofs/mo-471673.lean": {
+  "pr": 178228,
+  "by": "yhay81",
+  "since": "2026-12-02T03:19:15Z"
+ },
+ "proofs/mo-196114.lean": {
+  "pr": 178057,
+  "by": "Volkopat",
+  "since": "2026-12-02T03:06:55Z"
+ },
+ "proofs/mo-405409.lean": {
+  "pr": 177842,
+  "by": "faddat",
+  "since": "2026-12-02T02:52:51Z"
+ },
+ "proofs/mo-324454.lean": {
+  "pr": 177775,
+  "by": "faddat",
+  "since": "2026-12-02T02:49:05Z"
+ },
+ "proofs/mo-421897.lean": {
+  "pr": 177522,
+  "by": "DanielZagaynov",
+  "since": "2026-12-02T02:30:07Z"
+ },
+ "proofs/mo-304189.lean": {
+  "pr": 177153,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T01:55:57Z"
+ },
+ "proofs/mo-429742.lean": {
+  "pr": 176190,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T00:31:43Z"
+ },
+ "proofs/mo-406762.lean": {
+  "pr": 176276,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T00:38:58Z"
+ },
+ "proofs/mo-210286.lean": {
+  "pr": 176187,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T00:31:42Z"
+ },
+ "proofs/mo-325462.lean": {
+  "pr": 175934,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T00:11:05Z"
+ },
+ "proofs/mo-468427.lean": {
+  "pr": 175840,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T00:03:33Z"
+ },
+ "proofs/mo-428554.lean": {
+  "pr": 175231,
+  "by": "zarnab222-dev",
+  "since": "2026-12-01T23:01:22Z"
+ },
+ "proofs/mo-496006.lean": {
+  "pr": 174250,
+  "by": "DanielZagaynov",
+  "since": "2026-12-01T21:15:51Z"
+ },
+ "proofs/mo-381004.lean": {
+  "pr": 165504,
+  "by": "Interne52105110",
+  "since": "2026-12-01T12:02:37Z"
+ },
+ "proofs/mo-294898.lean": {
+  "pr": 163721,
+  "by": "zarnab222-dev",
+  "since": "2026-11-30T22:08:34Z"
+ },
+ "proofs/mo-211522.lean": {
+  "pr": 166327,
+  "by": "faddat",
+  "since": "2026-12-01T12:16:37Z"
+ },
+ "proofs/mo-273643.lean": {
+  "pr": 167244,
+  "by": "drdedge",
+  "since": "2026-12-01T12:37:35Z"
+ },
+ "proofs/mo-164083.lean": {
+  "pr": 166365,
+  "by": "pankajarm",
+  "since": "2026-12-01T12:18:01Z"
+ },
+ "proofs/mo-446017.lean": {
+  "pr": 164645,
+  "by": "brandontomlin2",
+  "since": "2026-12-01T04:58:12Z"
+ },
+ "proofs/mo-472150.lean": {
+  "pr": 164402,
+  "by": "faddat",
+  "since": "2026-12-01T01:18:26Z"
+ },
+ "proofs/mo-72634.lean": {
+  "pr": 163069,
+  "by": "yhay81",
+  "since": "2026-11-30T19:50:24Z"
+ },
+ "proofs/mo-32164.lean": {
+  "pr": 157275,
+  "by": "faddat",
+  "since": "2026-11-30T14:19:18Z"
+ },
+ "proofs/mo-408148.lean": {
+  "pr": 161680,
+  "by": "zarnab222-dev",
+  "since": "2026-11-30T17:08:13Z"
+ },
+ "proofs/mo-238012.lean": {
+  "pr": 161342,
+  "by": "yhay81",
+  "since": "2026-11-30T16:49:01Z"
+ },
+ "proofs/mo-257494.lean": {
+  "pr": 157443,
+  "by": "faddat",
+  "since": "2026-11-30T14:27:31Z"
+ },
+ "proofs/mo-458806.lean": {
+  "pr": 97701,
+  "by": "caa1982",
+  "since": "2026-11-29T14:30:56Z"
+ },
+ "proofs/mo-340006.lean": {
+  "pr": 145947,
+  "by": "Interne52105110",
+  "since": "2026-11-30T08:50:07Z"
+ },
+ "proofs/oeis-a145027.lean": {
+  "pr": 172892,
+  "by": "max-otc",
+  "since": "2026-12-01T19:11:19Z"
+ },
+ "proofs/oeis-a049828.lean": {
+  "pr": 130113,
+  "by": "max-otc",
+  "since": "2026-11-30T01:45:47Z"
+ },
+ "proofs/mo-148816.lean": {
+  "pr": 183537,
+  "by": "Interne52105110",
+  "since": "2026-12-02T12:03:58Z"
+ },
+ "proofs/mo-438478.lean": {
+  "pr": 183460,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T11:34:20Z"
+ },
+ "proofs/mo-508621.lean": {
+  "pr": 182240,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T08:25:46Z"
+ },
+ "proofs/mo-383467.lean": {
+  "pr": 182939,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T09:52:55Z"
+ },
+ "proofs/mo-222508.lean": {
+  "pr": 182781,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T09:29:00Z"
+ },
+ "proofs/mo-432649.lean": {
+  "pr": 182655,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T09:10:36Z"
+ },
+ "proofs/mo-426988.lean": {
+  "pr": 181485,
+  "by": "cdev9",
+  "since": "2026-12-02T07:10:47Z"
+ },
+ "proofs/mo-362698.lean": {
+  "pr": 182239,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T08:25:44Z"
+ },
+ "proofs/mo-131833.lean": {
+  "pr": 182199,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T08:21:26Z"
+ },
+ "proofs/mo-336823.lean": {
+  "pr": 181033,
+  "by": "yhay81",
+  "since": "2026-12-02T06:37:38Z"
+ },
+ "proofs/oeis-a316984.lean": {
+  "pr": 130681,
+  "by": "max-otc",
+  "since": "2026-11-30T02:02:17Z"
+ },
+ "proofs/mo-507547.lean": {
+  "pr": 180743,
+  "by": "faddat",
+  "since": "2026-12-02T06:16:56Z"
+ },
+ "proofs/mo-452461.lean": {
+  "pr": 180069,
+  "by": "bry789123-star",
+  "since": "2026-12-02T05:23:45Z"
+ },
+ "proofs/mo-338650.lean": {
+  "pr": 179945,
+  "by": "yhay81",
+  "since": "2026-12-02T05:16:37Z"
+ },
+ "proofs/mo-496984.lean": {
+  "pr": 179528,
+  "by": "yhay81",
+  "since": "2026-12-02T04:50:02Z"
+ },
+ "proofs/oeis-a285388.lean": {
+  "pr": 178759,
+  "by": "DanielZagaynov",
+  "since": "2026-12-02T03:56:17Z"
+ },
+ "proofs/oeis-a305314.lean": {
+  "pr": 178066,
+  "by": "faddat",
+  "since": "2026-12-02T03:07:29Z"
+ },
+ "proofs/mo-208081.lean": {
+  "pr": 177023,
+  "by": "zarnab222-dev",
+  "since": "2026-12-02T01:44:11Z"
+ },
+ "proofs/mo-400792.lean": {
+  "pr": 125112,
+  "by": "SulkBash",
+  "since": "2026-11-29T23:27:48Z"
+ },
+ "proofs/mo-499861.lean": {
+  "pr": 112732,
+  "by": "3e3dev",
+  "since": "2026-11-29T19:07:45Z"
+ },
+ "proofs/mse-2066932.lean": {
+  "pr": 157288,
+  "by": "caa1982",
+  "since": "2026-11-30T14:20:18Z"
+ },
+ "proofs/oeis-a239068.lean": {
+  "pr": 121978,
+  "by": "Ciphore",
+  "since": "2026-11-29T22:11:27Z"
+ },
+ "proofs/oeis-a173515.lean": {
+  "pr": 121507,
+  "by": "Ciphore",
+  "since": "2026-11-29T21:50:50Z"
+ }
+}

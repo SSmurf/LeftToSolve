@@ -1,0 +1,4458 @@
+8 oeis-a245688 @trador01
+8 mo-504415 @eltociear
+8 mo-292841 
+8 oeis-a310556 
+9 oeis-a338095 @JeremyDevs
+9 oeis-a308661 @JeremyDevs
+9 oeis-a026154 @jleguina
+10 oeis-a308644 @JeremyDevs
+10 oeis-a304314 
+10 oeis-a308641 @JeremyDevs
+10 oeis-a304945 @JeremyDevs
+10 oeis-a303932 @JeremyDevs
+10 oeis-a026153 @jleguina
+10 oeis-a304313 
+10 oeis-a303539 @JeremyDevs
+10 oeis-a026152 @jleguina
+10 oeis-a283225 @JeremyDevs
+10 oeis-a176494 @JeremyDevs
+10 oeis-a159825 @trador01
+10 oeis-a153818 @trador01
+10 oeis-a084302 @trador01
+10 oeis-a304312 
+11 oeis-a359199 @JeremyDevs
+11 oeis-a269272 
+11 oeis-a091508 @JeremyDevs
+11 oeis-a045740 @jleguina
+11 mo-290435 
+11 oeis-a027699 @bear20252026
+11 oeis-a128760 @JeremyDevs
+11 oeis-a026155 @jleguina
+11 oeis-a334745 @jatin6
+11 oeis-a226115 @JeremyDevs
+11 oeis-a001498 @Dugongue
+11 arxiv-2404.18237 @SulkBash
+11 oeis-a225577 @JeremyDevs
+11 oeis-a302179 @jleguina
+11 mo-347002 
+11 oeis-a261628 @JeremyDevs
+11 oeis-a230362 @JeremyDevs
+11 mo-156595 
+11 oeis-a313172 
+11 oeis-a206912 @jleguina
+12 oeis-a313033 
+12 oeis-a231631 @JeremyDevs
+12 oeis-a205186 @goncalomsdias
+12 oeis-a352813 @JeremyDevs
+12 oeis-a235140 @JeremyDevs
+12 oeis-a214799 @JeremyDevs
+12 oeis-a315557 @jleguina
+12 oeis-a280814 @JeremyDevs
+12 oeis-a361826 @JeremyDevs
+12 oeis-a315532 @jleguina
+12 oeis-a401168 @JeremyDevs
+12 oeis-a026876 @SSmurf
+12 oeis-a332102 @JeremyDevs
+13 oeis-a338857 @JeremyDevs
+13 oeis-a314287 @jleguina
+13 oeis-a352148 @JeremyDevs
+13 oeis-a193142 @JeremyDevs
+13 oeis-a324309 @JeremyDevs
+13 oeis-a314228 @jleguina
+13 oeis-a220034 @marcusbuffett
+13 oeis-a242292 @JeremyDevs
+13 oeis-a315462 
+13 oeis-a001387 @Dugongue
+13 oeis-a315540 @jleguina
+13 oeis-a005430 @thatoneguy006
+13 arxiv-2508.00946 @SulkBash
+13 oeis-a301303 @JeremyDevs
+13 mo-241558 
+13 oeis-a301376 @JeremyDevs
+13 mo-169046 
+13 oeis-a300908 @JeremyDevs
+13 oeis-a300792 @JeremyDevs
+13 mo-327334 
+14 oeis-a300791 @JeremyDevs
+14 oeis-a181547 @goncalomsdias
+14 oeis-a300362 @JeremyDevs
+14 oeis-a047837 @thatoneguy006
+14 oeis-a300356 @JeremyDevs
+14 oeis-a300360 @JeremyDevs
+14 oeis-a299794 @JeremyDevs
+14 oeis-a300396 @JeremyDevs
+14 mo-431075 
+14 oeis-a253506 
+14 oeis-a314167 @jleguina
+14 oeis-a315322 @jleguina
+14 oeis-a296523 @JeremyDevs
+15 oeis-a263317 @JeremyDevs
+15 oeis-a315683 @jleguina
+15 oeis-a124380 @NOELOO6
+15 oeis-a264866 @JeremyDevs
+15 oeis-a238776 @JeremyDevs
+15 oeis-a001156 @Dugongue
+15 oeis-a233346 @JeremyDevs
+15 mo-474243 @Diffeomorph
+15 oeis-a315645 @jleguina
+15 oeis-a259628 @JeremyDevs
+15 oeis-a232861 @JeremyDevs
+15 oeis-a314140 @jleguina
+15 oeis-a229472 @ppleskov
+15 oeis-a214415 @JeremyDevs
+15 oeis-a201560 @goncalomsdias
+15 oeis-a227576 @JeremyDevs
+16 oeis-a315549 @jleguina
+16 mo-368623 
+16 oeis-a224241 @JeremyDevs
+16 oeis-a227382 @marcusbuffett
+16 oeis-a096091 
+16 oeis-a306289 
+16 oeis-a245691 
+16 oeis-a248175 @JeremyDevs
+16 oeis-a248144 @JeremyDevs
+16 oeis-a315767 @jleguina
+16 oeis-a248143 @JeremyDevs
+16 oeis-a078623 @bear20252026
+16 oeis-a248139 @JeremyDevs
+16 oeis-a248142 @JeremyDevs
+16 oeis-a314236 @jleguina
+16 oeis-a061341 @rleshner
+16 oeis-a315548 @jleguina
+16 oeis-a248137 @JeremyDevs
+16 oeis-a248136 @JeremyDevs
+16 wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold 
+16 oeis-a248133 @JeremyDevs
+17 oeis-a315492 @jleguina
+17 oeis-a202786 @goncalomsdias
+17 oeis-a257497 @JeremyDevs
+17 oeis-a314216 @jleguina
+17 oeis-a235330 @JeremyDevs
+17 oeis-a234963 @JeremyDevs
+17 oeis-a314159 @jleguina
+17 oeis-a313774 @jleguina
+17 oeis-a235703 @JeremyDevs
+17 oeis-a208354 @rgoldman73-dev
+17 oeis-a237127 @JeremyDevs
+17 oeis-a315318 @jleguina
+17 oeis-a265989 
+17 oeis-a122707 @grzegorzfrskiba-hub
+17 arxiv-2312.14661 
+17 oeis-a235614 @JeremyDevs
+17 oeis-a235613 @JeremyDevs
+17 oeis-a315697 @jleguina
+17 oeis-a210480 @JeremyDevs
+18 oeis-a202650 @JeremyDevs
+18 oeis-a315522 @jleguina
+18 oeis-a282570 @JeremyDevs
+18 arxiv-1910.05120 
+18 oeis-a313900 @jleguina
+18 oeis-a286971 @JeremyDevs
+18 oeis-a291150 @JeremyDevs
+18 oeis-a200435 @goncalomsdias
+18 arxiv-2210.11650 
+18 oeis-a291047 @JeremyDevs
+18 oeis-a282561 @JeremyDevs
+18 oeis-a314048 @jleguina
+19 oeis-a292414 @NOELOO6
+19 oeis-a280472 @JeremyDevs
+19 mo-294882 
+19 oeis-a262979 @JeremyDevs
+19 oeis-a313837 @jleguina
+19 oeis-a257474 @JeremyDevs
+19 oeis-a282535 @rleshner
+19 oeis-a200434 @goncalomsdias
+20 mo-237201 
+20 oeis-a242748 @JeremyDevs
+20 oeis-a292395 
+20 oeis-a237453 @JeremyDevs
+20 oeis-a310394 @jleguina
+20 oeis-a283239 @JeremyDevs
+20 oeis-a261653 @JeremyDevs
+20 oeis-a281941 @JeremyDevs
+20 oeis-a315640 @jleguina
+20 mo-418626 
+20 oeis-a010049 @
+20 oeis-a279522 @JeremyDevs
+20 oeis-a276830 @JeremyDevs
+21 mo-181224 
+21 oeis-a350412 
+21 mo-277756 
+21 oeis-a220011 @marcusbuffett
+21 oeis-a312860 @jleguina
+21 oeis-a275300 @JeremyDevs
+21 oeis-a270966 @JeremyDevs
+21 oeis-a269400 @JeremyDevs
+21 oeis-a314807 @jleguina
+21 oeis-a268197 @JeremyDevs
+22 oeis-a263992 @JeremyDevs
+22 oeis-a263107 @JeremyDevs
+22 oeis-a312289 @jleguina
+22 oeis-a263020 @JeremyDevs
+22 oeis-a262945 @JeremyDevs
+22 oeis-a315942 @jleguina
+22 oeis-a263001 @JeremyDevs
+22 oeis-a262954 @JeremyDevs
+23 oeis-a262944 @JeremyDevs
+23 oeis-a262357 @JeremyDevs
+23 oeis-a313969 @jleguina
+23 oeis-a240545 @JeremyDevs
+24 oeis-a203286 @goncalomsdias
+24 oeis-a239936 @JeremyDevs
+24 wpc-smale-7-log-energy 
+25 oeis-a239736 @JeremyDevs
+25 oeis-a311714 @jleguina
+25 oeis-a371113 @rleshner
+26 oeis-a392211 @NOELOO6
+26 oeis-a121878 @JeremyDevs
+26 oeis-a229927 @JeremyDevs
+26 oeis-a314400 @jleguina
+26 oeis-a210528 @JeremyDevs
+26 oeis-a350411 
+27 oeis-a313796 @jleguina
+27 oeis-a322859 @jatin6
+27 oeis-a313896 @jleguina
+27 oeis-a350410 
+27 oeis-a000159 @Dugongue
+27 oeis-a005840 @thatoneguy006
+27 wp-weinstein-conjecture 
+28 oeis-a314839 @jleguina
+28 oeis-a193550 
+28 oeis-a313922 @jleguina
+28 oeis-a003881 @
+28 oeis-a066802 @goncalomsdias
+28 oeis-a315420 @jleguina
+28 mo-237737 
+29 oeis-a310511 @jleguina
+29 wpc-heesch-problem 
+29 oeis-a310512 @jleguina
+29 mo-120980 
+29 mo-72189 @Dugongue
+30 oeis-a310499 @jleguina
+30 wpc-lang-trotter-conjecture 
+30 oeis-a315732 
+30 oeis-a313884 @jleguina
+31 oeis-a138670 @rgoldman73-dev
+31 oeis-a315636 @jleguina
+31 oeis-a373350 @rleshner
+31 oeis-a216359 @goncalomsdias
+31 oeis-a363609 @rleshner
+31 oeis-a314094 @jleguina
+32 oeis-a315271 @jleguina
+32 mo-513417 @Dugongue
+32 oeis-a315738 @jleguina
+32 oeis-a313859 @jleguina
+32 oeis-a315688 @jleguina
+32 oeis-a314098 @jleguina
+32 oeis-a315498 @jleguina
+32 oeis-a313929 @jleguina
+32 oeis-a387084 @NOELOO6
+32 oeis-a310532 @jleguina
+32 oeis-a314234 @jleguina
+33 oeis-a315327 @jleguina
+33 mo-495160 @Dugongue
+33 oeis-a310504 @jleguina
+33 arxiv-2010.05775 @SulkBash
+33 oeis-a292035 
+33 mo-120573 
+33 oeis-a340162 @rleshner
+33 oeis-a310501 @jleguina
+34 oeis-a314127 @jleguina
+34 oeis-a315644 @jleguina
+34 oeis-a315316 @jleguina
+34 mo-151396 
+35 mo-101140 
+35 oeis-a313615 @jleguina
+35 oeis-a065075 @bear20252026
+35 mo-475220 @Dugongue
+35 oeis-a314955 @jleguina
+35 oeis-a315203 @jleguina
+35 erdos-117 @ciphore
+36 oeis-a313145 @jleguina
+36 oeis-a276300 @ppleskov
+36 oeis-a314742 @jleguina
+36 oeis-a275505 @ppleskov
+36 oeis-a315633 @jleguina
+37 mo-473997 @Dugongue
+37 oeis-a313136 @jleguina
+37 oeis-a314712 
+37 oeis-a275229 @ppleskov
+37 oeis-a188474 @thtsben2
+37 oeis-a315679 @jleguina
+37 mo-37782 
+37 oeis-a335711 @marcusbuffett
+37 oeis-a275139 @ppleskov
+37 oeis-a313154 @jleguina
+37 mo-169226 
+38 oeis-a313124 @jleguina
+38 oeis-a312980 @jleguina
+38 oeis-a314849 @jleguina
+38 oeis-a312944 @jleguina
+39 oeis-a315460 @jleguina
+39 mo-120027 
+40 oeis-a313730 @jleguina
+41 oeis-a270924 
+42 oeis-a311385 @jleguina
+42 mo-432164 
+42 oeis-a315741 @jleguina
+42 oeis-a129509 
+42 arxiv-2506.03620 @SulkBash
+42 oeis-a315687 @jleguina
+42 oeis-a195538 @jaredwilder
+42 oeis-a313297 @jleguina
+43 oeis-a167638 
+43 oeis-a313296 @jleguina
+43 mo-514194 
+43 oeis-a315517 @jleguina
+43 oeis-a069852 @goncalomsdias
+43 oeis-a313912 @jleguina
+43 arxiv-2608.00482 
+43 oeis-a315266 @jleguina
+43 oeis-a313646 @jleguina
+44 oeis-a313639 @jleguina
+44 arxiv-2610.05514 
+44 oeis-a313259 @jleguina
+44 oeis-a009843 @goncalomsdias
+44 oeis-a313747 @jleguina
+44 oeis-a314963 @jleguina
+44 mo-508336 
+45 oeis-a311626 
+45 oeis-a314108 @jleguina
+45 arxiv-2608.18006 
+45 oeis-a313707 @jleguina
+45 oeis-a313824 @jleguina
+45 mo-46444 @Dugongue
+45 oeis-a229015 
+45 oeis-a235399 @Haruzame0
+46 oeis-a310393 @jleguina
+46 oeis-a314847 @jleguina
+46 oeis-a311593 @jleguina
+46 mo-119813 
+46 wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations 
+46 oeis-a315001 @jleguina
+46 oeis-a311627 @jleguina
+46 oeis-a204573 @NOELOO6
+47 oeis-a315681 @jleguina
+47 oeis-a312210 @jleguina
+47 oeis-a369425 @thtsben2
+47 oeis-a313698 @jleguina
+47 oeis-a314024 @jleguina
+47 oeis-a312961 @jleguina
+48 mo-448577 @artnoage
+48 oeis-a312950 @jleguina
+48 oeis-a312927 @jleguina
+48 mo-131398 
+48 wp-selberg-s-1-4-conjecture 
+48 oeis-a311553 @jleguina
+48 oeis-a313556 @jleguina
+49 oeis-a022444 @goncalomsdias
+49 oeis-a315850 @jleguina
+49 oeis-a315823 
+49 oeis-a315368 @jleguina
+49 oeis-a310244 @jleguina
+49 oeis-a310089 @jleguina
+49 oeis-a311094 @jleguina
+49 mse-4520132 @SulkBash
+50 oeis-a083942 @Mapika
+50 oeis-a310223 @jleguina
+50 mo-313999 
+51 oeis-a247335 @Salofe
+51 mo-119430 
+51 aist-erdos-squares-in-a-square 
+51 oeis-a189457 @jleguina
+52 oeis-a125172 @timlantin
+52 oeis-a396969 @rleshner
+52 mo-149286 
+52 oeis-a227266 @marcusbuffett
+53 oeis-a397185 @rleshner
+53 oeis-a092905 @Mapika
+54 mo-372345 @artnoage
+54 mo-171746 
+54 oeis-a229014 
+54 oeis-a250404 
+55 oeis-a249709 @Salofe
+56 mo-234468 
+57 mo-204740 @artnoage
+57 oeis-a320416 
+57 oeis-a026596 @jleguina
+57 oeis-a219884 @marcusbuffett
+57 oeis-a188039 @jleguina
+57 oeis-a312933 
+57 oeis-a208034 
+58 wpc-sha-finite 
+58 oeis-a163921 
+58 oeis-a227162 @marcusbuffett
+58 oeis-a255895 
+58 oeis-a124496 @timlantin
+59 oeis-a025486 @RiverMint78
+60 oeis-a315660 
+60 oeis-a097399 @arcstone09
+60 oeis-a311601 
+60 oeis-a110667 @thtsben2
+60 itp-shannon-capacity-c7 @Jott2121
+60 mo-108507 
+61 mo-117657 
+61 mo-344265 
+61 oeis-a026735 @jleguina
+61 mo-167999 
+61 oeis-a026733 @jleguina
+61 mo-186663 
+61 oeis-a310400 
+61 oeis-a026732 @jleguina
+61 oeis-a056862 @timlantin
+61 oeis-a219596 @marcusbuffett
+61 oeis-a026598 @jleguina
+62 oeis-a237168 @JeremyDevs
+62 oeis-a026589 @jleguina
+62 oeis-a237130 @JeremyDevs
+62 oeis-a270594 @JeremyDevs
+62 oeis-a026587 @jleguina
+62 oeis-a210452 @JeremyDevs
+62 oeis-a209315 @JeremyDevs
+62 oeis-a253505 @good
+62 oeis-a209312 @JeremyDevs
+63 mo-406489 @tox5tox5
+63 oeis-a302187 @jleguina
+63 mo-490333 @pmaster
+63 oeis-a302182 @jleguina
+63 mo-133777 
+63 oeis-a293688 @jleguina
+63 mo-297859 @connoranderson
+63 mo-483589 
+64 mo-436170 
+64 wp-hodge-conjecture @Hennyrick
+64 oeis-a214526 @Mapika
+64 oeis-a122045 @jleguina
+64 oeis-a171775 @gaudinfrederic
+64 oeis-a357604 @Chihiro-g
+65 mo-130446 @connoranderson
+65 oeis-a313782 @jleguina
+65 oeis-a314093 @jleguina
+65 mo-220631 
+65 oeis-a226806 @rleshner
+65 oeis-a312926 
+65 oeis-a314220 @jleguina
+65 oeis-a313153 @jleguina
+65 mo-160930 
+65 mo-107534 @SulkBash
+66 oeis-a261440 
+66 oeis-a202865 @mt211211
+66 mo-363158 
+66 oeis-a145656 @VestigeClub
+66 mo-304251 
+66 oeis-a314772 @jleguina
+66 oeis-a386316 @asher-lanzone
+66 oeis-a192787 @JeremyDevs
+66 mo-330620 
+66 oeis-a111181 @JeremyDevs
+66 oeis-a396018 @gblacher2
+66 mse-4806891 @jeonbik
+66 oeis-a323689 @Mapika
+67 oeis-a315135 @jleguina
+67 oeis-a330077 @JeremyDevs
+67 oeis-a133470 @asher-lanzone
+67 oeis-a210650 @JeremyDevs
+67 oeis-a310618 @jleguina
+67 wp-kobon-triangle-problem-on-triangles-in-line-arrangements @ZenithRains
+67 oeis-a203533 @JeremyDevs
+67 oeis-a305058 
+67 oeis-a203529 @JeremyDevs
+67 oeis-a314460 @jleguina
+68 mo-498708 
+68 oeis-a093245 
+68 oeis-a311666 @jleguina
+68 oeis-a301285 @Aryan-Poonacha
+68 oeis-a159804 @JeremyDevs
+68 oeis-a182750 @JeremyDevs
+68 oeis-a080894 @NOELOO6
+68 oeis-a050216 @JeremyDevs
+68 oeis-a110545 @JeremyDevs
+68 oeis-a309392 @hrishikeshio
+68 oeis-a315628 @jleguina
+68 oeis-a312960 
+68 oeis-a375286 @JeremyDevs
+69 oeis-a238289 @JeremyDevs
+69 oeis-a313059 @jleguina
+69 oeis-a343087 
+69 oeis-a152491 @keiichisince1986-bot
+69 mo-165529 @connoranderson
+69 oeis-a248593 @JeremyDevs
+69 oeis-a393024 @gblacher2
+69 oeis-a259789 @JeremyDevs
+69 mo-456483 @jacklarmer
+69 oeis-a248923 @JeremyDevs
+69 oeis-a053182 
+69 oeis-a312105 @jleguina
+69 mo-369569 
+69 oeis-a174034 
+70 oeis-a311647 @jleguina
+70 oeis-a210144 @JeremyDevs
+71 oeis-a229484 @RobVanProd
+71 mo-330781 
+72 oeis-a192056 @JeremyDevs
+72 mo-470348 
+72 oeis-a227917 @VestigeClub
+72 oeis-a213325 @JeremyDevs
+72 oeis-a331491 @RobVanProd
+72 oeis-a311888 @jleguina
+73 mo-507835 
+73 oeis-a213202 @JeremyDevs
+73 oeis-a211190 @JeremyDevs
+73 oeis-a310050 @jleguina
+73 oeis-a211165 @JeremyDevs
+73 oeis-a144256 @jacklarmer
+73 oeis-a210722 @JeremyDevs
+73 oeis-a310018 @jleguina
+73 oeis-a236755 @jacklarmer
+73 oeis-a134003 @luciusacarr
+73 oeis-a210533 @JeremyDevs
+74 oeis-a298040 
+74 oeis-a227016 @Haruzame0
+74 oeis-a126016 @luciusacarr
+74 oeis-a273019 @JeremyDevs
+74 mo-285971 
+74 mo-264599 @artnoage
+74 oeis-a310668 @jleguina
+74 mo-99313 
+74 oeis-a219590 @marcusbuffett
+74 oeis-a239359 @Salofe
+74 oeis-a098301 @luciusacarr
+74 oeis-a394752 @gblacher2
+74 mo-455501 
+74 oeis-a209254 @JeremyDevs
+74 oeis-a311007 @jleguina
+74 oeis-a027171 @vivanpoddar
+75 oeis-a209253 @JeremyDevs
+75 oeis-a310289 @jleguina
+75 oeis-a224258 @prathameshnium
+75 oeis-a324300 @Mapika
+75 mo-115849 
+75 oeis-a103910 @luciusacarr
+75 mse-158293 @SulkBash
+75 mo-373829 
+75 oeis-a310999 @jleguina
+75 oeis-a312556 
+75 oeis-a162171 @Mapika
+75 oeis-a038396 @bear20252026
+75 oeis-a245621 @jacklarmer
+75 mo-354118 
+76 oeis-a223837 @prathameshnium
+76 oeis-a310279 @jleguina
+76 oeis-a311057 
+76 oeis-a224355 @marcusbuffett
+76 oeis-a235682 @JeremyDevs
+76 mo-387203 @connoranderson
+76 oeis-a242950 @JeremyDevs
+76 oeis-a313694 @jleguina
+76 mo-512244 @jacklarmer
+76 oeis-a242753 @JeremyDevs
+76 oeis-a313685 @jleguina
+76 oeis-a311861 
+77 oeis-a001953 @luciusacarr
+77 oeis-a238881 @JeremyDevs
+77 oeis-a311600 
+77 oeis-a026582 @jleguina
+77 oeis-a238878 @JeremyDevs
+77 oeis-a219817 @marcusbuffett
+77 oeis-a023873 @Hennyrick
+77 mo-198610 
+77 oeis-a238597 @JeremyDevs
+77 oeis-a238504 @JeremyDevs
+77 oeis-a224145 @prathameshnium
+77 oeis-a026580 @jleguina
+77 mo-115317 
+77 oeis-a238165 @JeremyDevs
+77 mo-188526 @artnoage
+77 oeis-a059456 @luciusacarr
+77 mo-235737 
+77 oeis-a237815 @JeremyDevs
+77 oeis-a000232 @luciusacarr
+77 oeis-a026573 @jleguina
+78 oeis-a237769 @JeremyDevs
+78 oeis-a026572 @jleguina
+78 oeis-a287683 @petrovortex
+78 oeis-a237706 @JeremyDevs
+78 oeis-a182963 
+78 mo-506695 @petrovortex
+78 oeis-a237705 @JeremyDevs
+78 oeis-a380573 
+78 oeis-a236765 @JeremyDevs
+78 oeis-a002391 @luciusacarr
+78 mo-282627 @artnoage
+78 oeis-a236358 @JeremyDevs
+78 oeis-a078474 @jleguina
+78 oeis-a401045 @siddsg7
+79 oeis-a235924 @JeremyDevs
+79 oeis-a183240 
+79 oeis-a236074 @JeremyDevs
+79 oeis-a302188 @jleguina
+79 oeis-a235912 @JeremyDevs
+79 oeis-a183241 
+79 oeis-a272101 @jleguina
+79 oeis-a235805 @JeremyDevs
+79 oeis-a276068 @vivanpoddar
+79 oeis-a235061 @JeremyDevs
+79 oeis-a059099 @KoaOkano
+79 oeis-a088973 
+80 oeis-a302186 @jleguina
+80 oeis-a016627 @luciusacarr
+80 mo-467261 
+80 oeis-a300872 @HBreitkreutz
+80 oeis-a081693 @jleguina
+80 oeis-a380944 @VestigeClub
+80 mo-257555 
+81 oeis-a014577 @luciusacarr
+81 oeis-a323695 @Mapika
+81 mo-441440 
+81 mo-383985 
+81 oeis-a315520 @jleguina
+81 oeis-a144503 @VestigeClub
+81 mo-165907 
+81 oeis-a007655 @luciusacarr
+82 oeis-a315213 
+82 oeis-a316068 @jleguina
+82 mo-289418 
+82 oeis-a396081 @gblacher2
+82 mo-470929 @Mapika
+82 oeis-a315832 @jleguina
+82 oeis-a207409 
+82 oeis-a315749 @jleguina
+82 oeis-a315748 @jleguina
+82 oeis-a400778 @arcstone09
+82 mo-389688 @artnoage
+82 oeis-a315707 @jleguina
+82 oeis-a314324 
+83 oeis-a271933 
+83 oeis-a315696 @jleguina
+83 oeis-a224138 @marcusbuffett
+83 oeis-a005867 
+83 oeis-a390380 @siddsg7
+83 oeis-a315691 @jleguina
+83 oeis-a271932 
+83 oeis-a180337 @keiichisince1986-bot
+83 oeis-a315690 @jleguina
+83 oeis-a315672 @jleguina
+83 oeis-a271931 
+83 oeis-a325597 @eltociear
+84 mo-492751 @connoranderson
+84 mo-296712 @connoranderson
+84 oeis-a167139 
+84 oeis-a315563 @jleguina
+84 oeis-a392548 @gblacher2
+84 mo-242409 @connoranderson
+84 oeis-a014176 @tkyjpy
+84 arxiv-2410.16660 @jacklarmer
+84 oeis-a181074 
+84 oeis-a315496 @jleguina
+84 oeis-a315546 @jleguina
+84 oeis-a315495 @jleguina
+85 mo-326993 @artnoage
+85 oeis-a060064 @eltociear
+85 oeis-a315487 @jleguina
+86 oeis-a381737 @Mapika
+86 oeis-a268601 @vivanpoddar
+86 oeis-a224025 @marcusbuffett
+86 mo-498167 
+87 oeis-a315343 @jleguina
+87 oeis-a315319 @jleguina
+88 mo-473253 @connoranderson
+88 oeis-a224160 @physbuzz
+88 oeis-a315317 @jleguina
+88 mo-480370 @jacklarmer
+88 mo-389960 @jacklarmer
+88 oeis-a335898 @eltociear
+88 mo-262380 @jacklarmer
+88 mo-426416 
+88 mo-419459 
+88 mo-473849 @eltociear
+88 mo-437111 
+88 arxiv-2505.21222 @jacklarmer
+88 mo-252839 @artnoage
+88 oeis-a315227 @jleguina
+89 mo-116134 
+89 oeis-a315047 @jleguina
+89 mo-108300 
+89 oeis-a314929 @jleguina
+89 oeis-a314945 @jleguina
+89 oeis-a200433 @jacklarmer
+89 oeis-a315501 
+89 mo-374584 @Mapika
+89 mo-450451 @artnoage
+89 oeis-a314840 @jleguina
+89 oeis-a289629 @luciusacarr
+89 oeis-a233252 @Salofe
+89 mo-267669 
+90 oeis-a306652 @luciusacarr
+90 oeis-a315447 
+90 oeis-a314740 @jleguina
+90 oeis-a326478 @luciusacarr
+90 oeis-a314219 @jleguina
+90 oeis-a314203 @jleguina
+90 wpc-one-way-functions 
+90 oeis-a224014 @marcusbuffett
+91 oeis-a315669 
+91 oeis-a181080 
+91 oeis-a314039 @jleguina
+91 oeis-a181070 
+91 oeis-a208641 @marcusbuffett
+91 oeis-a314021 @jleguina
+91 mo-319885 @connoranderson
+91 oeis-a261395 @jacklarmer
+91 oeis-a227012 @Haruzame0
+91 mse-470527 @SulkBash
+91 oeis-a223836 @physbuzz
+91 oeis-a313981 @jleguina
+92 oeis-a313965 @jleguina
+92 mo-138408 @connoranderson
+92 oeis-a298038 
+92 oeis-a219708 @marcusbuffett
+92 oeis-a227122 @marcusbuffett
+92 oeis-a313921 @jleguina
+92 oeis-a244973 @luciusacarr
+92 oeis-a313855 @jleguina
+92 oeis-a313740 @jleguina
+93 oeis-a214900 @luciusacarr
+93 oeis-a229140 @luciusacarr
+93 oeis-a313721 @jleguina
+93 oeis-a353050 
+93 oeis-a218483 @luciusacarr
+93 oeis-a313682 @jleguina
+93 mo-400936 @connoranderson
+93 oeis-a300874 @HBreitkreutz
+93 mo-496220 
+93 oeis-a313614 @jleguina
+93 oeis-a311332 
+93 oeis-a136097 @luciusacarr
+93 oeis-a384819 
+94 oeis-a146126 @VashaTS
+94 oeis-a313524 @jleguina
+94 oeis-a233163 @Salofe
+94 oeis-a313426 @jleguina
+94 oeis-a070814 @sobrien032
+94 oeis-a146125 @VashaTS
+94 arxiv-2605.25743 
+94 oeis-a310378 
+94 oeis-a313295 @jleguina
+94 oeis-a313255 @jleguina
+95 mo-460831 @artnoage
+95 oeis-a146124 @VashaTS
+95 oeis-a316317 
+95 oeis-a146123 @VashaTS
+95 oeis-a313144 @jleguina
+95 oeis-a313241 @jleguina
+95 oeis-a401476 @Qwer2077
+95 oeis-a313097 @jleguina
+95 mo-258803 @connoranderson
+95 oeis-a312981 @jleguina
+95 oeis-a312956 @jleguina
+95 mo-501605 @tox5tox5
+95 oeis-a269103 
+96 oeis-a312948 @jleguina
+96 mo-251576 @connoranderson
+96 mo-128291 
+96 oeis-a312941 @jleguina
+96 oeis-a393997 @gblacher2
+96 mo-473425 
+96 oeis-a312938 @jleguina
+96 arxiv-2607.09555 
+96 oeis-a315303 
+97 oeis-a312484 @jleguina
+97 oeis-a243837 @jacklarmer
+97 mo-409517 @Mapika
+97 oeis-a311993 @jleguina
+97 oeis-a224043 
+97 oeis-a257662 @jacklarmer
+97 oeis-a350905 @jacklarmer
+97 oeis-a224042 
+97 arxiv-2609.13765 
+97 oeis-a311824 @jleguina
+97 oeis-a224041 
+97 mo-490843 
+97 oeis-a311686 @jleguina
+98 oeis-a141771 @vivanpoddar
+98 mo-475957 @connoranderson
+98 mo-107599 @Measure
+98 oeis-a367408 
+98 oeis-a342071 
+98 oeis-a026200 @Mapika
+98 mo-356828 @connoranderson
+98 oeis-a310530 @jleguina
+99 oeis-a310521 @jleguina
+99 oeis-a310509 @jleguina
+99 oeis-a319249 @jacklarmer
+99 oeis-a314377 
+99 oeis-a310502 @jleguina
+99 oeis-a310462 @jleguina
+99 oeis-a310516 
+100 oeis-a310218 @jleguina
+100 oeis-a392667 @gblacher2
+100 oeis-a310040 
+100 oeis-a311491 
+100 oeis-a056053 @eltociear
+100 oeis-a310025 
+100 oeis-a310007 
+100 oeis-a310190 @jleguina
+100 oeis-a219687 @KoaOkano
+100 wpc-k-server-conjecture 
+100 mo-495545 
+100 oeis-a310146 @jleguina
+100 oeis-a268542 @JeremyDevs
+100 oeis-a310374 
+101 oeis-a310117 @jleguina
+101 oeis-a160850 @physbuzz
+101 oeis-a310492 
+101 oeis-a310100 @jleguina
+101 oeis-a310368 
+102 oeis-a342070 
+102 oeis-a166826 @Solfanbtc
+102 oeis-a268622 
+102 oeis-a311344 
+103 oeis-a300871 @HBreitkreutz
+103 oeis-a310031 @jleguina
+103 oeis-a310392 
+103 oeis-a310027 @jleguina
+103 mo-511197 @eltociear
+103 oeis-a361197 @eltociear
+103 oeis-a229750 
+103 oeis-a313754 @jleguina
+104 oeis-a311416 @jleguina
+104 oeis-a309370 @Medrov
+104 oeis-a269658 
+104 oeis-a302178 @jleguina
+104 oeis-a392508 @gblacher2
+104 oeis-a302181 @jleguina
+105 oeis-a229572 
+105 oeis-a311826 
+105 oeis-a328279 @KoaOkano
+105 oeis-a288997 @jleguina
+105 oeis-a315045 
+105 oeis-a006014 @a17n
+105 mo-130089 
+105 oeis-a257948 @jleguina
+106 oeis-a156908 
+106 oeis-a277312 @eltociear
+106 mo-197896 @connoranderson
+106 oeis-a293312 @jleguina
+107 oeis-a156907 
+107 oeis-a374594 @jleguina
+107 mo-106117 
+107 oeis-a160848 @physbuzz
+107 oeis-a315304 
+107 mse-997604 @SulkBash
+107 oeis-a314088 
+107 oeis-a282523 @physbuzz
+107 oeis-a160999 @jleguina
+107 mo-126666 
+107 oeis-a315913 
+107 oeis-a157675 
+107 mo-491242 
+107 oeis-a315306 
+108 oeis-a322042 @Mapika
+108 oeis-a315559 @jleguina
+108 arxiv-2511.19744 @SulkBash
+108 mo-157395 
+108 oeis-a163138 
+108 oeis-a313955 @jleguina
+109 oeis-a086892 
+109 oeis-a223953 @physbuzz
+109 mo-481469 @connoranderson
+109 oeis-a201089 @VashaTS
+109 oeis-a314055 @jleguina
+109 mo-476806 @connoranderson
+109 mo-388967 @Takkun-kohinata
+109 mo-210872 @connoranderson
+109 arxiv-2611.19659 
+109 oeis-a057870 @physbuzz
+109 oeis-a314065 @jleguina
+110 oeis-a314054 @jleguina
+110 oeis-a224137 @marcusbuffett
+110 oeis-a315339 @jleguina
+110 mo-104161 
+110 oeis-a224040 @physbuzz
+110 oeis-a314193 @jleguina
+111 oeis-a214841 
+111 oeis-a232896 @KoaOkano
+111 oeis-a300591 @HBreitkreutz
+111 oeis-a242235 
+111 oeis-a315685 @jleguina
+111 oeis-a223840 @physbuzz
+111 oeis-a192031 @physbuzz
+111 oeis-a314161 @jleguina
+112 oeis-a315511 @jleguina
+113 oeis-a313940 @jleguina
+113 arxiv-2602.07467 
+113 mo-173442 
+113 oeis-a315543 @jleguina
+113 oeis-a315701 @jleguina
+113 oeis-a347063 @Medrov
+113 oeis-a312932 
+113 mo-472523 @Mapika
+114 mo-481528 
+114 oeis-a315541 @jleguina
+114 mo-207139 @connoranderson
+114 mo-428655 @connoranderson
+114 oeis-a314056 @jleguina
+114 oeis-a315320 @jleguina
+115 mo-479628 
+115 mo-487278 @connoranderson
+115 oeis-a315469 @jleguina
+119 oeis-a219520 @KoaOkano
+119 mo-34692 @IsClosed
+119 oeis-a314015 @jleguina
+119 wp-filling-area-conjecture @eltociear
+120 mo-228115 @connoranderson
+120 mo-141953 @jacklarmer
+120 oeis-a393928 @gblacher2
+121 mo-289024 @kmcooke22
+121 oeis-a223835 @physbuzz
+121 mo-342194 
+121 oeis-a311943 @jleguina
+123 oeis-a215944 
+123 oeis-a262443 @Qwer2077
+124 oeis-a178916 @keiichisince1986-bot
+124 oeis-a179295 @keiichisince1986-bot
+124 oeis-a392982 @gblacher2
+124 oeis-a179256 @keiichisince1986-bot
+124 oeis-a179234 @keiichisince1986-bot
+125 mo-66524 @connoranderson
+127 oeis-a068235 @keiichisince1986-bot
+127 mo-448509 @connoranderson
+127 oeis-a068233 @keiichisince1986-bot
+128 oeis-a311088 @jleguina
+129 oeis-a390762 @gblacher2
+129 oeis-a310068 @jleguina
+130 oeis-a224143 @physbuzz
+131 mse-2730611 @jagraj28
+131 erdos-531 @Medrov
+132 oeis-a157996 @jagraj28
+132 mse-214319 @jagraj28
+132 mo-332985 @jagraj28
+132 arxiv-2610.05068 @jagraj28
+132 mo-330734 @jagraj28
+132 arxiv-2303.02832 @jagraj28
+132 oeis-a394957 @jagraj28
+132 mo-206581 @jagraj28
+132 arxiv-2611.07082 @jagraj28
+133 oeis-a377285 @eltociear
+133 mo-338528 @jagraj28
+133 mo-373858 @connoranderson
+133 mo-498823 
+134 oeis-a249833 
+135 mo-409340 @Gh0stBlock
+135 mo-503875 @connoranderson
+135 oeis-a387959 @eltociear
+136 oeis-a055078 @keiichisince1986-bot
+136 oeis-a343099 @jagraj28
+136 mse-1159159 @jagraj28
+136 aist-transcendence-sum-n-over-lucas-2n @jagraj28
+137 oeis-a357291 
+138 oeis-a360587 @eltociear
+138 oeis-a054978 @tczyzycki
+139 mo-504087 @Mapika
+139 oeis-a347943 @eltociear
+140 mo-321567 @connoranderson
+140 mo-103590 @connoranderson
+140 oeis-a102237 @eltociear
+142 grid-prime-labeling 
+142 oeis-a103674 @eltociear
+142 oeis-a344620 @coleman415
+142 oeis-a390791 @luciusacarr
+142 mo-511049 
+142 oeis-a284245 @clementtrecourt
+142 oeis-a273611 @clementtrecourt
+142 oeis-a094336 @EmircanEsen
+142 oeis-a098700 @Dugongue
+143 oeis-a087318 @Dugongue
+143 oeis-a096291 @Dugongue
+143 oeis-a046040 @Dugongue
+143 oeis-a006255 @Dugongue
+143 oeis-a086398 @Dugongue
+143 oeis-a004825 @Dugongue
+143 oeis-a074943 @Dugongue
+143 oeis-a007944 @Dugongue
+145 mo-314826 @connoranderson
+146 oeis-a314259 @jleguina
+146 oeis-a315598 @jleguina
+148 oeis-a343268 @keiichisince1986-bot
+148 oeis-a351221 @keiichisince1986-bot
+148 oeis-a350714 @keiichisince1986-bot
+149 oeis-a351338 @keiichisince1986-bot
+149 mse-383606 @eltociear
+149 oeis-a315617 @jleguina
+149 oeis-a271254 @clementtrecourt
+149 oeis-a047222 @Dugongue
+149 oeis-a045575 @Dugongue
+149 oeis-a283585 @clementtrecourt
+149 oeis-a047926 @Dugongue
+150 oeis-a003285 @Dugongue
+152 oeis-a390730 @gblacher2
+153 wpc-illumination-conjecture @jagraj28
+153 mo-415812 
+153 mo-284994 @connoranderson
+153 oeis-a047160 @cjchaffin
+153 mo-178758 @connoranderson
+153 oeis-a083178 @esracummings31-blip
+154 oeis-a360925 
+154 wp-borromean-rings @konradsiebor
+154 mo-481671 
+154 oeis-a007972 @Dugongue
+154 oeis-a071234 @Dugongue
+154 oeis-a101364 @Dugongue
+154 oeis-a102084 @Dugongue
+154 oeis-a394059 @luciusacarr
+154 mo-380153 @keiichisince1986-bot
+154 oeis-a090534 @Dugongue
+154 oeis-a049125 @Dugongue
+154 oeis-a054726 @Dugongue
+154 oeis-a087201 @Dugongue
+154 oeis-a035615 @Dugongue
+154 oeis-a072296 @Dugongue
+154 mo-445082 @connoranderson
+155 oeis-a223633 @physbuzz
+158 oeis-a073272 @Dugongue
+158 mse-3198101 @Dugongue
+159 oeis-a375262 @studer
+159 oeis-a000531 @tczyzycki
+159 oeis-a120275 @divmxnd0x
+159 mo-218359 
+159 oeis-a210527 @altalexlt-dot
+159 oeis-a089743 @Dugongue
+160 oeis-a390818 @gblacher2
+160 oeis-a236423 @studer
+160 mo-315679 @matteotalluri1998-cell
+160 mo-332636 @connoranderson
+161 oeis-a130568 @Olivier31200
+162 aist-rank-4x4-matrix-multiplication-char0 @eltociear
+162 oeis-a390795 @gblacher2
+162 oeis-a346154 @keiichisince1986-bot
+162 mo-199797 
+163 oeis-a366048 @keiichisince1986-bot
+163 oeis-a178307 @keiichisince1986-bot
+163 mo-511761 
+163 oeis-a237414 @chmillera-hub
+163 oeis-a334838 @chmillera-hub
+163 oeis-a242750 @chmillera-hub
+164 oeis-a072633 @Dugongue
+164 oeis-a076481 @Dugongue
+164 oeis-a245305 @chmillera-hub
+164 opg-linear-hypergraphs-with-dimension-3 @studer
+164 oeis-a259504 @chmillera-hub
+165 mo-501419 
+165 oeis-a300751 @keiichisince1986-bot
+165 mo-294123 @connoranderson
+165 oeis-a072849 @cjchaffin
+165 mo-279044 
+166 oeis-a085114 @Dugongue
+166 oeis-a083470 @Dugongue
+166 oeis-a111027 @keiichisince1986-bot
+166 oeis-a332300 
+166 oeis-a072342 @Dugongue
+166 oeis-a066812 @Dugongue
+166 oeis-a047363 @Dugongue
+166 oeis-a081362 @Dugongue
+166 oeis-a357558 
+166 oeis-a291455 @keiichisince1986-bot
+166 oeis-a301891 @keiichisince1986-bot
+167 oeis-a343950 @keiichisince1986-bot
+168 mo-481310 
+169 opg-monadic-second-order-logic-with-cardinality-predicates @eltociear
+170 oeis-a342839 @HBreitkreutz
+170 oeis-a193262 @AlfredMelson
+170 oeis-a026364 @Dugongue
+170 oeis-a085298 @Dugongue
+170 oeis-a037069 @Dugongue
+170 oeis-a256776 @chmillera-hub
+170 oeis-a080262 @Dugongue
+173 mo-230174 @Dugongue
+173 oeis-a081319 @Dugongue
+174 oeis-a358618 
+176 oeis-a322293 
+176 oeis-a321862 
+176 oeis-a321861 
+176 oeis-a317551 
+176 mo-23163 
+176 oeis-a307818 
+177 oeis-a304822 
+177 oeis-a286302 
+177 oeis-a269737 
+178 mo-480628 @tox5tox5
+178 oeis-a261525 
+178 oeis-a203182 @AlfredMelson
+179 oeis-a242802 
+179 oeis-a238733 @coleman415
+179 wp-berge-conjecture @yuka30240
+179 opg-point-sets-with-no-empty-pentagon @Dugongue
+179 oeis-a094709 @Dugongue
+179 oeis-a083567 @Dugongue
+179 oeis-a062730 @Dugongue
+179 oeis-a176549 @cjchaffin
+179 oeis-a069228 @Dugongue
+179 oeis-a267211 @clementtrecourt
+179 oeis-a007980 @Dugongue
+180 oeis-a124571 
+180 oeis-a223925 
+180 oeis-a214796 
+181 oeis-a110096 @tczyzycki
+181 oeis-a214794 
+181 oeis-a214196 
+181 oeis-a283617 @azmiozgen
+181 oeis-a166246 
+182 oeis-a109464 
+182 oeis-a370101 @natefelix1
+182 oeis-a081692 @Dugongue
+182 arxiv-1805.05736 @ZenimXD
+182 oeis-a024417 @Dugongue
+182 oeis-a075343 @Dugongue
+182 oeis-a140357 @eltociear
+182 oeis-a075344 
+182 oeis-a037055 
+183 mo-225929 
+183 burdzy-synchronous-coupling-exterior-of-disc @pmaster
+183 mo-360496 
+183 oeis-a037065 @Dugongue
+183 oeis-a091155 @Dugongue
+183 oeis-a001419 @Dugongue
+184 oeis-a284343 @azmiozgen
+184 oeis-a397790 @AlfredMelson
+184 oeis-a308662 @keiichisince1986-bot
+184 oeis-a280455 @keiichisince1986-bot
+184 oeis-a338094 @keiichisince1986-bot
+184 oeis-a073369 @eltociear
+185 oeis-a337082 @keiichisince1986-bot
+185 oeis-a172287 @unserus
+185 oeis-a238939 @keiichisince1986-bot
+185 oeis-a068540 @Dugongue
+185 oeis-a037059 @Dugongue
+185 oeis-a209236 
+185 oeis-a083876 @Dugongue
+185 oeis-a072924 @Dugongue
+186 oeis-a401477 @keiichisince1986-bot
+186 oeis-a401478 @keiichisince1986-bot
+186 oeis-a103362 @tczyzycki
+186 oeis-a253490 
+186 wpc-x-plus-y-sorting @eltociear
+187 oeis-a239617 @JeremyDevs
+187 oeis-a237496 @JeremyDevs
+187 oeis-a235508 @JeremyDevs
+187 oeis-a073330 @eltociear
+188 oeis-a235187 @JeremyDevs
+188 mo-490214 
+188 oeis-a231883 @JeremyDevs
+188 oeis-a304523 @JeremyDevs
+190 oeis-a351617 @JeremyDevs
+191 oeis-a395284 @gblacher2
+191 oeis-a181147 @azmiozgen
+191 oeis-a349992 @JeremyDevs
+191 oeis-a349945 @JeremyDevs
+191 oeis-a349943 @JeremyDevs
+191 oeis-a349942 @JeremyDevs
+192 oeis-a347824 @JeremyDevs
+192 oeis-a275235 @eltociear
+192 oeis-a347562 @JeremyDevs
+192 oeis-a347865 @JeremyDevs
+192 oeis-a346643 @JeremyDevs
+193 oeis-a343862 @JeremyDevs
+193 oeis-a343400 @JeremyDevs
+193 oeis-a338687 @JeremyDevs
+194 oeis-a308342 @JeremyDevs
+194 oeis-a306471 @JeremyDevs
+194 oeis-a392775 @gblacher2
+194 oeis-a338103 @keiichisince1986-bot
+194 oeis-a306460 @JeremyDevs
+194 oeis-a306439 @JeremyDevs
+194 oeis-a306260 @JeremyDevs
+195 oeis-a306249 @JeremyDevs
+195 oeis-a306242 @JeremyDevs
+195 wpc-dynamic-optimality @RiverMint78
+195 oeis-a300510 @JeremyDevs
+195 oeis-a337247 @azmiozgen
+195 oeis-a297995 @JeremyDevs
+196 oeis-a290491 @JeremyDevs
+196 oeis-a282463 @JeremyDevs
+196 oeis-a398768 
+196 oeis-a282426 @JeremyDevs
+197 oeis-a379725 
+197 oeis-a379724 
+197 oeis-a282161 @JeremyDevs
+197 oeis-a336982 @azmiozgen
+197 oeis-a357741 
+198 oeis-a396234 @gblacher2
+198 oeis-a282947 @JeremyDevs
+198 oeis-a347228 
+199 oeis-a298943 
+199 oeis-a282014 @JeremyDevs
+199 oeis-a329105 @azmiozgen
+199 oeis-a282539 
+199 oeis-a278741 
+199 oeis-a282013 @JeremyDevs
+199 oeis-a281659 @JeremyDevs
+199 oeis-a280356 @JeremyDevs
+199 wp-bombieri-lang-conjecture @studer
+200 oeis-a276415 @JeremyDevs
+200 oeis-a275738 @JeremyDevs
+200 burdzy-brownian-trace-arcs-finite-intersection @pmaster
+200 oeis-a275678 @JeremyDevs
+200 oeis-a085774 @HBreitkreutz
+201 oeis-a307812 @darealpandaboi
+201 oeis-a275676 @JeremyDevs
+201 oeis-a253631 
+201 oeis-a275471 @JeremyDevs
+201 oeis-a379399 @darealpandaboi
+201 oeis-a336981 @azmiozgen
+201 oeis-a275344 @JeremyDevs
+201 oeis-a335226 @darealpandaboi
+201 oeis-a253178 
+201 oeis-a335250 @darealpandaboi
+201 mo-306760 
+202 oeis-a275299 @JeremyDevs
+202 oeis-a335360 @darealpandaboi
+202 oeis-a275298 @JeremyDevs
+202 aist-difference-bases-constant @eltociear
+202 oeis-a275150 @JeremyDevs
+202 oeis-a195378 @cblly
+202 oeis-a273917 @JeremyDevs
+202 oeis-a329107 @azmiozgen
+202 oeis-a273404 @JeremyDevs
+203 oeis-a234429 @cblly
+203 oeis-a273134 @JeremyDevs
+203 oeis-a273108 @JeremyDevs
+203 oeis-a110278 
+203 arxiv-2610.32789 @jagraj28
+203 oeis-a334811 @jagraj28
+203 oeis-a273107 @JeremyDevs
+203 oeis-a109875 
+203 oeis-a367857 @cblly
+203 oeis-a099940 
+203 mse-4887134 @jagraj28
+204 oeis-a272888 @JeremyDevs
+204 oeis-a338139 @keiichisince1986-bot
+204 oeis-a328786 @azmiozgen
+205 oeis-a085123 
+205 oeis-a030173 
+205 oeis-a272332 @JeremyDevs
+205 oeis-a280153 @keiichisince1986-bot
+205 oeis-a263613 @cblly
+206 oeis-a300708 @keiichisince1986-bot
+206 oeis-a271824 @JeremyDevs
+206 oeis-a281826 @keiichisince1986-bot
+206 oeis-a282562 @keiichisince1986-bot
+206 oeis-a271724 @JeremyDevs
+207 oeis-a349787 @keiichisince1986-bot
+207 oeis-a271510 @JeremyDevs
+207 oeis-a282933 @keiichisince1986-bot
+207 oeis-a306462 @JeremyDevs
+207 oeis-a335624 @JeremyDevs
+207 oeis-a308818 @rpabani
+208 oeis-a322070 @rpabani
+208 oeis-a335641 @JeremyDevs
+208 oeis-a374606 @azmiozgen
+208 oeis-a334138 @JeremyDevs
+208 oeis-a306239 @JeremyDevs
+208 oeis-a281939 @JeremyDevs
+209 oeis-a272977 @JeremyDevs
+209 oeis-a273875 @JeremyDevs
+209 oeis-a279612 @JeremyDevs
+209 oeis-a282091 @JeremyDevs
+210 oeis-a275824 @JeremyDevs
+210 oeis-a273826 @JeremyDevs
+210 oeis-a281975 @JeremyDevs
+210 oeis-a272620 @JeremyDevs
+211 oeis-a271169 @JeremyDevs
+211 oeis-a271076 @JeremyDevs
+211 oeis-a270921 @JeremyDevs
+211 oeis-a270616 @JeremyDevs
+212 oeis-a339061 
+213 oeis-a338790 @darealpandaboi
+213 oeis-a214922 @darealpandaboi
+213 oeis-a401609 @gblacher2
+214 oeis-a298607 @darealpandaboi
+214 oeis-a282172 
+214 oeis-a266968 @JeremyDevs
+215 oeis-a253233 
+215 oeis-a371652 @azmiozgen
+215 oeis-a262985 @JeremyDevs
+215 oeis-a250093 
+215 oeis-a290639 @JeremyDevs
+215 oeis-a239579 
+215 oeis-a262976 @JeremyDevs
+216 oeis-a239546 
+216 oeis-a270469 @JeremyDevs
+216 oeis-a185351 
+216 oeis-a237817 @JeremyDevs
+216 oeis-a237253 @JeremyDevs
+216 oeis-a179892 
+216 wp-grunbaum-nash-williams-conjecture @Folqr
+216 mo-294527 @thematthewdunlop-cpu
+217 oeis-a276711 @JeremyDevs
+217 oeis-a168568 
+217 mo-514729 
+217 oeis-a182663 @JeremyDevs
+217 oeis-a168375 
+217 oeis-a155214 
+218 oeis-a396527 @gblacher2
+218 oeis-a283269 @azmiozgen
+218 oeis-a109994 
+218 oeis-a283366 @azmiozgen
+218 oeis-a068890 
+218 itp-relay-channel @eltociear
+219 oeis-a247034 @eltociear
+219 oeis-a283299 @azmiozgen
+219 oeis-a262785 @JeremyDevs
+219 oeis-a065026 @cblly
+219 oeis-a303428 @JeremyDevs
+220 oeis-a275648 @JeremyDevs
+221 wp-decidable @Dolcruz
+221 oeis-a275409 @JeremyDevs
+221 oeis-a275301 @JeremyDevs
+222 oeis-a275297 @JeremyDevs
+222 oeis-a308376 @biondadave
+222 oeis-a274007 @JeremyDevs
+222 oeis-a401787 @gblacher2
+222 mo-302095 @JeremyDevs
+222 oeis-a271365 @JeremyDevs
+222 oeis-a238459 @eltociear
+223 oeis-a152829 @darealpandaboi
+223 mo-415268 @JeremyDevs
+223 oeis-a113318 @darealpandaboi
+223 oeis-a271106 @JeremyDevs
+223 oeis-a117547 @cblly
+223 oeis-a155190 @darealpandaboi
+223 mo-74932 @JeremyDevs
+224 oeis-a270559 @biondadave
+224 oeis-a271099 @JeremyDevs
+224 mo-376777 @JeremyDevs
+224 oeis-a283196 @azmiozgen
+224 oeis-a271026 @JeremyDevs
+225 mo-266492 @witeg4
+225 oeis-a270566 @JeremyDevs
+225 oeis-a282972 @azmiozgen
+225 mse-2749067 @treybeathard-jpg
+225 oeis-a238458 @eltociear
+226 oeis-a270533 @JeremyDevs
+226 oeis-a334339 @biondadave
+226 oeis-a282545 @azmiozgen
+226 oeis-a262827 @JeremyDevs
+227 oeis-a262816 @JeremyDevs
+227 oeis-a395522 
+227 oeis-a307244 @JeremyDevs
+228 oeis-a256555 @JeremyDevs
+228 oeis-a187563 @darealpandaboi
+228 mse-95119 @thematthewdunlop-cpu
+228 oeis-a308950 @biondadave
+228 oeis-a241844 @JeremyDevs
+228 oeis-a262982 @JeremyDevs
+228 oeis-a236192 @eltociear
+228 oeis-a134650 @darealpandaboi
+228 mo-460794 
+228 oeis-a133802 @darealpandaboi
+228 mo-507228 
+228 oeis-a200652 @darealpandaboi
+228 mo-513823 
+228 oeis-a262311 @JeremyDevs
+229 oeis-a293833 @JeremyDevs
+229 oeis-a236480 @eltociear
+229 oeis-a304689 @JeremyDevs
+230 oeis-a303821 @JeremyDevs
+230 arxiv-2107.09838 @tox5tox5
+230 oeis-a213980 @JeremyDevs
+230 oeis-a242976 @JeremyDevs
+230 mo-509684 
+231 oeis-a236548 @JeremyDevs
+231 oeis-a085588 
+231 oeis-a238643 @JeremyDevs
+231 oeis-a300219 @azmiozgen
+232 oeis-a235189 @JeremyDevs
+232 mo-424812 @Rob1Ham
+232 oeis-a336431 @Krgrocon
+232 mo-334162 @Rob1Ham
+232 oeis-a182662 @JeremyDevs
+235 oeis-a299924 @azmiozgen
+235 oeis-a373097 @jiyongparkphysics
+236 oeis-a392283 @gblacher2
+237 oeis-a300139 @azmiozgen
+237 oeis-a299537 @azmiozgen
+239 oeis-a333820 @JeremyDevs
+239 oeis-a301314 @azmiozgen
+239 oeis-a390839 @gblacher2
+240 oeis-a300844 @azmiozgen
+240 mo-230473 @antonumias24-tech
+241 oeis-a393306 @gblacher2
+241 wpc-jacobi-bound-conjecture @eltociear
+241 mo-501356 
+241 oeis-a306383 @azmiozgen
+242 oeis-a300448 @azmiozgen
+242 mo-450771 
+243 oeis-a308934 @azmiozgen
+245 oeis-a400171 
+245 oeis-a218007 @azmiozgen
+247 oeis-a276825 @azmiozgen
+247 oeis-a154290 @JeremyDevs
+247 oeis-a154263 @JeremyDevs
+248 oeis-a099188 
+249 oeis-a303234 @azmiozgen
+251 oeis-a390799 @gblacher2
+251 mo-65487 @antonumias24-tech
+251 oeis-a266548 @azmiozgen
+252 oeis-a395008 @gblacher2
+253 oeis-a204844 @darealpandaboi
+253 oeis-a196750 @darealpandaboi
+253 mo-338963 
+253 oeis-a266152 @azmiozgen
+253 mo-337981 
+254 oeis-a399307 @gblacher2
+254 oeis-a266003 @azmiozgen
+255 oeis-a317518 
+255 mse-1022617 
+255 oeis-a374911 
+255 oeis-a096913 @darealpandaboi
+255 oeis-a124868 @azmiozgen
+255 arxiv-1907.10896 @tox5tox5
+256 oeis-a236508 @eltociear
+256 mo-315828 
+257 mo-432432 
+257 mo-450483 
+257 oeis-a237839 @eltociear
+257 oeis-a079629 @azmiozgen
+258 oeis-a360053 @azmiozgen
+259 aist-latin-square-imbalance-1-mod-3 @eltociear
+259 oeis-a236541 @eltociear
+259 oeis-a090303 @darealpandaboi
+260 oeis-a071089 @darealpandaboi
+260 oeis-a227249 @azmiozgen
+261 oeis-a211163 @bmendonca3
+261 mse-3271457 
+262 oeis-a236573 @eltociear
+262 oeis-a102297 @azmiozgen
+262 mo-462681 
+262 oeis-a397445 @gblacher2
+263 oeis-a002071 
+263 mo-26890 
+263 oeis-a273796 @clementtrecourt
+263 oeis-a273489 @clementtrecourt
+263 mo-85383 
+263 oeis-a087583 @cjchaffin
+263 mo-194207 @AgentsAlex
+263 oeis-a119356 
+263 oeis-a005235 @divmxnd0x
+263 oeis-a062772 @cjchaffin
+263 mse-4445539 @Dugongue
+263 oeis-a084758 @Dugongue
+264 mo-248604 @Hyvok
+265 oeis-a263023 @azmiozgen
+265 oeis-a399492 @gblacher2
+266 mo-393113 
+266 mo-452005 
+266 mo-480766 
+266 oeis-a236468 @eltociear
+267 oeis-a399743 @gblacher2
+267 oeis-a216497 @darealpandaboi
+267 arxiv-2506.01830 @SulkBash
+267 oeis-a358318 @darealpandaboi
+268 oeis-a237203 @eltociear
+268 oeis-a242441 @azmiozgen
+269 oeis-a372263 @unserus
+269 oeis-a107740 
+269 oeis-a267549 @azmiozgen
+269 oeis-a237260 @eltociear
+270 oeis-a242242 @biondadave
+270 oeis-a237259 @eltociear
+271 oeis-a303432 @biondadave
+271 oeis-a309129 @azmiozgen
+272 oeis-a398551 @azmiozgen
+273 mse-3196785 @Dugongue
+273 mse-3040258 @Dugongue
+273 oeis-a358922 @unserus
+274 oeis-a103677 @azmiozgen
+274 oeis-a393710 @darealpandaboi
+274 oeis-a260411 @darealpandaboi
+274 oeis-a226955 @darealpandaboi
+275 oeis-a373616 @darealpandaboi
+275 oeis-a373613 @darealpandaboi
+275 oeis-a373610 @darealpandaboi
+275 oeis-a373867 @azmiozgen
+275 oeis-a373443 @darealpandaboi
+276 oeis-a091892 
+276 oeis-a088249 @Dugongue
+276 oeis-a228616 @hiattco
+276 oeis-a093681 @Dugongue
+276 oeis-a048270 @Dugongue
+276 oeis-a088144 @Dugongue
+276 oeis-a059998 @Dugongue
+276 oeis-a083561 @Dugongue
+276 oeis-a256838 @chmillera-hub
+276 oeis-a072177 @Dugongue
+276 oeis-a071823 @Dugongue
+276 oeis-a046927 @Dugongue
+277 oeis-a072220 @Dugongue
+277 oeis-a019335 @Dugongue
+277 oeis-a010331 @Dugongue
+277 oeis-a085574 @EmircanEsen
+277 oeis-a343384 
+277 oeis-a210681 @darealpandaboi
+278 oeis-a391037 
+278 oeis-a236552 @darealpandaboi
+278 oeis-a215642 @darealpandaboi
+278 oeis-a272575 @azmiozgen
+278 mo-515540 
+279 oeis-a094913 @mscheuern
+279 oeis-a137997 @darealpandaboi
+280 oeis-a035062 @darealpandaboi
+281 oeis-a112388 @darealpandaboi
+281 oeis-a391805 
+281 oeis-a380070 @darealpandaboi
+281 oeis-a093538 @darealpandaboi
+281 oeis-a380455 
+281 oeis-a329446 @unserus
+283 oeis-a113604 @cjchaffin
+283 oeis-a078611 @Dugongue
+283 oeis-a111151 @azmiozgen
+284 oeis-a276464 @azmiozgen
+284 oeis-a308623 @keiichisince1986-bot
+284 mo-226001 @Dugongue
+284 oeis-a085929 @Dugongue
+285 oeis-a274605 @azmiozgen
+285 mo-490051 
+286 oeis-a354682 @unserus
+286 mo-491563 
+286 mo-504184 @MacChan1203
+286 oeis-a338686 
+286 oeis-a352743 
+286 oeis-a393931 @luciusacarr
+286 mo-487119 
+287 oeis-a102483 @azmiozgen
+287 mo-509986 
+287 opg-the-robustness-of-the-tensor-product-0 
+287 oeis-a086538 @Dugongue
+287 oeis-a020481 @EmircanEsen
+287 oeis-a267824 
+288 mo-331984 
+288 oeis-a352503 @keiichisince1986-bot
+288 oeis-a277028 @keiichisince1986-bot
+288 oeis-a392575 @luciusacarr
+288 mo-506803 @Hyvok
+288 opg-unconditional-derandomization-of-mathcal-am @Dugongue
+288 oeis-a080435 @Dugongue
+288 oeis-a095231 @Dugongue
+288 wp-bass-conjecture-on-the-finite-generation-of-certain-algebraic-k-groups @yuka30240
+288 oeis-a217501 @cjchaffin
+288 oeis-a080469 @Dugongue
+288 oeis-a069198 @Dugongue
+288 oeis-a067182 @Dugongue
+288 oeis-a074100 @Dugongue
+288 oeis-a217499 @cjchaffin
+288 oeis-a067864 @Dugongue
+288 oeis-a034950 @Dugongue
+288 oeis-a047949 @Dugongue
+288 oeis-a022493 @Dugongue
+289 oeis-a338472 
+289 oeis-a389335 @rpabani
+289 oeis-a260946 
+290 mo-474015 
+291 oeis-a297293 @schulzee
+292 oeis-a371561 @azmiozgen
+292 mo-433154 
+294 oeis-a352480 @unserus
+294 oeis-a057896 @azmiozgen
+294 oeis-a005843 @diegopluna
+294 oeis-a393798 @gblacher2
+294 oeis-a386893 
+294 oeis-a025529 @Dugongue
+294 mse-705193 @Dugongue
+295 oeis-a159578 
+295 mo-320354 @MMexicann
+296 oeis-a202940 @azmiozgen
+296 oeis-a380681 
+296 oeis-a095029 @Dugongue
+296 oeis-a077220 @Dugongue
+296 oeis-a294652 @rpabani
+297 mo-473441 
+297 oeis-a131194 
+297 mo-468790 @MMexicann
+297 oeis-a362018 @azmiozgen
+297 mo-468250 @MMexicann
+298 oeis-a293663 @keiichisince1986-bot
+298 oeis-a240712 @cjchaffin
+298 oeis-a390118 
+298 oeis-a090079 @jagong-cmu
+298 oeis-a230223 @azmiozgen
+298 oeis-a138220 
+299 oeis-a265482 @prasledi
+299 arxiv-2609.05358 
+299 oeis-a090975 @Dugongue
+299 oeis-a065806 @jagraj28
+299 oeis-a212294 @iancbaer
+299 oeis-a089610 @Dugongue
+299 oeis-a073520 @Dugongue
+299 oeis-a321576 
+300 oeis-a351579 @unserus
+300 oeis-a230227 @prasledi
+301 oeis-a267826 @azmiozgen
+301 oeis-a225091 @prasledi
+301 oeis-a272617 @prasledi
+301 oeis-a256387 @azmiozgen
+302 mo-45742 @witeg4
+302 oeis-a129364 @cjchaffin
+302 oeis-a168417 @unserus
+302 oeis-a375580 @ceejcake
+302 oeis-a168327 @unserus
+303 mse-870912 @Dugongue
+303 oeis-a014092 @Dugongue
+303 oeis-a053001 @Dugongue
+303 oeis-a030210 @Dugongue
+303 oeis-a019609 @Dugongue
+303 mse-4399939 @Dugongue
+303 arxiv-2007.06066 
+303 oeis-a272417 @clementtrecourt
+303 oeis-a048610 @Nir135
+304 oeis-a131629 @azmiozgen
+304 oeis-a271620 
+304 oeis-a271623 
+304 oeis-a237184 @eltociear
+305 oeis-a131627 @azmiozgen
+305 oeis-a236460 @eltociear
+305 wp-earth-moon-problem @eltociear
+305 mse-2490483 @jagraj28
+306 oeis-a129813 @cjchaffin
+306 oeis-a131625 @azmiozgen
+306 mo-513120 @witeg4
+306 oeis-a401046 @gblacher2
+306 oeis-a046052 @Dugongue
+307 oeis-a257886 
+307 oeis-a212487 
+307 oeis-a349661 
+307 oeis-a306606 
+307 oeis-a347531 @unserus
+310 oeis-a131618 @azmiozgen
+310 oeis-a186860 @gdyan2022
+310 oeis-a236456 @eltociear
+310 oeis-a073631 @unserus
+310 oeis-a266736 @blakestone-x
+310 oeis-a080149 @Bondyboy2001
+310 oeis-a090086 @Dugongue
+310 oeis-a083434 @Dugongue
+310 oeis-a007414 @Dugongue
+310 oeis-a243957 @cjchaffin
+311 oeis-a224001 @ivillar
+311 oeis-a305934 @EtienneLefranc
+311 oeis-a117339 
+311 oeis-a189025 @MMexicann
+311 mse-3897185 @jagraj28
+312 oeis-a121861 @cjchaffin
+312 oeis-a097083 @Dugongue
+312 oeis-a088502 @unserus
+312 oeis-a304522 @EtienneLefranc
+313 oeis-a247342 @eltociear
+313 oeis-a377808 
+313 oeis-a184541 @ivillar
+313 oeis-a304034 
+313 oeis-a223734 @EtienneLefranc
+313 oeis-a111488 
+313 oeis-a394500 @azmiozgen
+314 oeis-a223733 @EtienneLefranc
+314 oeis-a079321 @divmxnd0x
+314 oeis-a076361 @unserus
+314 oeis-a066023 @gblacher2
+314 mo-363834 
+314 oeis-a086447 @cjchaffin
+314 oeis-a102751 @Bondyboy2001
+314 oeis-a341658 @hiattco
+315 oeis-a072341 @Dugongue
+315 oeis-a087200 @Dugongue
+315 oeis-a005278 @Dugongue
+315 oeis-a270985 @clementtrecourt
+315 mo-429627 
+315 mo-264127 
+315 oeis-a238766 @eltociear
+315 oeis-a391563 @azmiozgen
+315 oeis-a330488 @unserus
+315 oeis-a223732 @EtienneLefranc
+316 oeis-a187714 @gdyan2022
+316 oeis-a210210 @azmiozgen
+316 arxiv-2010.01390 @tox5tox5
+316 oeis-a014573 @EtienneLefranc
+317 oeis-a223175 @EtienneLefranc
+317 oeis-a263321 @azmiozgen
+317 oeis-a223833 @ivillar
+317 oeis-a382054 @azmiozgen
+317 opg-mso-alternation-hierarchy-over-pictures 
+317 oeis-a214496 
+318 oeis-a237768 @eltociear
+318 oeis-a220290 @prasledi
+318 itp-broadcast-channel @eltociear
+319 oeis-a356756 @unserus
+320 oeis-a233359 @gblacher2
+320 oeis-a234567 @gblacher2
+320 opg-fixed-point-logic-with-counting @Formula
+320 oeis-a285797 @keiichisince1986-bot
+320 oeis-a180646 @gblacher2
+320 mo-121687 
+321 oeis-a100481 @cjchaffin
+321 oeis-a281543 @ceejcake
+321 oeis-a178253 @cjchaffin
+321 mo-515744 
+321 oeis-a073659 @cjchaffin
+322 oeis-a341669 @unserus
+322 wpc-exponential-closedness @Dugongue
+322 oeis-a098034 @Dugongue
+322 oeis-a285796 @ovolee37
+322 oeis-a019294 @Dugongue
+322 oeis-a092950 @Dugongue
+322 oeis-a071868 @Dugongue
+322 oeis-a069218 @Dugongue
+322 oeis-a256777 @unserus
+322 oeis-a087379 @Dugongue
+322 oeis-a035050 @Dugongue
+322 oeis-a031934 @Dugongue
+322 oeis-a032446 @Dugongue
+322 oeis-a006234 @Dugongue
+322 oeis-a006077 @Dugongue
+322 oeis-a002072 @Dugongue
+322 oeis-a051602 @Dugongue
+322 oeis-a049488 @Dugongue
+323 oeis-a228865 @chmillera-hub
+324 oeis-a065376 @EmircanEsen
+324 oeis-a265402 
+324 oeis-a220949 
+325 oeis-a308584 
+325 oeis-a280386 
+325 oeis-a237588 @sntntHb
+326 mo-267191 @aroth01
+327 oeis-a253176 @azmiozgen
+327 oeis-a205649 @prasledi
+328 oeis-a127329 @PEELY350
+329 oeis-a317058 @azmiozgen
+342 mo-92421 
+342 oeis-a242207 @coleman415
+342 oeis-a261583 @divmxnd0x
+342 oeis-a002106 @mwhuss
+342 opg-rank-vs-genus 
+342 wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function @mwhuss
+342 oeis-a236256 @gblacher2
+342 oeis-a108393 @divmxnd0x
+342 mo-233214 
+343 oeis-a065714 @luciusacarr
+343 mse-3261953 @jagraj28
+343 oeis-a219842 @keiichisince1986-bot
+343 oeis-a005150 @jrflga
+343 oeis-a134492 @avivorly
+343 oeis-a395338 @gblacher2
+343 mo-21125 
+343 mo-352195 
+343 oeis-a007374 @divmxnd0x
+344 oeis-a108897 @cjchaffin
+344 oeis-a236107 @unserus
+344 oeis-a390549 @luciusacarr
+344 oeis-a293659 @keiichisince1986-bot
+344 mo-417511 
+344 oeis-a211384 @luciusacarr
+344 mo-173446 @Dugongue
+344 oeis-a128913 @cjchaffin
+344 oeis-a158521 @unserus
+344 oeis-a054925 @cjchaffin
+344 oeis-a273045 @keiichisince1986-bot
+344 oeis-a092940 @ceejcake
+344 itp-deletion-channel @juansolana
+344 oeis-a036840 @jagraj28
+344 oeis-a049591 @jagraj28
+344 oeis-a036685 @jagraj28
+345 oeis-a013597 @jagraj28
+345 oeis-a256839 @unserus
+345 oeis-a244266 @K0-3A
+345 oeis-a210640 
+345 oeis-a217497 @sntntHb
+345 opg-p-vs-pspace @Dugongue
+345 oeis-a098472 @Dugongue
+345 oeis-a095237 @Dugongue
+346 oeis-a099120 @Dugongue
+346 oeis-a035313 @Dugongue
+346 oeis-a074399 @Dugongue
+346 oeis-a070237 @Dugongue
+346 oeis-a000105 @Dugongue
+346 opg-algorithm-for-graph-homomorphisms @Dugongue
+346 oeis-a087582 @Dugongue
+346 oeis-a090260 @Dugongue
+346 oeis-a087666 @Dugongue
+346 oeis-a077716 @Dugongue
+346 oeis-a087564 @Dugongue
+346 oeis-a087243 @Dugongue
+346 oeis-a061220 @Dugongue
+346 oeis-a085135 @Dugongue
+346 oeis-a005597 
+346 oeis-a019334 @Dugongue
+346 oeis-a068869 
+346 oeis-a309121 
+346 oeis-a240604 
+348 oeis-a047802 @Dugongue
+349 oeis-a054727 @Dugongue
+349 oeis-a048963 @Dugongue
+349 oeis-a019347 @Dugongue
+349 oeis-a004977 @Dugongue
+350 oeis-a243889 @cjchaffin
+350 oeis-a342064 @chmillera-hub
+350 oeis-a387865 
+350 oeis-a291615 
+350 oeis-a306592 
+350 oeis-a118072 @unserus
+350 oeis-a263206 @biondadave
+350 oeis-a238890 
+351 oeis-a383907 @niclorusso
+351 arxiv-2603.17434 @Dugongue
+351 oeis-a130633 @PEELY350
+351 oeis-a317357 @azmiozgen
+351 oeis-a237284 @eltociear
+352 oeis-a343564 @azmiozgen
+352 oeis-a342348 @unserus
+352 oeis-a286680 @azmiozgen
+352 oeis-a089937 @ivillar
+352 oeis-a202049 
+353 oeis-a189827 @gdyan2022
+353 mo-509519 @KIRKR101
+353 oeis-a168506 @ivillar
+353 oeis-a116943 @gblacher2
+354 oeis-a242180 @azmiozgen
+354 mo-496788 @KIRKR101
+354 mo-221181 
+354 mo-261273 
+355 arxiv-1803.05008 @happycamper
+355 oeis-a272544 @clementtrecourt
+355 oeis-a052999 @cjchaffin
+355 oeis-a354846 @jagraj28
+355 mo-297655 @Dugongue
+355 oeis-a390228 @luciusacarr
+355 oeis-a265166 @hiattco
+355 oeis-a275656 
+355 oeis-a088113 @Dugongue
+355 wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio @Dugongue
+356 oeis-a014085 @divmxnd0x
+356 oeis-a054408 @cjchaffin
+356 oeis-a267124 @cjchaffin
+356 oeis-a330277 @cjchaffin
+356 oeis-a342066 @unserus
+356 oeis-a245853 @keiichisince1986-bot
+356 oeis-a245852 @keiichisince1986-bot
+356 wpc-isometric-immersion-hyperbolic-plane-r4 @John-A-McMahon
+357 arxiv-2609.15591 
+357 oeis-a090940 @Dugongue
+357 oeis-a100571 @Dugongue
+357 oeis-a100351 @Dugongue
+357 opg-fractional-hadwiger @Dugongue
+357 oeis-a094339 @Dugongue
+357 oeis-a088648 @Dugongue
+357 oeis-a022629 @Dugongue
+357 oeis-a091689 @Dugongue
+357 oeis-a037057 @Dugongue
+357 oeis-a217621 @cjchaffin
+357 oeis-a071824 @Dugongue
+357 oeis-a069227 @Dugongue
+357 oeis-a143138 
+357 oeis-a256775 @enzo2
+358 oeis-a049481 @Dugongue
+358 oeis-a033235 @Dugongue
+358 oeis-a037061 @Dugongue
+358 oeis-a022462 @Dugongue
+358 oeis-a037071 @Dugongue
+358 oeis-a042977 @Dugongue
+358 oeis-a014076 @Dugongue
+358 oeis-a007366 @Dugongue
+358 oeis-a005097 @Dugongue
+358 oeis-a003171 @Dugongue
+358 oeis-a256834 @chmillera-hub
+358 oeis-a350132 
+358 oeis-a390107 
+358 oeis-a281977 
+358 oeis-a223942 
+358 oeis-a214621 
+358 oeis-a302985 
+358 wpc-yang-mills-existence-and-mass-gap @justusklocke-cloud
+359 erdos-1040 @mgv27
+359 oeis-a134143 
+359 mse-4941096 
+359 oeis-a081391 @darealpandaboi
+359 oeis-a164009 @marcelopierry
+359 oeis-a230351 @niclorusso
+359 opg-simultaneous-partition-of-hypergraphs @lzvxck
+359 mo-131973 @shc261392
+359 erdos-62 @shc261392
+359 oeis-a399669 @sturdy4days
+362 oeis-a242171 @azmiozgen
+363 oeis-a329203 @unserus
+363 oeis-a242169 @azmiozgen
+363 isometric-immersion-hyperbolic-plane-r4 @eltociear
+365 oeis-a320572 @azmiozgen
+365 oeis-a105402 @gblacher2
+365 oeis-a235880 @ivillar
+365 oeis-a293660 @keiichisince1986-bot
+365 oeis-a128930 @cjchaffin
+365 oeis-a037197 @jagraj28
+366 oeis-a331343 @ceejcake
+366 oeis-a005563 @cjchaffin
+366 oeis-a071558 @Dugongue
+366 oeis-a031924 @Dugongue
+366 oeis-a068704 @Dugongue
+366 oeis-a160025 @chmillera-hub
+366 oeis-a015827 @Dugongue
+366 oeis-a006560 @Dugongue
+366 oeis-a379603 
+366 oeis-a003016 @sntntHb
+366 mo-462321 @shc261392
+366 mo-461219 
+366 oeis-a364608 @azmiozgen
+366 oeis-a387864 @unserus
+367 oeis-a219433 @azmiozgen
+367 mo-60684 
+368 oeis-a391205 @azmiozgen
+368 arxiv-1902.01106 @AnnG3s
+368 oeis-a101349 @gblacher2
+368 aist-arithmetic-kakeya-conjecture @BhaveshKSinha
+369 oeis-a153367 @ivillar
+369 oeis-a263647 @unserus
+369 oeis-a064402 @azmiozgen
+369 oeis-a256835 @unserus
+369 oeis-a302984 @chmillera-hub
+370 oeis-a342067 @unserus
+370 oeis-a129809 @cjchaffin
+370 oeis-a084760 @cjchaffin
+370 oeis-a272242 @cjchaffin
+370 oeis-a095017 @Dugongue
+370 oeis-a287591 @luciusacarr
+370 oeis-a096301 @Dugongue
+370 oeis-a094340 @Dugongue
+370 oeis-a092215 @Dugongue
+370 oeis-a071387 @Dugongue
+370 oeis-a088568 @Dugongue
+371 oeis-a088250 @Dugongue
+371 oeis-a353008 @Bondyboy2001
+371 opg-characterizing-aleph-0-aleph-1-graphs @Dugongue
+371 oeis-a087708 @Dugongue
+371 oeis-a085579 @Dugongue
+371 oeis-a068192 @Dugongue
+371 oeis-a014321 @Dugongue
+371 opg-seagull-problem @lzvxck
+371 oeis-a158979 
+371 mo-183108 @Dugongue
+371 mo-300118 @Dugongue
+371 opg-chromatic-number-of-associahedron @shc261392
+371 erdos-84 @mattdorman
+372 oeis-a225775 @azmiozgen
+373 oeis-a185966 @ivillar
+373 oeis-a168141 @prasledi
+373 mo-507809 @Dolcruz
+374 oeis-a224487 @prasledi
+374 mo-509908 @datdzrgb
+374 oeis-a185046 @prasledi
+374 mo-506281 @datdzrgb
+374 mo-247916 @datdzrgb
+374 mo-396438 @datdzrgb
+374 oeis-a158477 @unserus
+374 oeis-a361892 @azmiozgen
+374 arxiv-1910.02345 @tox5tox5
+374 oeis-a267794 
+375 oeis-a224794 @prasledi
+375 oeis-a112726 
+375 mo-172684 
+375 oeis-a250065 @VashaTS
+375 oeis-a365028 @azmiozgen
+375 oeis-a112725 
+377 oeis-a260119 
+379 oeis-a375965 @unserus
+379 oeis-a248588 @azmiozgen
+379 oeis-a248189 @azmiozgen
+380 mo-61361 
+380 oeis-a248052 @azmiozgen
+380 oeis-a269304 @MMexicann
+380 oeis-a248058 @azmiozgen
+380 opg-star-chromatic-index-of-cubic-graphs @datdzrgb
+380 opg-rainbow-ap-4-in-an-almost-equinumerous-coloring @datdzrgb
+380 mo-26799 
+381 oeis-a015849 @unserus
+382 oeis-a083514 @gblacher2
+382 mo-348005 @witeg4
+382 mo-323233 
+383 oeis-a248590 @azmiozgen
+383 oeis-a210184 @prasledi
+383 oeis-a002383 @MMexicann
+383 oeis-a214891 @prasledi
+383 oeis-a243403 @keiichisince1986-bot
+384 oeis-a054800 @unserus
+384 oeis-a066888 @gblacher2
+384 mo-360993 
+384 oeis-a397341 @keiichisince1986-bot
+384 oeis-a151819 @prasledi
+384 oeis-a370394 @keiichisince1986-bot
+384 oeis-a365367 @keiichisince1986-bot
+384 oeis-a361930 @keiichisince1986-bot
+384 oeis-a248369 @azmiozgen
+385 oeis-a359396 @keiichisince1986-bot
+385 oeis-a248030 @eltociear
+385 oeis-a356741 @keiichisince1986-bot
+385 oeis-a223174 @prasledi
+385 oeis-a351902 @keiichisince1986-bot
+385 oeis-a344146 @keiichisince1986-bot
+385 oeis-a340274 @keiichisince1986-bot
+385 oeis-a330775 @keiichisince1986-bot
+385 oeis-a248366 @azmiozgen
+385 oeis-a394432 @jatin6
+385 oeis-a219604 @prasledi
+385 oeis-a329263 @keiichisince1986-bot
+386 oeis-a317688 @keiichisince1986-bot
+386 oeis-a306227 @keiichisince1986-bot
+386 oeis-a304943 @keiichisince1986-bot
+386 oeis-a301510 @keiichisince1986-bot
+386 oeis-a248044 @eltociear
+386 oeis-a290515 @keiichisince1986-bot
+386 oeis-a263429 @prasledi
+386 oeis-a283450 @keiichisince1986-bot
+386 oeis-a282355 @keiichisince1986-bot
+386 oeis-a282135 @keiichisince1986-bot
+387 oeis-a267944 @keiichisince1986-bot
+387 oeis-a266952 @keiichisince1986-bot
+387 oeis-a263171 @keiichisince1986-bot
+387 oeis-a248197 @azmiozgen
+387 oeis-a260960 @keiichisince1986-bot
+387 oeis-a270073 @keiichisince1986-bot
+387 oeis-a249761 @keiichisince1986-bot
+387 oeis-a290935 @keiichisince1986-bot
+387 oeis-a249113 @keiichisince1986-bot
+387 oeis-a282863 @keiichisince1986-bot
+387 oeis-a249112 @keiichisince1986-bot
+387 oeis-a338019 @keiichisince1986-bot
+388 oeis-a249061 @keiichisince1986-bot
+388 oeis-a260625 @keiichisince1986-bot
+388 oeis-a248568 @keiichisince1986-bot
+388 oeis-a271665 @keiichisince1986-bot
+388 oeis-a248354 @keiichisince1986-bot
+388 oeis-a272084 @keiichisince1986-bot
+388 oeis-a248036 @eltociear
+388 oeis-a248125 @keiichisince1986-bot
+388 oeis-a279056 @keiichisince1986-bot
+388 oeis-a248124 @keiichisince1986-bot
+388 oeis-a100949 @gblacher2
+388 oeis-a247097 @keiichisince1986-bot
+388 oeis-a271778 @keiichisince1986-bot
+389 oeis-a248008 @eltociear
+389 oeis-a273278 @keiichisince1986-bot
+389 oeis-a246402 @keiichisince1986-bot
+389 oeis-a247673 @eltociear
+389 oeis-a247672 @eltociear
+389 oeis-a273110 @keiichisince1986-bot
+389 oeis-a243164 @keiichisince1986-bot
+389 oeis-a247603 @eltociear
+389 oeis-a248035 @azmiozgen
+389 oeis-a268507 @keiichisince1986-bot
+390 oeis-a237819 @keiichisince1986-bot
+390 oeis-a273021 @keiichisince1986-bot
+390 oeis-a237656 @keiichisince1986-bot
+390 oeis-a271644 @keiichisince1986-bot
+390 oeis-a247602 @eltociear
+390 oeis-a237643 @keiichisince1986-bot
+390 oeis-a271714 @keiichisince1986-bot
+390 oeis-a272336 @keiichisince1986-bot
+390 arxiv-2001.06439 @tox5tox5
+390 oeis-a236472 @keiichisince1986-bot
+390 oeis-a236968 @keiichisince1986-bot
+390 oeis-a267121 @keiichisince1986-bot
+390 oeis-a248007 @azmiozgen
+390 oeis-a235919 @keiichisince1986-bot
+390 oeis-a235917 @keiichisince1986-bot
+390 oeis-a235712 @keiichisince1986-bot
+390 oeis-a234388 @keiichisince1986-bot
+391 oeis-a232891 @keiichisince1986-bot
+391 oeis-a230141 @keiichisince1986-bot
+391 oeis-a230299 @keiichisince1986-bot
+391 oeis-a248004 @azmiozgen
+393 oeis-a007497 @sntntHb
+393 oeis-a087704 @Dugongue
+393 oeis-a089348 @Dugongue
+393 oeis-a230140 @keiichisince1986-bot
+394 oeis-a227898 @keiichisince1986-bot
+395 arxiv-2401.00347 @mjkang-estrella
+395 oeis-a195100 @keiichisince1986-bot
+396 oeis-a193101 @keiichisince1986-bot
+396 arxiv-2410.02032 @mjkang-estrella
+396 oeis-a176584 @keiichisince1986-bot
+396 oeis-a174056 @keiichisince1986-bot
+396 oeis-a167535 @keiichisince1986-bot
+396 oeis-a144559 @keiichisince1986-bot
+396 oeis-a127977 @keiichisince1986-bot
+397 oeis-a127356 @keiichisince1986-bot
+397 oeis-a125973 @keiichisince1986-bot
+397 oeis-a103274 @keiichisince1986-bot
+397 oeis-a101406 @keiichisince1986-bot
+398 oeis-a247975 @eltociear
+398 oeis-a099501 @keiichisince1986-bot
+398 oeis-a291123 @azmiozgen
+398 oeis-a087952 @keiichisince1986-bot
+398 oeis-a087717 @keiichisince1986-bot
+398 oeis-a087707 @keiichisince1986-bot
+399 oeis-a087677 @keiichisince1986-bot
+399 oeis-a085909 @keiichisince1986-bot
+399 oeis-a085398 @keiichisince1986-bot
+399 oeis-a073703 @keiichisince1986-bot
+400 oeis-a250209 @R-Dson
+400 oeis-a067803 @azmiozgen
+400 wp-values-of-g-k-and-g-k-in-waring-s-problem @mwhuss
+401 oeis-a255401 @Alienchisel
+401 oeis-a242241 @coleman415
+401 oeis-a022558 @Alienchisel
+401 burdzy-twin-peaks-grid @SulkBash
+401 oeis-a293661 @keiichisince1986-bot
+401 oeis-a293657 @keiichisince1986-bot
+401 mo-368139 @llostinthesauce
+402 oeis-a322072 @cjchaffin
+402 oeis-a071870 @Bondyboy2001
+402 oeis-a400411 @pblivin0x
+402 oeis-a007299 @divmxnd0x
+402 oeis-a096537 @Dugongue
+402 oeis-a065406 @Bondyboy2001
+402 oeis-a092984 @Dugongue
+402 oeis-a088628 @Dugongue
+402 mse-4173323 @Dugongue
+402 oeis-a073117 @Dugongue
+402 oeis-a088185 @Dugongue
+402 opg-the-crossing-number-of-the-hypercube @Dugongue
+402 oeis-a256837 @unserus
+402 oeis-a067843 @Dugongue
+402 oeis-a084673 @Dugongue
+402 oeis-a081830 @Dugongue
+402 oeis-a086469 @Dugongue
+402 oeis-a083428 @Dugongue
+402 oeis-a085807 @Dugongue
+402 oeis-a074270 @Dugongue
+402 oeis-a023048 @Dugongue
+403 oeis-a002587 @Dugongue
+403 oeis-a235390 @chmillera-hub
+403 oeis-a238703 
+403 oeis-a220956 
+403 oeis-a352627 
+403 oeis-a343411 
+403 oeis-a093811 @DhruRules
+404 oeis-a262956 @biondadave
+404 opg-p-vs-np @Ciphore
+404 erdos-612 @shc261392
+404 opg-list-total-colouring-conjecture @shc261392
+404 opg-a-generalization-of-vizings-theorem @ishaanzee
+404 wpc-komlos-conjecture @mgv27
+405 oeis-a247793 @eltociear
+406 oeis-a072340 @keiichisince1986-bot
+408 oeis-a283170 @azmiozgen
+408 oeis-a069804 @keiichisince1986-bot
+408 mo-470571 
+408 mo-343847 
+408 oeis-a076043 @cjchaffin
+408 oeis-a341662 @unserus
+408 oeis-a087665 @Dugongue
+408 oeis-a097386 @Dugongue
+409 oeis-a098699 @Dugongue
+409 oeis-a095689 @gblacher2
+409 oeis-a264025 @azmiozgen
+409 oeis-a264010 @azmiozgen
+409 oeis-a237712 @coleman415
+409 oeis-a242170 @coleman415
+409 oeis-a023193 @azmiozgen
+409 oeis-a261515 @gblacher2
+410 oeis-a085245 @Dugongue
+410 oeis-a073681 @Dugongue
+410 oeis-a077028 @Dugongue
+410 mse-5099016 @Dugongue
+410 mo-486250 
+411 oeis-a396203 @gblacher2
+411 oeis-a033286 @luciusacarr
+411 mo-342810 
+411 opg-big-line-or-big-clique-in-planar-point-sets @joshuadc11
+411 mse-3531282 @Dugongue
+411 oeis-a091680 @Dugongue
+411 oeis-a031157 @Dugongue
+411 oeis-a033493 @Dugongue
+411 oeis-a072105 @Dugongue
+411 oeis-a077402 @Dugongue
+411 oeis-a077713 @Dugongue
+412 oeis-a123483 @hangumm
+412 opg-odd-cycle-transversal-in-triangle-free-graphs @Dugongue
+412 wp-connellys-blooming-conjecture @Dolcruz
+412 mo-483874 
+412 oeis-a201533 @jleguina
+412 oeis-a094870 @gblacher2
+413 oeis-a258139 @azmiozgen
+413 oeis-a187785 @azmiozgen
+413 oeis-a232862 @keiichisince1986-bot
+413 oeis-a069003 @Dugongue
+413 oeis-a227359 
+414 oeis-a020498 @Dugongue
+414 oeis-a046704 @Dugongue
+414 oeis-a027833 @Dugongue
+414 oeis-a089771 @R-Dson
+414 oeis-a060035 @azmiozgen
+414 oeis-a108770 @unserus
+414 oeis-a132399 @gblacher2
+414 mo-499635 @tox5tox5
+414 oeis-a103960 @divmxnd0x
+414 wp-hadamard-s-maximal-determinant-problem @mwhuss
+414 mo-464253 
+414 oeis-a401378 @Alienchisel
+415 oeis-a238940 @keiichisince1986-bot
+415 wp-goldberg-seymour-conjecture 
+415 oeis-a240945 @keiichisince1986-bot
+415 oeis-a199920 @jagraj28
+415 oeis-a210380 @jagraj28
+415 oeis-a088983 @Dugongue
+415 oeis-a072208 @Dugongue
+415 oeis-a068234 @Dugongue
+415 oeis-a087942 @Dugongue
+416 opg-real-roots-of-the-flow-polynomial @Dugongue
+416 oeis-a396722 @Mapika
+416 oeis-a083462 @Dugongue
+416 oeis-a082512 @Dugongue
+416 oeis-a075555 @Dugongue
+416 oeis-a079411 @Dugongue
+416 oeis-a077214 @Dugongue
+416 oeis-a069941 @Dugongue
+416 oeis-a073653 @Dugongue
+416 oeis-a073341 @Dugongue
+416 oeis-a069567 @Dugongue
+416 oeis-a069197 @Dugongue
+416 oeis-a069942 @Dugongue
+416 oeis-a217498 @cjchaffin
+416 oeis-a024451 @Bondyboy2001
+416 oeis-a069581 @Dugongue
+416 oeis-a022008 @Dugongue
+416 oeis-a039986 @Dugongue
+416 oeis-a221902 @cjchaffin
+416 oeis-a012780 @Dugongue
+416 oeis-a002839 @Dugongue
+416 oeis-a243891 @cjchaffin
+416 oeis-a243888 @cjchaffin
+417 oeis-a046060 @sntntHb
+417 oeis-a301534 
+417 oeis-a228430 @azmiozgen
+418 oeis-a229974 @keiichisince1986-bot
+418 oeis-a305931 @azmiozgen
+418 oeis-a180476 @warshanks
+419 mo-68094 
+419 mo-480802 
+419 mo-301662 
+419 oeis-a287164 @keiichisince1986-bot
+419 oeis-a214016 
+419 oeis-a349485 @unserus
+419 oeis-a108345 @Dugongue
+419 opg-fat-4-polytopes @Dugongue
+419 oeis-a086818 @Dugongue
+419 oeis-a076980 @Dugongue
+419 oeis-a073131 @Dugongue
+420 oeis-a049048 @Dugongue
+420 oeis-a014617 @Dugongue
+420 oeis-a027869 @Dugongue
+420 mse-922134 @Dugongue
+420 mse-4385468 @Dugongue
+420 oeis-a243958 @cjchaffin
+420 oeis-a160026 @chmillera-hub
+420 mse-3325995 @Dugongue
+420 oeis-a004171 @Dugongue
+420 oeis-a010048 @sntntHb
+422 oeis-a233567 @keiichisince1986-bot
+423 oeis-a290472 @azmiozgen
+423 mo-156301 
+423 arxiv-2209.09843 @tox5tox5
+423 mo-415442 
+423 oeis-a083756 @Dugongue
+423 oeis-a217500 @cjchaffin
+423 mse-550021 @Dugongue
+423 mse-511808 @Dugongue
+423 oeis-a290342 @azmiozgen
+423 oeis-a232442 @keiichisince1986-bot
+424 oeis-a247604 @eltociear
+424 mo-344216 
+424 oeis-a270969 @azmiozgen
+424 oeis-a345652 
+424 mse-1855226 @Dugongue
+424 oeis-a066919 @Dugongue
+424 oeis-a075082 @Dugongue
+425 oeis-a240131 
+425 oeis-a261352 @niclorusso
+425 oeis-a350860 @niclorusso
+425 mo-97598 
+426 wp-cherlin-zilber-conjecture @witeg4
+426 oeis-a231555 @keiichisince1986-bot
+426 oeis-a362264 @jatin6
+427 oeis-a055032 @azmiozgen
+427 oeis-a261282 @divmxnd0x
+427 oeis-a261353 @divmxnd0x
+427 mo-458793 @tox5tox5
+427 opg-c-r-stability-conjecture 
+427 oeis-a123365 @divmxnd0x
+427 opg-ptas-for-feedback-arc-set-in-tournaments 
+427 mo-302465 
+427 oeis-a238936 @keiichisince1986-bot
+427 oeis-a088258 @Dugongue
+427 oeis-a089339 @Dugongue
+427 oeis-a076072 @Dugongue
+427 oeis-a066868 @Dugongue
+427 oeis-a256840 @chmillera-hub
+427 oeis-a022885 @Dugongue
+427 oeis-a000954 @Dugongue
+428 oeis-a001176 @Dugongue
+428 oeis-a285786 
+428 oeis-a242425 
+428 oeis-a245615 
+428 oeis-a301452 
+428 mo-460928 @Dugongue
+428 wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr @SubhanAfz
+429 oeis-a300666 @azmiozgen
+429 oeis-a352259 @azmiozgen
+429 oeis-a211851 @jleguina
+430 oeis-a083754 @gblacher2
+430 oeis-a352629 @azmiozgen
+430 oeis-a229835 @keiichisince1986-bot
+431 mo-204459 @tox5tox5
+431 oeis-a068405 @unserus
+431 mse-4818235 @Dugongue
+431 oeis-a038711 @Dugongue
+431 oeis-a019338 @Dugongue
+431 oeis-a221903 @cjchaffin
+431 oeis-a217494 @cjchaffin
+431 oeis-a005669 @Dugongue
+431 oeis-a025416 @EmircanEsen
+431 oeis-a273458 
+431 oeis-a210393 
+431 oeis-a349537 
+431 oeis-a063108 @gblacher2
+432 mo-484949 @IsUltrametricDist
+433 oeis-a006487 @Dugongue
+433 oeis-a401368 
+433 oeis-a283929 @azmiozgen
+434 oeis-a160325 @azmiozgen
+434 oeis-a092969 @Dugongue
+434 oeis-a048820 @Dugongue
+434 oeis-a338489 @yuka30240
+434 oeis-a019353 @Dugongue
+434 oeis-a088503 @unserus
+434 mse-3200433 @Dugongue
+435 oeis-a006946 @Dugongue
+435 oeis-a360821 
+435 mse-3043380 @Dugongue
+435 oeis-a349459 
+435 oeis-a308028 
+435 oeis-a352632 
+435 oeis-a338309 @yuka30240
+435 oeis-a383244 @chmillera-hub
+435 wp-no-three-in-line-problem @Dugongue
+435 oeis-a155860 @niclorusso
+438 oeis-a230494 @azmiozgen
+438 mo-18882 
+439 mo-515645 @Aryan-Poonacha
+439 oeis-a231633 @azmiozgen
+439 oeis-a090691 @Dugongue
+439 oeis-a069748 @Dugongue
+439 oeis-a088072 @Dugongue
+439 oeis-a089948 @Dugongue
+439 oeis-a019442 @jagraj28
+439 oeis-a030179 @Dugongue
+439 oeis-a001570 @Dugongue
+439 mse-1348354 @Dugongue
+439 mse-1264972 @Dugongue
+439 wpc-omv-conjecture @ZenimXD
+439 oeis-a307368 @niclorusso
+439 oeis-a302920 
+440 oeis-a210394 
+440 oeis-a300752 
+440 oeis-a306790 
+440 mo-485037 @llostinthesauce
+440 oeis-a282459 
+440 oeis-a303601 
+440 oeis-a259712 @niclorusso
+440 erdos-1220 @mgv27
+440 oeis-a231561 @azmiozgen
+440 mo-363120 
+441 oeis-a232502 @azmiozgen
+442 arxiv-2412.15179 @tox5tox5
+442 oeis-a246488 @unserus
+442 mo-202861 
+442 oeis-a236128 @pyaf
+442 oeis-a401145 
+442 oeis-a129011 @niclorusso
+443 mo-478297 @my-other-github-account
+443 opg-counting-3-colorings-of-the-hex-lattice @PipeCruz
+443 oeis-a300013 @Squee451
+443 mo-473763 @Concretizzare
+444 oeis-a230224 @keiichisince1986-bot
+444 mo-452847 
+448 oeis-a325286 
+448 oeis-a230219 @keiichisince1986-bot
+449 oeis-a082991 @gblacher2
+449 oeis-a386648 
+450 oeis-a343418 @unserus
+450 oeis-a393111 @corentingenton
+451 oeis-a230194 @keiichisince1986-bot
+451 oeis-a082613 @gblacher2
+451 mo-450079 
+452 mo-33841 
+452 opg-odd-incongruent-covering-systems @k-okubo
+453 oeis-a230037 @keiichisince1986-bot
+454 mo-232574 
+454 oeis-a238645 @azmiozgen
+455 mo-491662 
+455 oeis-a230121 @keiichisince1986-bot
+455 oeis-a387863 @unserus
+456 oeis-a072868 @azmiozgen
+458 oeis-a154940 @azmiozgen
+458 opg-divisibility-of-central-binomial-coefficients @yakataN
+459 oeis-a232443 @keiichisince1986-bot
+459 oeis-a154417 @azmiozgen
+459 oeis-a154285 @azmiozgen
+460 oeis-a154258 @azmiozgen
+460 aist-three-mols-order-10 @yakataN
+460 oeis-a253646 @warshanks
+460 oeis-a040076 @Bondyboy2001
+460 oeis-a316141 
+461 oeis-a234798 @chmillera-hub
+462 oeis-a154257 @azmiozgen
+462 oeis-a081767 @gblacher2
+463 oeis-a220091 @eltociear
+464 oeis-a343413 @unserus
+464 opg-growth-of-finitely-presented-groups @k-okubo
+464 wp-fujita-conjecture @Bondyboy2001
+464 mo-110985 
+464 oeis-a219185 @eltociear
+465 oeis-a069869 @Dugongue
+465 arxiv-2509.18788 @tox5tox5
+465 oeis-a233793 @keiichisince1986-bot
+465 mo-314643 
+465 oeis-a208246 @eltociear
+466 oeis-a253138 @corentingenton
+466 oeis-a236249 @gblacher2
+466 oeis-a305502 
+467 oeis-a230261 @keiichisince1986-bot
+467 oeis-a208243 @eltociear
+467 oeis-a335969 @unserus
+469 oeis-a228144 @eltociear
+470 oeis-a230596 @keiichisince1986-bot
+470 oeis-a079853 @Dugongue
+470 oeis-a395746 @wtho704
+470 oeis-a072124 @Dugongue
+470 oeis-a083214 @gblacher2
+470 oeis-a220572 @eltociear
+471 oeis-a298077 @unserus
+471 oeis-a377838 @warshanks
+472 oeis-a218829 @divmxnd0x
+472 oeis-a015126 @Dugongue
+472 opg-finding-k-edge-outerplanar-graph-embeddings 
+472 opg-hamiltonian-paths-and-cycles-in-vertex-transitive-graphs @joshuadc11
+472 oeis-a073119 @Dugongue
+472 oeis-a023192 @Dugongue
+472 oeis-a031172 @Dugongue
+472 mse-2000333 @Dugongue
+472 mse-23945 @Dugongue
+472 oeis-a160031 @unserus
+472 oeis-a057905 @rpabani
+473 oeis-a234972 @keiichisince1986-bot
+473 oeis-a219923 @eltociear
+474 mo-223642 
+474 mo-45714 
+475 oeis-a218754 @eltociear
+475 oeis-a234475 @keiichisince1986-bot
+475 oeis-a082447 @gblacher2
+475 mo-171797 
+476 oeis-a055030 @azmiozgen
+476 oeis-a387790 
+476 oeis-a303429 
+476 oeis-a205322 
+477 oeis-a238814 @unserus
+479 oeis-a234504 @keiichisince1986-bot
+479 arxiv-2401.12397 @tox5tox5
+480 oeis-a227938 @eltociear
+480 oeis-a234451 @keiichisince1986-bot
+481 oeis-a389148 @rkka02
+481 oeis-a363418 @azmiozgen
+481 oeis-a333564 @azmiozgen
+481 oeis-a349246 
+482 oeis-a333482 @azmiozgen
+482 oeis-a219157 @eltociear
+482 oeis-a234615 @gblacher2
+482 oeis-a007504 @Bondyboy2001
+482 oeis-a005158 @Dugongue
+482 oeis-a396060 @chmillera-hub
+482 oeis-a321084 
+482 oeis-a353313 @connoranderson
+482 oeis-a291635 
+483 oeis-a333481 @azmiozgen
+483 oeis-a105414 @unserus
+483 mo-478169 
+484 oeis-a236539 @Aryan-Poonacha
+484 oeis-a372211 @azmiozgen
+484 oeis-a218867 @eltociear
+484 oeis-a228960 
+484 oeis-a309132 @divmxnd0x
+484 opg-universal-steiner-triple-systems 
+484 oeis-a212488 
+485 mo-433479 
+485 oeis-a081515 @gblacher2
+486 oeis-a187553 
+486 oeis-a232353 @keiichisince1986-bot
+486 oeis-a249241 @azmiozgen
+486 oeis-a218830 @eltociear
+486 oeis-a105413 @unserus
+487 aist-zieve-conjecture-three-branch-points @pmaster
+487 oeis-a176477 @azmiozgen
+487 oeis-a233204 @keiichisince1986-bot
+487 arxiv-2410.10147 @tox5tox5
+488 oeis-a214495 
+488 oeis-a205321 @eltociear
+488 mo-105613 
+488 oeis-a233542 @keiichisince1986-bot
+489 oeis-a236531 @azmiozgen
+489 oeis-a236418 @unserus
+489 oeis-a234470 @keiichisince1986-bot
+490 oeis-a230022 @azmiozgen
+490 oeis-a238278 @azmiozgen
+490 oeis-a237840 @azmiozgen
+490 oeis-a232270 @keiichisince1986-bot
+490 oeis-a084023 
+490 mo-102935 
+491 oeis-a372457 
+491 oeis-a333122 @chmillera-hub
+491 oeis-a291624 
+491 oeis-a386827 
+492 oeis-a282542 
+492 oeis-a088054 @sntntHb
+492 oeis-a030701 @sntntHb
+492 oeis-a262941 @biondadave
+493 oeis-a236567 @azmiozgen
+495 oeis-a234337 @azmiozgen
+496 oeis-a131939 @divmxnd0x
+496 mo-78026 
+496 oeis-a226808 
+496 oeis-a307981 
+496 oeis-a343397 
+496 oeis-a101208 @sntntHb
+497 mo-121961 
+498 mo-418927 @AlfredMelson
+498 oeis-a084030 
+498 oeis-a234361 @keiichisince1986-bot
+498 oeis-a084017 
+499 oeis-a189555 @unserus
+499 oeis-a238405 @azmiozgen
+500 mo-456570 
+500 oeis-a239232 @azmiozgen
+500 oeis-a005250 
+501 oeis-a234344 @keiichisince1986-bot
+501 oeis-a238393 @azmiozgen
+501 oeis-a238457 @azmiozgen
+501 oeis-a233307 @keiichisince1986-bot
+501 oeis-a238386 @azmiozgen
+501 oeis-a320447 @unserus
+502 oeis-a237657 @azmiozgen
+502 oeis-a082885 @gblacher2
+502 mo-194181 
+502 oeis-a237615 @azmiozgen
+503 oeis-a237598 @azmiozgen
+503 oeis-a233439 @keiichisince1986-bot
+503 oeis-a350021 
+504 oeis-a305048 
+504 oeis-a061652 @gblacher2
+504 oeis-a262409 @biondadave
+504 oeis-a047972 @gblacher2
+504 mse-3070332 @mgv27
+504 oeis-a237595 @azmiozgen
+504 mo-420865 
+505 arxiv-2403.10926 @tox5tox5
+505 oeis-a237497 @azmiozgen
+505 oeis-a083476 @gblacher2
+505 mo-172278 
+506 mo-289840 @AlfredMelson
+506 mo-483011 
+506 oeis-a086018 @gblacher2
+507 mo-504280 @vubui
+507 oeis-a303702 
+508 mo-77957 
+508 oeis-a238573 @azmiozgen
+510 oeis-a233867 @azmiozgen
+510 oeis-a351373 @unserus
+511 oeis-a386885 
+511 oeis-a110073 @kumagi
+511 mo-380970 @tox5tox5
+511 mo-131233 
+511 oeis-a350012 
+511 oeis-a307532 
+511 oeis-a343528 
+512 oeis-a273568 
+512 oeis-a007356 @sntntHb
+513 oeis-a338274 @yuka30240
+515 oeis-a373646 @niclorusso
+515 oeis-a233296 @azmiozgen
+515 oeis-a237523 @azmiozgen
+515 oeis-a233547 @azmiozgen
+516 oeis-a233918 @azmiozgen
+516 oeis-a229899 @keiichisince1986-bot
+516 oeis-a234200 @azmiozgen
+516 burdzy-kendall-shy-couplings-rigid @pmaster
+516 oeis-a237016 @azmiozgen
+516 oeis-a262447 @unserus
+517 oeis-a234808 @keiichisince1986-bot
+517 mo-38971 
+517 oeis-a083139 @gblacher2
+518 oeis-a083518 @gblacher2
+518 oeis-a284670 @sntntHb
+518 mo-267017 @shc261392
+519 mo-99770 
+519 oeis-a057748 @velo1203
+520 oeis-a232504 @keiichisince1986-bot
+520 oeis-a118201 @gblacher2
+520 oeis-a348353 @unserus
+520 mo-258842 @MeasurableSet
+521 mse-403786 @sassmama27
+521 oeis-a156642 @keiichisince1986-bot
+521 mo-98493 
+521 mse-2410720 @Andyi955
+522 arxiv-2601.00291 @tox5tox5
+523 mo-481323 
+523 oeis-a374613 
+523 oeis-a083439 @gblacher2
+523 oeis-a160440 @unserus
+523 mo-121719 
+523 oeis-a365416 @azmiozgen
+524 oeis-a242193 @coleman415
+524 oeis-a343460 
+524 oeis-a308566 
+524 oeis-a083125 @gblacher2
+524 oeis-a281622 @azmiozgen
+525 oeis-a130694 @sntntHb
+525 mse-2674160 @mgv27
+525 wpc-mortality-2x2 @shc261392
+526 oeis-a336687 @azmiozgen
+526 oeis-a108200 
+526 oeis-a337828 
+526 oeis-a243847 
+526 oeis-a237687 @niclorusso
+526 mo-350448 @Dugongue
+528 oeis-a306459 
+529 oeis-a046061 @sntntHb
+530 oeis-a230497 @niclorusso
+534 mo-156621 
+534 oeis-a263722 @azmiozgen
+534 oeis-a262242 @rtflynn
+534 oeis-a351927 
+534 oeis-a007921 @sntntHb
+534 oeis-a266212 @biondadave
+534 erdos-1103 @Dugongue
+534 oeis-a259915 @niclorusso
+535 opg-partitioning-edge-connectivity @shc261392
+536 oeis-a004018 @darealpandaboi
+536 wp-arnold-givental-conjecture @SubhanAfz
+536 opg-half-integral-flow-polynomial-values @shc261392
+536 opg-book-thickness-of-subdivisions @shc261392
+537 opg-dividing-up-the-unrestricted-partitions @ishaanzee
+537 erdos-1117 @shc261392
+537 opg-approximation-ratio-for-k-outerplanar-graphs 
+537 oeis-a233341 @unserus
+538 mo-145299 
+538 oeis-a220455 @niclorusso
+538 opg-complete-bipartite-subgraphs-of-perfect-graphs @lzvxck
+539 erdos-919 @mgv27
+539 oeis-a333715 @azmiozgen
+539 oeis-a082769 @gblacher2
+539 oeis-a223934 @azmiozgen
+539 arxiv-2606.18654 @tox5tox5
+540 oeis-a235363 @azmiozgen
+540 opg-approximation-ratio-for-maximum-edge-disjoint-paths-problem 
+541 oeis-a033933 @sntntHb
+541 oeis-a385678 @bcrowther86-eng
+542 oeis-a113890 @niclorusso
+542 oeis-a019434 @Ciphore
+542 wpc-list-edge-colouring-conjecture @mgv27
+542 wpc-separating-words @mgv27
+543 oeis-a385676 @bcrowther86-eng
+543 oeis-a158361 @sntntHb
+543 mo-263236 @Dugongue
+543 oeis-a352628 @chmillera-hub
+543 mse-3099983 @mgv27
+545 mo-515053 @shc261392
+545 mo-404209 @shc261392
+545 opg-list-colorings-of-edge-critical-graphs @ishaanzee
+545 erdos-468 @mgv27
+545 erdos-892 @mgv27
+546 oeis-a069056 @niclorusso
+546 oeis-a076449 @divmxnd0x
+546 wpc-lovasz-woodall-conjecture @mgv27
+547 oeis-a215486 @azmiozgen
+549 oeis-a124129 @xlh1551
+550 opg-torsion-for-subsets-of-mathbb-r-3 @lzvxck
+550 erdos-638 @mgv27
+553 oeis-a356109 @chmillera-hub
+554 opg-does-the-symmetric-chromatic-function-distinguish-trees @ishaanzee
+554 erdos-809 @mgv27
+554 opg-grahams-conjecture-on-tree-reconstruction @ishaanzee
+554 opg-switching-reconstruction-conjecture @ishaanzee
+554 oeis-a000225 @rhetoricalrhet
+556 oeis-a333560 @azmiozgen
+557 oeis-a377879 @sassmama27
+557 oeis-a351856 @azmiozgen
+558 mo-405593 @Dugongue
+558 oeis-a006450 
+558 opg-partitioning-the-projective-plane @lzvxck
+559 oeis-a304331 @niclorusso
+559 oeis-a220554 @niclorusso
+559 oeis-a259731 @divmxnd0x
+559 oeis-a068696 @niclorusso
+559 opg-erdos-szekeres-conjecture 
+559 wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs @ihateSAS
+559 mo-179790 @shc261392
+559 erdos-576 @mgv27
+559 opg-concavity-of-van-der-waerden-numbers @steveDOTdigital
+559 opg-hamiltonicity-of-cayley-graphs @shc261392
+559 wp-rota-s-basis-conjecture @Dugongue
+559 oeis-a014091 @Nealanio
+559 oeis-a335976 @Nealanio
+559 oeis-a398183 @sturdy4days
+560 oeis-a178790 @azmiozgen
+561 oeis-a274987 @unserus
+561 oeis-a060324 @gblacher2
+561 oeis-a373634 @niclorusso
+561 mse-1861380 @Andyi955
+562 oeis-a005259 @niclorusso
+562 wp-oberwolfach-problem @Dugongue
+562 oeis-a397789 @sturdy4days
+562 oeis-a352655 @azmiozgen
+563 arxiv-2606.30287 @tox5tox5
+563 oeis-a082607 @gblacher2
+563 oeis-a363983 @azmiozgen
+563 mo-156344 
+565 oeis-a083557 @gblacher2
+567 mse-1416221 @mgv27
+567 mse-16887 @shc261392
+567 mo-512119 @shc261392
+567 opg-circular-colouring-the-orthogonality-graph @ishaanzee
+567 wp-catalan-s-mersenne-conjecture 
+567 oeis-a051783 @Nealanio
+567 oeis-a030063 @Nealanio
+567 wp-dittert-conjecture @Dugongue
+567 oeis-a398403 @sturdy4days
+567 oeis-a233150 @niclorusso
+567 wp-sumner-s-conjecture @Dugongue
+567 wp-gilbert-pollak-conjecture @dhairyajangir
+567 oeis-a220431 @niclorusso
+567 mse-5153990 @mgv27
+568 oeis-a113889 @niclorusso
+568 mo-9731 @shc261392
+568 opg-dense-rational-distance-sets-in-the-plane 
+568 mo-17058 @shc261392
+568 mo-153426 @shc261392
+569 opg-alexas-conjecture-on-primality @shc261392
+569 opg-faithful-cycle-covers @shc261392
+569 opg-strong-5-cycle-double-cover-conjecture @shc261392
+569 opg-three-4-flows-conjecture @shc261392
+569 opg-cores-of-cayley-graphs @shc261392
+569 opg-edge-disjoint-hamilton-cycles @ishaanzee
+569 opg-m-n-cycle-covers @ishaanzee
+569 opg-negative-association-in-uniform-forests @ishaanzee
+569 opg-exact-colorings-of-graphs @ishaanzee
+569 opg-limiting-subsequence-sums-in-z-n-x-z-n @ishaanzee
+569 opg-subgraph-of-large-average-degree-and-large-average-degree @ishaanzee
+570 oeis-a007531 @Sathy-21
+571 erdos-1212 @mattdorman
+571 opg-the-borodin-kostochka-conjecture @lzvxck
+571 oeis-a275021 @unserus
+571 oeis-a361886 @azmiozgen
+572 mo-379560 
+572 oeis-a361885 @azmiozgen
+572 oeis-a361884 @azmiozgen
+572 oeis-a333592 @azmiozgen
+573 oeis-a333561 @azmiozgen
+573 mo-168426 
+573 wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs @ihateSAS
+573 oeis-a087726 @DomTheDeveloper
+573 mo-144080 @shc261392
+573 wp-sunflower-conjecture @ihateSAS
+573 wpc-entropy-influence-conjecture @mgv27
+574 oeis-a085710 @eitanteperman
+574 wp-skolem-problem @ishaanzee
+574 oeis-a113191 @Nealanio
+574 wp-solving-the-happy-ending-problem-for-arbitrary-n @Dugongue
+574 oeis-a267084 @unserus
+574 mo-106464 
+575 oeis-a246133 @Pampasgras
+575 oeis-a352276 @azmiozgen
+575 oeis-a352275 @azmiozgen
+576 oeis-a375178 @azmiozgen
+576 oeis-a361714 @azmiozgen
+576 mo-105512 
+577 oeis-a361712 @azmiozgen
+577 oeis-a081237 @gblacher2
+577 mo-512896 
+578 oeis-a352373 @azmiozgen
+578 oeis-a079322 @eltociear
+578 mo-58793 
+578 oeis-a237837 @coleman415
+578 oeis-a237659 @niclorusso
+578 mse-49627 @mgv27
+578 opg-weak-pentagon-problem @ishaanzee
+578 erdos-1156 @mgv27
+578 erdos-1218 @mgv27
+578 opg-coloring-the-union-of-degenerate-graphs @ishaanzee
+578 wp-finite-lattice-representation-problem @shc261392
+579 mo-425917 @tox5tox5
+579 oeis-a083414 @a5teri5k
+579 oeis-a057778 @gblacher2
+579 oeis-a124867 @eltociear
+579 oeis-a118372 @divmxnd0x
+580 mo-203962 
+580 oeis-a006883 
+580 oeis-a249541 @azmiozgen
+580 oeis-a246914 @azmiozgen
+580 oeis-a108519 @gblacher2
+581 oeis-a246907 @azmiozgen
+581 oeis-a111015 @unserus
+581 oeis-a348511 @kumagi
+581 oeis-a391120 @azmiozgen
+581 oeis-a136117 @Dugongue
+581 oeis-a002385 @niclorusso
+581 opg-diracs-conjecture @ishaanzee
+582 oeis-a392672 @azmiozgen
+582 oeis-a393317 @marcelopierry
+582 opg-coloring-random-subgraphs @ishaanzee
+582 erdos-169 @shc261392
+582 erdos-404 @shc261392
+582 oeis-a007675 @Nealanio
+583 oeis-a220947 @eltociear
+583 oeis-a387907 @azmiozgen
+583 oeis-a390117 @azmiozgen
+583 wp-hartmanis-stearns-conjecture @PipeCruz
+583 oeis-a083183 @R-Dson
+583 oeis-a077038 @a5teri5k
+584 mo-328165 
+584 oeis-a238570 @coleman415
+584 oeis-a218279 @eltociear
+584 oeis-a217157 @warshanks
+586 oeis-a217721 @eltociear
+587 oeis-a227908 @eltociear
+587 oeis-a240568 @azmiozgen
+587 oeis-a007491 @eltociear
+587 oeis-a214834 @eltociear
+587 mo-212361 
+587 oeis-a254576 @azmiozgen
+588 oeis-a109925 @unserus
+588 opg-complexity-of-the-h-factor-problem 
+589 oeis-a083144 @R-Dson
+589 oeis-a281022 @eltociear
+589 oeis-a083184 @R-Dson
+589 oeis-a273003 @eltociear
+589 oeis-a256862 @eltociear
+589 wp-quantum-unique-ergodicity-conjecture 
+590 oeis-a328375 @eltociear
+590 oeis-a240232 @eltociear
+590 oeis-a341550 @a5teri5k
+590 oeis-a161942 @eltociear
+591 oeis-a329931 @eltociear
+592 oeis-a089026 @azmiozgen
+592 oeis-a140601 @gblacher2
+592 oeis-a073271 @azmiozgen
+593 oeis-a240713 @eltociear
+593 oeis-a066881 @azmiozgen
+593 oeis-a249280 @eltociear
+593 mo-172530 
+593 oeis-a254041 @eltociear
+594 oeis-a255472 @eltociear
+594 oeis-a254688 @eltociear
+594 oeis-a261462 @divmxnd0x
+595 oeis-a090680 @eltociear
+596 oeis-a395616 @esracummings31-blip
+597 oeis-a240708 @eltociear
+603 oeis-a070831 @matchalabubu15
+603 oeis-a237715 @ceejcake
+603 oeis-a354568 @Lenqth
+603 oeis-a233360 @gblacher2
+603 mo-479618 @tox5tox5
+603 oeis-a073652 @Alienchisel
+604 opg-continous-analogue-of-hirsch-conjecture 
+604 oeis-a238732 @coleman415
+604 oeis-a225322 @Alienchisel
+604 mo-382047 
+605 mse-5008052 @SulkBash
+605 oeis-a234514 @gblacher2
+605 oeis-a246827 @Lenqth
+605 oeis-a351692 @Lenqth
+605 oeis-a272930 @Lenqth
+605 oeis-a258020 @Lenqth
+605 oeis-a234530 @gblacher2
+606 arxiv-2610.12740 
+606 oeis-a094383 @divmxnd0x
+606 mo-334853 
+606 oeis-a241535 @coleman415
+606 oeis-a086552 @divmxnd0x
+607 opg-what-is-the-largest-graph-of-positive-curvature 
+607 mo-114688 @T2Space
+@IsTopologicalGroup
+@IsOpen
+607 oeis-a088703 @divmxnd0x
+607 oeis-a241656 @coleman415
+607 opg-convex-equipartitions-with-extreme-perimeter 
+608 oeis-a062549 @divmxnd0x
+608 oeis-a360204 @Alienchisel
+608 oeis-a236241 @gblacher2
+608 opg-complexity-of-square-root-sum 
+608 oeis-a071681 @divmxnd0x
+609 oeis-a176545 @itsrainingmani
+609 mo-452140 
+609 oeis-a080209 @divmxnd0x
+610 oeis-a236245 @gblacher2
+610 mo-87393 
+610 oeis-a075786 @divmxnd0x
+610 oeis-a262730 @gblacher2
+610 mo-262745 
+611 oeis-a077510 @divmxnd0x
+611 oeis-a262700 @gblacher2
+611 mo-295178 @connoranderson
+611 mo-486328 
+611 wp-generalized-continuum-hypothesis @hermitokatt
+612 mo-86220 
+612 mo-278747 
+612 oeis-a352305 @LEGZM
+612 wp-fatou-conjecture @hermitokatt
+612 oeis-a233417 @LEGZM
+612 mo-230288 
+612 oeis-a233183 @baejh3333-del
+612 oeis-a340462 @Alienchisel
+612 oeis-a334113 @LEGZM
+612 oeis-a270516 @LEGZM
+613 oeis-a117825 @divmxnd0x
+613 opg-weak-saturation-of-the-cube-in-the-clique 
+613 oeis-a282290 @ceejcake
+613 oeis-a056826 @divmxnd0x
+613 oeis-a237838 @ceejcake
+613 oeis-a246860 @yooeonwoo
+613 opg-asymptotic-distribution-of-form-of-polyhedra 
+614 opg-hamiltonian-cycles-in-powers-of-infinite-graphs @SameEnd
+614 oeis-a264865 @gblacher2
+614 oeis-a364113 @DomTheDeveloper
+614 wp-williamson-conjecture @AkiRA-COM-FP
+614 erdos-1155 @mgv27
+615 oeis-a035485 @tox5tox5
+615 oeis-a152079 @gblacher2
+615 mo-273715 @Denyven
+615 oeis-a233393 @gblacher2
+615 mse-4571438 @prasledi
+615 opg-crossing-sequences 
+617 mo-327031 
+617 oeis-a393460 @Lenqth
+617 oeis-a231903 @Lenqth
+617 opg-order-invariant-queries 
+618 oeis-a303363 @ceejcake
+618 oeis-a186080 @Lenqth
+618 oeis-a237597 @ceejcake
+618 opg-5-local-tensions 
+620 oeis-a222227 @btodder
+620 oeis-a234308 @luciusacarr
+620 oeis-a222424 @btodder
+620 oeis-a078900 @wtho704
+622 oeis-a235728 @luciusacarr
+622 mo-93601 
+622 oeis-a213677 @btodder
+622 oeis-a233539 @luciusacarr
+623 mo-269387 
+623 oeis-a238576 @luciusacarr
+623 oeis-a236470 @luciusacarr
+623 oeis-a121805 @tox5tox5
+623 oeis-a236619 @luciusacarr
+624 oeis-a263998 @ceejcake
+624 opg-degenerate-colorings-of-planar-graphs 
+624 wp-rokhlin-s @shc261392
+624 opg-the-additive-basis-conjecture @ishaanzee
+624 oeis-a238756 @luciusacarr
+625 oeis-a234309 @luciusacarr
+625 oeis-a237367 @luciusacarr
+625 itp-gaussian-interference-channel @wispiANt
+625 mo-298336 
+626 oeis-a259678 @gblacher2
+626 oeis-a281292 @matchalabubu15
+626 oeis-a394660 @luciusacarr
+626 oeis-a261302 @Lenqth
+626 oeis-a280683 @wtho704
+627 oeis-a219252 @Lenqth
+627 oeis-a098058 @wtho704
+627 oeis-a234569 @gblacher2
+627 oeis-a350694 @Lenqth
+627 oeis-a238277 @ceejcake
+627 oeis-a188542 @Lenqth
+627 mo-13933 
+628 wp-newman-s-conjecture @shc261392
+628 oeis-a295424 @rodolfoquint
+629 oeis-a221211 @btodder
+629 oeis-a256271 @wtho704
+629 mo-506537 
+629 opg-wide-partition-conjecture @ishaanzee
+629 opg-stable-set-meeting-all-longest-directed-paths 
+629 erdos-836 @mgv27
+629 mo-55788 
+630 oeis-a303998 @ceejcake
+630 oeis-a347603 @luciusacarr
+630 oeis-a370662 @luciusacarr
+631 mo-195900 
+631 wpc-frame-stewart-conjecture @mgv27
+631 oeis-a308394 @luciusacarr
+632 mo-432767 @Denyven
+633 oeis-a235935 @gblacher2
+633 oeis-a393168 @luciusacarr
+633 oeis-a392329 @luciusacarr
+634 oeis-a287299 @ceejcake
+634 oeis-a391269 @luciusacarr
+635 oeis-a098608 @divmxnd0x
+635 wp-complete-graph @shc261392
+635 opg-packing-t-joins @shc261392
+635 opg-coloring-and-immersion @shc261392
+635 wp-brouwer-s-conjecture @shc261392
+635 opg-3-decomposition-conjecture @shc261392
+635 opg-ramsey-properties-of-cayley-graphs @ishaanzee
+635 mo-485529 @aghilliotti
+635 oeis-a005809 @Nealanio
+635 wp-big-line-big-clique-conjecture @Dugongue
+635 oeis-a245569 @Nealanio
+636 opg-closing-lemma-for-diffeomorphism-dynamical-systems 
+636 oeis-a389835 @luciusacarr
+636 oeis-a276045 @luciusacarr
+636 mo-137602 
+638 oeis-a356078 @luciusacarr
+638 oeis-a057368 @keiichisince1986-bot
+638 mo-316985 
+638 oeis-a339991 @luciusacarr
+638 mo-122221 
+638 oeis-a402459 @rodolfoquint
+638 oeis-a339269 @keiichisince1986-bot
+639 opg-extremal-problem-on-the-number-of-tree-endomorphism @ishaanzee
+639 oeis-a144876 @saientropy
+639 wp-strongly-regular @shc261392
+639 opg-cores-of-strongly-regular-graphs @shc261392
+639 opg-domination-in-cubic-graphs @ishaanzee
+639 wp-new-mersenne-conjecture @ihateSAS
+640 oeis-a237183 @gblacher2
+640 oeis-a220951 @btodder
+640 oeis-a332242 @luciusacarr
+640 oeis-a179210 @keiichisince1986-bot
+640 oeis-a327943 @luciusacarr
+640 opg-hamiltonian-cycles-in-line-graphs-of-infinite-graphs 
+641 oeis-a242752 @gblacher2
+641 oeis-a228431 @keiichisince1986-bot
+641 mo-232291 
+641 oeis-a286843 @luciusacarr
+642 oeis-a345128 @keiichisince1986-bot
+642 oeis-a235934 @gblacher2
+642 oeis-a276307 @luciusacarr
+642 oeis-a276305 @luciusacarr
+643 oeis-a306250 @ceejcake
+644 oeis-a307792 @luciusacarr
+644 oeis-a244308 @wtho704
+644 mo-468145 @wtho704
+644 oeis-a303399 @keiichisince1986-bot
+644 oeis-a303403 @luciusacarr
+645 oeis-a244349 @wtho704
+645 mse-4977548 @prasledi
+645 mse-5150791 @prasledi
+645 oeis-a284641 @luciusacarr
+645 mo-149560 @wtho704
+645 oeis-a244294 @wtho704
+645 oeis-a303235 @keiichisince1986-bot
+645 oeis-a282173 @luciusacarr
+645 oeis-a282971 @luciusacarr
+646 oeis-a074766 @EmircanEsen
+646 oeis-a282906 @luciusacarr
+646 oeis-a168540 @unserus
+646 oeis-a231725 @keiichisince1986-bot
+647 opg-turan-problem-for-10-cycles-in-the-hypercube @AkiRA-COM-FP
+647 mo-13444 @shc261392
+647 mo-258097 @shc261392
+647 oeis-a005385 @niclorusso
+647 opg-geodesic-cycles-and-tuttes-theorem @shc261392
+647 mo-135608 @shc261392
+647 oeis-a058188 @ZedingZhang
+647 opg-random-stable-roommates @ishaanzee
+647 opg-arc-disjoint-strongly-connected-spanning-subdigraphs @ishaanzee
+647 erdos-956 @mgv27
+647 opg-even-vs-odd-latin-squares @ishaanzee
+648 opg-sum-of-prime-and-semiprime-conjecture @ihateSAS
+648 mo-162821 @wtho704
+648 opg-infinite-uniquely-hamiltonian-graphs 
+648 mo-153842 @wtho704
+648 wp-categorical @prasledi
+649 opg-roller-coaster-permutations 
+649 wpc-evasiveness-conjecture @mgv27
+649 wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs @shc261392
+649 opg-the-permanent-conjecture @ishaanzee
+649 erdos-201 @mgv27
+649 oeis-a253644 @Nealanio
+650 oeis-a236143 @gblacher2
+650 oeis-a276188 @luciusacarr
+650 mo-440608 @wtho704
+650 oeis-a304333 @ceejcake
+650 oeis-a275598 @luciusacarr
+650 mo-425311 
+650 oeis-a235806 @gblacher2
+650 oeis-a258429 @luciusacarr
+651 oeis-a338696 @ceejcake
+651 oeis-a235727 @gblacher2
+651 mo-219860 
+651 mo-478499 
+651 oeis-a218468 
+652 oeis-a214342 @luciusacarr
+652 oeis-a399381 @wtho704
+652 oeis-a175931 @luciusacarr
+652 erdos-811 @mgv27
+652 opg-the-large-sets-conjecture @ishaanzee
+652 erdos-256 @graydeveloper01
+652 oeis-a005117 
+654 oeis-a067874 @divmxnd0x
+655 opg-gaos-theorem-for-nonabelian-groups @ishaanzee
+655 oeis-a233206 @gblacher2
+655 mo-133797 
+656 oeis-a244264 @wtho704
+656 oeis-a185023 @luciusacarr
+657 opg-slice-ribbon-problem-0 
+657 oeis-a168219 @unserus
+657 opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr @shc261392
+657 opg-the-double-cap-conjecture @shc261392
+657 oeis-a078615 @eitanteperman
+657 opg-unit-vector-flows @shc261392
+657 opg-multicolour-erdos-hajnal-conjecture @ishaanzee
+657 wpc-nivat-conjecture @mgv27
+657 oeis-a081091 @eitanteperman
+657 erdos-374 @shc261392
+657 opg-star-chromatic-index-of-complete-graphs @ishaanzee
+657 erdos-778 @shc261392
+657 wp-do-the-ulam-numbers-have-a-positive-density @shc261392
+659 oeis-a202277 @luciusacarr
+659 mo-146359 @wtho704
+659 oeis-a244254 @wtho704
+659 opg-acyclic-edge-coloring @shc261392
+659 erdos-271 @shc261392
+660 opg-a-discrete-iteration-related-to-pierce-expansions @ishaanzee
+660 oeis-a272322 @Nealanio
+660 oeis-a034293 @Nealanio
+661 mo-467258 @wtho704
+661 oeis-a240886 @luciusacarr
+663 mo-155196 
+663 oeis-a326925 @blakestone-x
+664 oeis-a182749 @FransDevelopment
+665 oeis-a219782 @gblacher2
+665 oeis-a343391 @ceejcake
+665 oeis-a222219 @luciusacarr
+665 oeis-a398769 
+665 mo-54568 
+665 oeis-a249903 @luciusacarr
+665 oeis-a213210 @luciusacarr
+665 opg-sets-with-distinct-subset-sums @ihateSAS
+665 oeis-a014945 @Nealanio
+666 oeis-a254687 @gblacher2
+666 mo-377545 
+666 oeis-a246826 @luciusacarr
+667 oeis-a241658 @luciusacarr
+667 oeis-a187054 @luciusacarr
+667 opg-pentagon-problem @ishaanzee
+668 erdos-870 @shc261392
+668 erdos-796 @willperacchio
+668 opg-olsons-conjecture @ishaanzee
+668 oeis-a060464 @eitanteperman
+669 wp-is-every-finitely-presented-periodic-group-finite @Dugongue
+669 wp-falconer-s-conjecture @Dugongue
+669 wp-is-every-group-surjunctive @Dugongue
+669 wp-zauner-s-conjecture @Dugongue
+669 wp-erdos-oler-conjecture @Dugongue
+669 wp-kusner-conjecture @Dugongue
+669 oeis-a253647 @Nealanio
+669 erdos-879 @mgv27
+669 oeis-a217738 @Nealanio
+669 oeis-a023887 @eitanteperman
+669 oeis-a249759 @luciusacarr
+669 oeis-a174989 @unserus
+670 oeis-a355920 @Solitude1312
+671 mo-416103 @wtho704
+672 oeis-a227627 @luciusacarr
+672 oeis-a152458 @luciusacarr
+673 oeis-a225389 @luciusacarr
+673 oeis-a096343 @gblacher2
+673 oeis-a144125 @unserus
+673 wp-danzer-set @shc261392
+673 opg-bases-of-many-weights @shc261392
+673 oeis-a344719 
+674 oeis-a098833 @gblacher2
+675 oeis-a111489 @unserus
+675 opg-generalised-empty-hexagon-conjecture @ishaanzee
+676 opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree @shc261392
+676 opg-decomposing-an-eulerian-graph-into-cycles @ishaanzee
+676 opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees @ishaanzee
+676 opg-long-rainbow-arithemtic-progressions @ishaanzee
+676 opg-covering-systems-with-big-moduli @steveDOTdigital
+676 wp-is-the-nim-sequence-of-grundy-s-game-eventually-periodic @Dugongue
+676 wp-overfull-conjecture @Dugongue
+676 oeis-a398132 @sturdy4days
+676 oeis-a280681 @Nealanio
+676 oeis-a176547 @Nealanio
+676 oeis-a072234 @Nealanio
+676 oeis-a348319 @Nealanio
+676 mse-3336724 @luciusacarr
+677 wp-feit-thompson-conjecture @mwhuss
+677 oeis-a231557 @keiichisince1986-bot
+678 oeis-a355728 @K2izis
+678 oeis-a184044 @jleguina
+678 oeis-a304720 @keiichisince1986-bot
+678 wp-dirac-motzkin-conjecture @Dugongue
+678 wp-walescki-s-theorem-for-hypergraphs @Dugongue
+678 wpc-sausage-conjecture @mgv27
+678 oeis-a069051 @Nealanio
+678 oeis-a396340 @sturdy4days
+678 oeis-a014689 @ZedingZhang
+678 oeis-a068494 @Nealanio
+678 oeis-a049997 @eitanteperman
+678 oeis-a360930 @Nealanio
+683 mo-221720 
+683 wp-cycle-double-cover-conjecture @mattdorman
+683 oeis-a000079 @rabdelaal
+694 mo-316709 @JamesSlash
+694 wp-hadwiger-conjecture @Dugongue
+694 oeis-a260647 @prophetlabs
+694 wp-lenstra-pomerance-wagstaff-conjecture @Dugongue
+694 oeis-a396696 @sturdy4days
+694 wp-woodall-s-conjecture @mattdorman
+694 oeis-a000928 @mattdorman
+694 oeis-a020735 @Nealanio
+694 oeis-a214852 @Nealanio
+694 oeis-a030700 @Nealanio
+694 oeis-a114887 @Nealanio
+694 oeis-a124648 @Nealanio
+694 oeis-a397155 @sturdy4days
+694 oeis-a088259 @Nealanio
+695 wp-imbalance-conjecture @SubhanAfz
+695 wp-is-there-a-covering-system-with-odd-distinct-moduli 
+695 wp-ryser-s-conjecture @mattdorman
+695 opg-quartic-rationally-derived-polynomials 
+695 oeis-a003313 @mattdorman
+695 wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow @mattdorman
+695 oeis-a265211 @unserus
+695 oeis-a361889 @ceejcake
+696 oeis-a282318 @keiichisince1986-bot
+696 wp-catalan-dickson-conjecture-on-aliquot-sequences @mwhuss
+697 oeis-a262707 @gblacher2
+697 oeis-a282192 @keiichisince1986-bot
+698 oeis-a344338 @luciusacarr
+698 oeis-a217835 @jrflga
+699 oeis-a145231 @Nealanio
+699 wp-convergence-of-the-flint-hills-series @ihateSAS
+699 oeis-a160686 @luciusacarr
+699 opg-giugas-conjecture-on-primality @mwhuss
+699 oeis-a259503 @luciusacarr
+700 oeis-a051924 @divmxnd0x
+700 oeis-a259539 @gblacher2
+700 oeis-a225106 @luciusacarr
+701 oeis-a056921 @mrsirrisrm
+701 oeis-a108957 @unserus
+702 oeis-a109132 @jrflga
+703 erdos-1016 @mattdorman
+703 oeis-a250844 @gblacher2
+703 oeis-a282495 @keiichisince1986-bot
+703 oeis-a136958 @luciusacarr
+703 oeis-a109863 @luciusacarr
+704 oeis-a109862 @luciusacarr
+704 oeis-a344058 @keiichisince1986-bot
+705 oeis-a340001 @ceejcake
+705 oeis-a114888 @luciusacarr
+705 oeis-a111213 @unserus
+705 oeis-a301375 @keiichisince1986-bot
+705 oeis-a135470 @luciusacarr
+705 oeis-a123375 @jrflga
+706 wp-vertex-coloring-game @SubhanAfz
+706 oeis-a228428 @keiichisince1986-bot
+706 oeis-a091443 @luciusacarr
+706 oeis-a135627 @unserus
+706 oeis-a093328 @Nealanio
+707 erdos-1144 @mattdorman
+707 oeis-a091340 @luciusacarr
+707 oeis-a036968 @divmxnd0x
+707 oeis-a156746 
+707 oeis-a088268 @luciusacarr
+707 oeis-a389790 @keiichisince1986-bot
+708 oeis-a089395 @luciusacarr
+708 arxiv-2304.14167 @jagraj28
+708 oeis-a031930 @jagraj28
+708 oeis-a236440 @gblacher2
+709 erdos-520 @mattdorman
+709 erdos-970 @mattdorman
+709 wp-uniqueness-conjecture-for-markov-numbers @Tchikrazi
+709 opg-are-there-an-infinite-number-of-lucky-primes @lzvxck
+709 oeis-a098464 @unserus
+709 oeis-a156330 
+709 oeis-a231168 @keiichisince1986-bot
+710 oeis-a088288 @luciusacarr
+710 oeis-a343897 @keiichisince1986-bot
+710 oeis-a077373 @luciusacarr
+710 oeis-a236413 @gblacher2
+711 oeis-a077371 @luciusacarr
+711 oeis-a152763 @unknownuser17769
+711 wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices @jarrettbranch
+711 mo-467751 @jagraj28
+711 oeis-a282494 @keiichisince1986-bot
+711 oeis-a236481 @gblacher2
+711 mo-139058 @jagraj28
+711 oeis-a078902 @luciusacarr
+711 oeis-a061068 @luciusacarr
+712 oeis-a116086 @luciusacarr
+712 oeis-a065712 @luciusacarr
+712 mo-497324 @jagraj28
+712 oeis-a004642 @eitanteperman
+713 oeis-a292349 @jagraj28
+713 oeis-a352356 @ceejcake
+713 oeis-a111441 @jrflga
+714 wp-is-509-203-the-lowest-riesel-number @ihateSAS
+714 oeis-a302982 @keiichisince1986-bot
+715 oeis-a159082 @unserus
+715 wp-bass-quillen-conjecture @iancbaer
+715 erdos-172 @mattdorman
+715 mo-454946 @jpollard-cs
+716 oeis-a002620 @mattdorman
+716 wp-polignac-s-conjecture @Tchikrazi
+716 oeis-a002893 @mattdorman
+716 erdos-530 @mattdorman
+716 mo-38547 @LDJAI
+716 erdos-635 @mattdorman
+716 wp-lander-s-conjecture @SubhanAfz
+716 wp-szymanski-s-conjecture @prophetlabs
+716 opg-strong-edge-colouring-conjecture @lzvxck
+717 erdos-1181 @mattdorman
+717 erdos-952 @mattdorman
+717 oeis-a033487 @connoranderson
+717 oeis-a088260 @keiichisince1986-bot
+718 oeis-a236457 @gblacher2
+718 oeis-a284027 @clementtrecourt
+718 oeis-a171749 @unserus
+718 oeis-a396570 @keiichisince1986-bot
+719 oeis-a268914 
+719 oeis-a144953 @unserus
+719 mo-509919 @luciusacarr
+720 oeis-a220095 @keiichisince1986-bot
+722 oeis-a279144 @clementtrecourt
+723 oeis-a279141 @clementtrecourt
+724 erdos-431 @mattdorman
+724 opg-unfriendly-partitions @lzvxck
+725 oeis-a006960 @divmxnd0x
+726 mo-235733 
+726 opg-decomposing-a-connected-graph-into-paths @lzvxck
+727 mse-1148543 @jagraj28
+728 wp-do-any-odd-weird-numbers-exist @ihateSAS
+729 oeis-a236458 @gblacher2
+729 oeis-a352636 @ceejcake
+749 mo-350784 
+749 mo-334474 
+749 mo-44865 
+749 mo-322271 
+749 mo-269814 
+749 mo-513787 
+750 mo-161095 
+750 mo-94765 
+750 oeis-a352346 @unserus
+751 oeis-a051694 @hiattco
+751 oeis-a224210 @avivorly
+753 wp-birch-tate-conjecture @VestigeClub
+753 oeis-a395103 @gblacher2
+754 mo-277969 @aroth01
+754 oeis-a399572 @keiichisince1986-bot
+755 oeis-a282986 @clementtrecourt
+756 oeis-a401617 @gblacher2
+756 oeis-a230148 @keiichisince1986-bot
+790 oeis-a054979 @divmxnd0x
+799 oeis-a365339 
+800 oeis-a323742 
+801 arxiv-2003.09162 
+801 oeis-a304916 
+801 arxiv-2010.08023 
+811 oeis-a389343 
+814 oeis-a328164 
+816 arxiv-1908.11300 
+817 oeis-a283965 @AShahver
+817 arxiv-2603.18802 
+823 arxiv-1907.01249 
+826 arxiv-2604.14639 
+827 arxiv-1807.06436 
+827 arxiv-1812.06288 
+827 arxiv-2603.08510 
+829 oeis-a383131 
+829 arxiv-2609.04980 @pyaf
+830 oeis-a389852 
+830 arxiv-2608.27058 @pyaf
+830 arxiv-1809.01340 @pyaf
+830 oeis-a330995 
+830 arxiv-1812.08420 @pyaf
+830 arxiv-1810.01210 @pyaf
+831 oeis-a350072 
+832 arxiv-1809.08324 @pyaf
+832 oeis-a330382 
+833 oeis-a391055 
+833 arxiv-1809.10088 @pyaf
+835 oeis-a401848 
+838 opg-partitioning-planar-digraphs @pyaf
+838 opg-domination-in-plane-triangulations @pyaf
+838 opg-4-flow-conjecture @pyaf
+838 opg-high-connectivity-no-k-n @pyaf
+838 opg-jones-conjecture @pyaf
+838 wpc-new-digraph-reconstruction-conjecture @pyaf
+838 opg-mapping-planar-graphs-to-odd-cycles @pyaf
+838 opg-saturation-in-the-hypercube @pyaf
+1054 mo-93997 @Dugongue
+1075 oeis-a160389 @KoaOkano
+1115 oeis-a002858 @Bondyboy2001
+1116 wp-harborth-s-conjecture @matejpekar
+1117 oeis-a352656 
+1117 mo-178849 @my-other-github-account
+1117 erdos-620 @jbhooper9000
+1117 oeis-a364516 
+1119 oeis-a303543 
+1121 oeis-a303401 
+1121 oeis-a303389 
+1121 oeis-a279756 
+1125 mo-333090 
+1127 oeis-a165722 @rpabani
+1127 oeis-a364508 
+1127 oeis-a277216 @liuriloami
+1127 oeis-a252503 
+1128 oeis-a270488 
+1129 oeis-a262815 
+1130 oeis-a159596 @KoaOkano
+1133 wp-regularity-of-solutions-of-euler-equations @hadijannat
+1133 erdos-181 @jaredwilder
+1135 mo-239499 @bmander
+1135 oeis-a156100 @KoaOkano
+1140 oeis-a266230 
+1140 oeis-a263979 
+1140 oeis-a248029 
+1141 oeis-a036913 @Dugongue
+1142 oeis-a004277 @unserus
+1142 mo-108404 @Dugongue
+1144 oeis-a109812 @Dugongue
+1144 oeis-a034878 @Dugongue
+1144 arxiv-1801.04770 @pyaf
+1145 wpc-log-rank-conjecture @Dugongue
+1145 oeis-a352057 @Bondyboy2001
+1145 arxiv-2405.03472 @tatashbar
+1145 oeis-a003679 @Dugongue
+1146 oeis-a007018 @Dugongue
+1146 oeis-a002312 @Dugongue
+1147 oeis-a088643 @Dugongue
+1147 erdos-336 @jbhooper9000
+1147 oeis-a360822 @Bondyboy2001
+1147 mo-334123 
+1147 oeis-a011754 @Dugongue
+1147 mo-164129 @Dugongue
+1147 arxiv-1804.07104 @pyaf
+1147 oeis-a001668 @Dugongue
+1148 oeis-a010815 @Dugongue
+1148 oeis-a074741 @Dugongue
+1148 mo-31482 @Dugongue
+1148 mo-153208 
+1148 oeis-a006990 @Dugongue
+1148 oeis-a074063 @Dugongue
+1148 oeis-a006521 @Dugongue
+1150 mo-322491 
+1150 oeis-a003075 @Dugongue
+1150 oeis-a252782 @KoaOkano
+1150 oeis-a005237 @Dugongue
+1150 oeis-a004152 @Dugongue
+1150 oeis-a004000 @Dugongue
+1151 oeis-a002464 @Dugongue
+1151 oeis-a003401 @Dugongue
+1151 oeis-a000961 @Dugongue
+1151 oeis-a237721 
+1151 oeis-a002048 @Dugongue
+1151 oeis-a051179 @Dugongue
+1151 mo-13394 @Dugongue
+1151 oeis-a002294 @Dugongue
+1151 oeis-a000521 @Dugongue
+1151 oeis-a239675 
+1152 oeis-a237531 
+1152 arxiv-1810.06660 @pyaf
+1152 mse-4912917 @zarnab222-dev
+1152 oeis-a240233 
+1152 oeis-a239701 
+1153 mo-315770 
+1154 oeis-a001954 @Dugongue
+1154 mo-113959 @Dugongue
+1154 wp-turan-s-brick-factory-problem @Dugongue
+1155 oeis-a000978 @Dugongue
+1155 wp-stable-field-conjecture @Dugongue
+1155 mse-4756846 @Dugongue
+1155 mse-4110221 @Dugongue
+1155 mse-4745174 @Dugongue
+1155 wp-reinhardt-s-conjecture @Dugongue
+1155 oeis-a034918 @Dugongue
+1155 mse-3358067 @Dugongue
+1155 mse-2931716 @Dugongue
+1156 mo-208042 
+1156 oeis-a360929 @Bondyboy2001
+1156 oeis-a242248 
+1157 oeis-a033932 @Dugongue
+1157 mo-514705 @Dugongue
+1157 wp-in-meissner-body @Dugongue
+1157 mo-73428 @Dugongue
+1157 mo-297601 
+1157 wp-does-every-convex-polyhedron-have-rupert-s-property @Dugongue
+1157 mo-516909 @Dugongue
+1158 oeis-a242345 
+1158 oeis-a236966 
+1158 oeis-a020753 @Dugongue
+1158 mo-46445 @Dugongue
+1158 mo-393993 @Dugongue
+1158 mo-3332 @Dugongue
+1158 oeis-a241492 
+1159 oeis-a239963 
+1159 oeis-a254130 @Bondyboy2001
+1159 oeis-a237594 
+1159 oeis-a340630 @Rickxscz
+1159 oeis-a237121 
+1159 oeis-a237112 
+1159 erdos-451 @jaredwilder
+1161 mo-338415 
+1163 oeis-a008996 @EmircanEsen
+1163 oeis-a007770 @Dugongue
+1163 oeis-a007782 @Dugongue
+1163 mo-3307 @Dugongue
+1163 mo-301110 @Dugongue
+1164 oeis-a120122 @Bondyboy2001
+1164 arxiv-1809.04421 @pyaf
+1164 arxiv-1807.00908 @pyaf
+1164 mo-26330 @Dugongue
+1164 mo-138368 @Dugongue
+1164 mo-234762 @Dugongue
+1165 oeis-a120121 @Bondyboy2001
+1166 opg-linial-berge-path-partition-duality @Mapika
+1166 oeis-a005434 @Dugongue
+1167 oeis-a005384 @Dugongue
+1167 wpc-graph-isomorphism-in-p @hadijannat
+1167 oeis-a001223 @Dugongue
+1167 oeis-a001013 @Dugongue
+1167 oeis-a001101 @Dugongue
+1168 oeis-a389536 
+1170 oeis-a000959 @Dugongue
+1170 mo-303141 @Dugongue
+1171 oeis-a110077 @Bondyboy2001
+1171 arxiv-1811.10503 @pyaf
+1172 opg-a-nowhere-zero-point-in-a-linear-mapping @Mapika
+1174 opg-black-and-white-cycle-conjecture @Mapika
+1176 oeis-a110076 @Bondyboy2001
+1176 arxiv-2604.17847 @pyaf
+1176 oeis-a299110 @pyaf
+1177 mo-208955 
+1177 oeis-a367182 
+1177 oeis-a392116 
+1179 oeis-a235709 
+1179 oeis-a258044 
+1179 oeis-a236308 
+1179 oeis-a350856 
+1179 oeis-a341665 
+1179 oeis-a248626 
+1180 oeis-a247895 
+1180 oeis-a236306 
+1180 oeis-a247893 
+1180 oeis-a247278 
+1180 erdos-327 @jbhooper9000
+1180 oeis-a240562 
+1180 oeis-a235661 
+1180 oeis-a232269 
+1181 oeis-a231516 
+1181 oeis-a231635 
+1181 oeis-a225057 
+1182 oeis-a230516 
+1182 opg-diagonal-ramsey-numbers @Mapika
+1182 opg-monochromatoc-reachability-in-arc-colored-digraphs @Mapika
+1182 oeis-a234695 
+1182 oeis-a216880 
+1182 oeis-a230040 
+1183 oeis-a230514 
+1183 oeis-a201261 
+1183 oeis-a182332 
+1183 oeis-a176969 
+1183 oeis-a230254 
+1184 oeis-a230230 
+1185 oeis-a144247 
+1186 oeis-a139804 
+1186 oeis-a378288 @pyaf
+1186 oeis-a129786 
+1186 oeis-a057659 @pyaf
+1187 oeis-a104163 
+1187 oeis-a138572 
+1187 oeis-a120227 
+1187 oeis-a110078 
+1188 mse-3202090 
+1189 oeis-a072190 
+1189 oeis-a103794 
+1189 oeis-a103795 
+1189 oeis-a095303 
+1190 oeis-a088256 
+1190 mse-3534503 
+1190 oeis-a062527 
+1190 oeis-a059455 
+1190 oeis-a057002 
+1190 oeis-a054723 
+1190 oeis-a045637 
+1192 oeis-a006512 
+1193 mse-4632595 
+1193 mse-5153000 
+1194 oeis-a063535 @maaaakks
+1194 mo-207565 
+1194 opg-smooth-4-dimensional-poincare-conjecture @Mapika
+1194 oeis-a234220 @ivillar
+1195 mse-1973585 
+1195 mse-3720724 
+1195 oeis-a384955 
+1196 oeis-a356110 
+1196 oeis-a360105 
+1196 oeis-a306997 
+1197 oeis-a306996 
+1198 oeis-a302988 
+1198 oeis-a306995 
+1198 oeis-a306238 
+1198 oeis-a246699 
+1198 oeis-a281158 
+1198 oeis-a295405 
+1199 mse-4987006 
+1199 oeis-a302987 
+1199 oeis-a279884 
+1199 oeis-a278919 
+1200 oeis-a070089 @my-other-github-account
+1202 oeis-a231329 
+1203 oeis-a216266 
+1203 oeis-a214853 
+1203 oeis-a211995 
+1203 oeis-a160022 
+1203 oeis-a171771 
+1203 oeis-a168487 
+1203 mo-301581 
+1204 oeis-a161682 
+1204 oeis-a300984 @dwilfand-sys
+1204 oeis-a085264 @dwilfand-sys
+1204 oeis-a397208 @Bondyboy2001
+1204 mo-301039 
+1205 oeis-a157950 
+1206 oeis-a129963 
+1206 oeis-a151750 
+1207 oeis-a361715 @sntntHb
+@sntntHb
+1207 oeis-a129962 
+1207 oeis-a088110 
+1207 oeis-a069137 
+1207 oeis-a067129 
+1207 oeis-a066436 
+1207 oeis-a108069 
+1207 oeis-a209320 
+1208 oeis-a208249 
+1208 oeis-a133832 
+1208 oeis-a182481 
+1209 oeis-a014197 
+1210 oeis-a212275 
+1210 oeis-a219966 
+1210 oeis-a229166 
+1210 oeis-a218797 
+1210 mo-296166 
+1210 oeis-a219026 
+1210 oeis-a220419 
+1211 oeis-a218825 
+1211 oeis-a227909 
+1211 oeis-a159351 @SeanDishman
+1212 oeis-a224030 
+1215 oeis-a108068 
+1216 oeis-a400795 @dwilfand-sys
+1217 mo-250504 
+1220 oeis-a176967 
+1221 oeis-a161721 @laurilehtinen
+1221 oeis-a060545 
+1222 oeis-a195068 @KoaOkano
+1222 mo-381998 @koolkao
+1223 mo-214595 
+1224 oeis-a361717 
+1227 oeis-a357560 
+1228 mse-4373284 
+1228 oeis-a074987 @FFD-007
+1230 mse-3587363 
+1230 wp-supersingular-primes @Dugongue
+1231 wp-sarnak-conjecture @Dugongue
+1231 oeis-a164338 @PABixn
+1232 wp-in-parallelohedron @Dugongue
+1232 wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms @Dugongue
+1232 mse-1854187 
+1232 opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle @Dugongue
+1232 opg-unions-of-triangle-free-graphs @Dugongue
+1233 oeis-a090528 @laurilehtinen
+1236 opg-cube-simplex-conjecture @Dugongue
+1236 mo-211283 
+1236 oeis-a395721 
+1240 oeis-a260878 
+1241 mse-2161989 
+1243 oeis-a162657 
+1243 oeis-a160326 
+1243 oeis-a303233 
+1244 mse-5154430 
+1244 oeis-a286885 
+1244 oeis-a219025 
+1244 oeis-a219864 
+1244 oeis-a218654 
+1244 arxiv-1906.08518 @my-other-github-account
+1245 oeis-a394410 
+1247 arxiv-2601.04431 @my-other-github-account
+1247 oeis-a203914 @my-other-github-account
+1250 mse-4644698 
+1251 mo-342377 
+1251 mo-332255 
+1252 oeis-a087676 
+1252 oeis-a046869 
+1252 oeis-a144743 
+1252 mo-332147 
+1252 arxiv-2009.03418 @my-other-github-account
+1253 oeis-a087664 
+1253 mse-5099977 
+1254 mo-342353 
+1254 oeis-a083863 
+1255 oeis-a060266 @pyaf
+1257 mo-499750 
+1258 mo-391894 
+1258 oeis-a187808 
+1259 mo-503999 
+1260 oeis-a151800 @rgoldman73-dev
+1261 oeis-a123164 
+1261 oeis-a196660 
+1262 oeis-a281112 @PalmtreeBranch
+1262 mo-446469 
+1265 mse-4984647 
+1266 mo-514611 
+1267 mse-1595838 
+1267 oeis-a144590 
+1267 mo-509825 
+1267 mse-4877902 
+1267 mo-269080 
+1268 oeis-a060003 @Dugongue
+1268 oeis-a109136 @Dugongue
+1268 oeis-a085044 @Dugongue
+1268 oeis-a090920 @Dugongue
+1269 oeis-a129912 @Dugongue
+1269 mo-181683 
+1269 oeis-a050472 @Dugongue
+1270 oeis-a089305 @Dugongue
+1271 oeis-a121571 @Dugongue
+1271 oeis-a069202 @Dugongue
+1271 oeis-a091323 @Dugongue
+1271 mse-437110 
+1271 mo-144208 
+1271 oeis-a085495 @Dugongue
+1271 oeis-a060318 @Dugongue
+1272 mse-4549942 @Dugongue
+1272 mse-5097283 @Dugongue
+1272 oeis-a109730 @Dugongue
+1272 oeis-a073226 @Dugongue
+1273 oeis-a065091 @Dugongue
+1273 oeis-a109799 @Dugongue
+1273 opg-d-urers-conjecture @Dugongue
+1273 oeis-a059958 @pyaf
+1273 mse-5042058 @Dugongue
+1274 mse-3779447 
+1274 opg-are-different-notions-of-the-crossing-number-the-same @Dugongue
+1274 erdos-1120 @Dugongue
+1275 oeis-a109381 @Dugongue
+1275 mse-2751881 @Dugongue
+1276 oeis-a103515 @Dugongue
+1276 oeis-a097589 @Dugongue
+1277 mse-5135958 @Dugongue
+1277 mo-212985 @athemiz
+1277 oeis-a102818 @Dugongue
+1277 mse-4649148 @Dugongue
+1277 mse-3206134 @Dugongue
+1278 oeis-a093489 @Dugongue
+1278 oeis-a091590 @Dugongue
+1278 oeis-a214923 @pyaf
+1278 mse-2431879 @Dugongue
+1278 oeis-a095224 @Dugongue
+1278 mse-217774 @Dugongue
+1278 opg-p-vs-bpp @Dugongue
+1279 opg-smooth-4-dimensional-schoenflies-problem @Dugongue
+1280 mse-2021539 @Dugongue
+1280 oeis-a092605 @Dugongue
+1280 oeis-a091366 @Dugongue
+1281 opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles 
+1281 mse-4781942 @Dugongue
+1281 mo-51680 @Dugongue
+1281 mse-2645263 @Dugongue
+1281 oeis-a090530 @Dugongue
+1282 oeis-a090660 @Dugongue
+1282 mo-145084 @Dugongue
+1282 oeis-a088677 @Dugongue
+1282 oeis-a089367 @Dugongue
+1282 oeis-a059786 @pyaf
+1282 oeis-a048799 @Dugongue
+1284 oeis-a046675 @Dugongue
+1284 oeis-a039508 @Dugongue
+1284 oeis-a088112 @Dugongue
+1284 oeis-a126241 @Dugongue
+1285 oeis-a033093 @Dugongue
+1285 mse-5049175 @Dugongue
+1285 wp-mckay-conjecture @Dugongue
+1285 wpc-restriction-conjecture @Dugongue
+1285 oeis-a031928 @Dugongue
+1285 wpc-morton-silverman @Dugongue
+1285 oeis-a027870 @Dugongue
+1286 oeis-a101036 @Dugongue
+1286 oeis-a087788 @Dugongue
+1286 wpc-factoring-in-p @Dugongue
+1286 oeis-a027697 @Dugongue
+1286 oeis-a024677 @Dugongue
+1286 oeis-a087705 @Dugongue
+1287 wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid @Dugongue
+1287 opg-saturated-k-sperner-systems-of-minimum-size @pyaf
+1287 oeis-a087669 @Dugongue
+1287 opg-circular-chromatic-number-of-triangle-free-planar-graphs 
+1288 oeis-a238646 @pyaf
+1288 oeis-a239330 @pyaf
+1289 wp-shephard-s-problem-a-k-a-durer-s-conjecture @Dugongue
+1289 oeis-a023688 @Dugongue
+1289 wp-reduct @Dugongue
+1289 oeis-a022831 @Dugongue
+1289 oeis-a086097 @Dugongue
+1289 wp-journal-of-algebra @Dugongue
+1289 oeis-a014688 @Dugongue
+1289 wp-o-minimal @Dugongue
+1290 oeis-a014201 @Dugongue
+1290 oeis-a082300 @Dugongue
+1290 oeis-a083552 @Dugongue
+1290 wp-ibragimov-iosifescu-conjecture-for-mixing-sequences @Dugongue
+1290 opg-small-universal-point-sets-for-planar-graphs @pyaf
+1290 wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension @Dugongue
+1290 wp-does-there-exist-a-jonsson-algebra-on @Dugongue
+1291 oeis-a037225 @Ciphore
+1291 oeis-a080192 @Dugongue
+1291 wpc-smale-6-central-configurations @pyaf
+1291 wp-crossing-number @Dugongue
+1291 oeis-a079390 @Dugongue
+1291 oeis-a239430 @pyaf
+1291 wp-can-a-discrete-logarithm-be-computed-in-polynomial-time @Dugongue
+1292 oeis-a131617 @pyaf
+1292 oeis-a131616 @pyaf
+1292 oeis-a239328 @pyaf
+1293 oeis-a131615 @pyaf
+1293 oeis-a239428 @pyaf
+1293 opg-unsolvability-of-word-problem-for-2-knot-complements @Dugongue
+1293 opg-the-circular-embedding-conjecture @Dugongue
+1293 oeis-a078563 @Dugongue
+1294 opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form @Dugongue
+1294 oeis-a131613 @pyaf
+1294 oeis-a078506 @Dugongue
+1294 opg-linear-size-circuits-for-stable-0-1-2-sorting @Dugongue
+1294 oeis-a078441 @Dugongue
+1294 mse-2689843 @Dugongue
+1294 oeis-a076957 @Dugongue
+1294 oeis-a076614 @Dugongue
+1294 oeis-a074208 @Dugongue
+1294 oeis-a131614 @pyaf
+1294 oeis-a076259 @Dugongue
+1294 opg-is-there-an-algorithm-to-determine-if-a-triangulated-4-manifold-is-combinatorial @Dugongue
+1295 oeis-a048819 @Dugongue
+1295 oeis-a022552 @Dugongue
+1295 mse-453261 @Dugongue
+1295 oeis-a073918 @Dugongue
+1296 oeis-a018888 @Dugongue
+1296 oeis-a073316 @Dugongue
+1296 wpc-kalai-3d-conjecture @pyaf
+1296 oeis-a070077 @Dugongue
+1297 oeis-a064708 @Dugongue
+1298 oeis-a064097 @Dugongue
+1298 oeis-a182003 @Dugongue
+1298 oeis-a122036 @Dugongue
+1298 oeis-a230563 @Dugongue
+1299 oeis-a218459 @Dugongue
+1299 opg-rendezvous-on-a-line @lawrencerowland
+1299 oeis-a071880 @Dugongue
+1300 oeis-a058887 @Dugongue
+1300 oeis-a058914 @Dugongue
+1300 oeis-a051451 @Dugongue
+1300 oeis-a036236 @Dugongue
+1301 mo-24352 @Dugongue
+1302 oeis-a000170 @Dugongue
+1302 oeis-a055573 @Dugongue
+1302 oeis-a024206 @Dugongue
+1302 wp-generalized-riemann-hypothesis-for-selberg-class @Dugongue
+1302 mo-60011 @Dugongue
+1302 oeis-a034175 @Dugongue
+1302 oeis-a055211 @Dugongue
+1302 mo-314887 @Dugongue
+1302 mo-11316 @Dugongue
+1302 oeis-a155904 @Dugongue
+1302 oeis-a033502 @Dugongue
+1303 mo-61309 @Dugongue
+1303 oeis-a018890 @Dugongue
+1303 oeis-a253240 @Dugongue
+1304 oeis-a023108 @Dugongue
+1304 oeis-a219052 @Dugongue
+1304 mo-435208 @Dugongue
+1306 mo-358940 @Dugongue
+1306 mse-833507 @Dugongue
+1307 oeis-a022566 @Dugongue
+1307 mo-337954 @Dugongue
+1307 mse-468037 @Dugongue
+1307 oeis-a013588 @Dugongue
+1307 oeis-a035486 @Dugongue
+1307 oeis-a011541 @Dugongue
+1307 oeis-a007850 @Dugongue
+1308 mo-484639 @Dugongue
+1308 opg-average-diameter-of-a-bounded-cell-of-a-simple-arrangement @Dugongue
+1308 oeis-a006667 @Dugongue
+1308 mse-2700254 @Dugongue
+1308 mse-2392150 @Dugongue
+1309 mse-1838931 @Dugongue
+1309 mo-501564 @Dugongue
+1309 oeis-a005574 @Dugongue
+1309 wpc-berman-hartmanis-conjecture @Dugongue
+1310 mse-1088563 @Dugongue
+1310 oeis-a005432 @Dugongue
+1310 mo-268929 @Dugongue
+1310 wp-what-is-the-exact-value-of-landau-s-constants-including-bloch-s-constant @Dugongue
+1310 mo-149326 @Dugongue
+1310 oeis-a071256 @Dugongue
+1310 mo-245516 @Dugongue
+1310 wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path @Dugongue
+1311 oeis-a002110 @Dugongue
+1311 wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x @Dugongue
+1311 oeis-a068232 @Dugongue
+1311 mo-144081 @Dugongue
+1311 oeis-a062251 @Dugongue
+1311 oeis-a000769 @Dugongue
+1312 oeis-a000705 @Dugongue
+1312 wp-furstenberg @Dugongue
+1313 wp-find-the-value-of-the-de-bruijn-newman-constant @Dugongue
+1313 mo-83550 @Dugongue
+1313 wp-borel-conjecture @Dugongue
+1313 wp-voronoi-diagram @Dugongue
+1313 mo-52552 @Dugongue
+1313 wpc-nakayama-conjecture @Dugongue
+1313 mo-42902 @Dugongue
+1314 wp-zariski-lipman-conjecture @Dugongue
+1314 mo-516513 @Dugongue
+1314 wp-universal-point-sets-of-subquadratic-size-for-planar-graphs @Dugongue
+1314 opg-the-crossing-number-of-the-complete-bipartite-graph @Dugongue
+1314 wp-singular-cardinals-hypothesis @Dugongue
+1314 wp-monomial-conjecture-on-noetherian-local-rings @Dugongue
+1314 opg-textbf-convex-fair-partitions-of-convex-polygons @Dugongue
+1314 wp-do-the-henson-graphs-have-the-finite-model-property @Dugongue
+1314 wp-caratheodory-conjecture @Dugongue
+1314 oeis-a050412 @Dugongue
+1314 opg-jorgensens-conjecture @Dugongue
+1316 mo-50661 @Dugongue
+1316 mo-70391 @Dugongue
+1316 oeis-a194943 @Dugongue
+1316 oeis-a155114 @Dugongue
+1317 oeis-a067992 @Dugongue
+1317 oeis-a053403 @Dugongue
+1317 oeis-a046747 @Dugongue
+1317 oeis-a045917 @Dugongue
+1318 opg-end-devouring-rays @Dugongue
+1318 oeis-a039824 @Dugongue
+1318 oeis-a031926 @Dugongue
+1318 oeis-a030077 @Dugongue
+1320 oeis-a018800 @Dugongue
+1320 oeis-a027619 @Dugongue
+1320 oeis-a016069 @Dugongue
+1320 mo-441001 @Dugongue
+1320 oeis-a023503 @Dugongue
+1320 oeis-a007917 @Dugongue
+1320 oeis-a016742 @Dugongue
+1320 oeis-a046932 @Dugongue
+1320 mo-297054 @Dugongue
+1321 mo-26358 @Dugongue
+1321 oeis-a079296 @Dugongue
+1321 oeis-a006562 @Dugongue
+1321 mo-243771 @Dugongue
+1321 oeis-a077223 @Dugongue
+1321 oeis-a048670 @Dugongue
+1321 mo-1973 @Dugongue
+1321 mo-17313 @Dugongue
+1322 wp-birkhoff @Dugongue
+1322 oeis-a033810 @Dugongue
+1322 oeis-a002070 @Dugongue
+1323 oeis-a008407 @Dugongue
+1323 oeis-a024675 @Dugongue
+1323 oeis-a048161 @Dugongue
+1323 mo-154025 @Dugongue
+1324 oeis-a051699 @Dugongue
+1324 oeis-a002450 @Dugongue
+1324 mo-121010 @Dugongue
+1325 oeis-a007063 @Dugongue
+1326 oeis-a005528 @Dugongue
+1326 oeis-a032594 @Dugongue
+1327 oeis-a002049 @Dugongue
+1328 mo-27861 @Dugongue
+1328 oeis-a065515 @Dugongue
+1328 mo-114646 @Dugongue
+1328 oeis-a038589 @Dugongue
+1328 oeis-a007691 @Dugongue
+1329 opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected @Dugongue
+1329 oeis-a006881 @Dugongue
+1333 oeis-a002981 @Andyi955
+1333 mse-3219050 @Andyi955
+1334 oeis-a086711 @gblacher2
+1335 mse-1803721 @Andyi955
+1335 oeis-a228944 @gblacher2
+1336 oeis-a338272 @yuka30240
+1337 arxiv-2003.02663 @tatashbar
+1337 wp-artin-conjecture-l-functions @biondadave
+1349 wp-do-any-taxicab-5-2-n-exist-for-n-1 @Andyi955
+1351 wp-erdos-mollin-walsh-conjecture @ihateSAS
+1353 wp-de-polignac-s-conjecture @Andyi955
+1353 oeis-a036263 
+1356 wp-does-the-partition-principle-pp-imply-the-axiom-of-choice-ac @my-other-github-account
+1357 wpc-hilbert-13-algebraic @biondadave
+1358 wp-rational-dense-problem @dwilfand-sys
+1359 wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum @biondadave
+1365 oeis-a059850 @rot13maxi
+1365 erdos-167 @Ciphore
+1366 oeis-a090698 @sntntHb
+1366 oeis-a190898 @itsrainingmani
+1367 erdos-475 @Ciphore
+1368 wp-nagata-s-conjecture-on-curves @my-other-github-account
+1368 oeis-a256707 @divmxnd0x
+1369 wpc-barendregt-geuvers-klop @my-other-github-account
+1369 oeis-a247601 @sntntHb
+1370 oeis-a232109 @sntntHb
+1371 wp-existence-of-perfect-cuboids-and-associated-cuboid-conjectures @sntntHb
+1371 oeis-a261354 @divmxnd0x
+1372 arxiv-2411.07234 @my-other-github-account
+1372 oeis-a260753 @divmxnd0x
+1373 oeis-a030469 @inakiabt
+1375 oeis-a259487 @divmxnd0x
+1377 oeis-a319012 @sntntHb
+1377 wp-unique-games-conjecture @my-other-github-account
+1378 oeis-a261295 @divmxnd0x
+1378 oeis-a074777 @sntntHb
+1378 wp-bipartite-graph @sntntHb
+1379 erdos-584 @willperacchio
+1379 wpc-omega-equals-two @chuyeow
+1380 mo-438166 @my-other-github-account
+1380 oeis-a261281 @divmxnd0x
+1380 mo-331192 @my-other-github-account
+1383 oeis-a005282 @majdi19
+1383 oeis-a261382 @divmxnd0x
+1384 oeis-a261339 @divmxnd0x
+1385 oeis-a230243 @sntntHb
+1386 wp-gnrs-conjecture @sntntHb
+1386 oeis-a003277 @majdi19
+1386 oeis-a214498 @sntntHb
+1389 oeis-a270390 @ZedingZhang
+1389 oeis-a261528 @divmxnd0x
+1392 oeis-a054767 @sturdy4days
+1392 oeis-a261541 @divmxnd0x
+1392 opg-pebbling-a-cartesian-product @Dugongue
+1392 oeis-a341659 @ZedingZhang
+1394 mo-281938 @Dugongue
+1394 oeis-a261513 @divmxnd0x
+1395 oeis-a093492 @jared-jasinski
+1397 opg-strange-series @Dugongue
+1497 oeis-a386703 @bcrowther86-eng
+1498 oeis-a306698 @hangumm
+1498 oeis-a384132 @bcrowther86-eng
+1524 mo-47956 
+1526 wp-are-there-infinitely-many-lehmer-pairs @lzvxck
+1528 wp-unfriendly-partition-conjecture @prophetlabs
+1529 wp-torsion-conjecture @menelikbaye-digitalmethod
+1530 wp-perfect-1-factorization-conjecture @prophetlabs
+1531 wp-ehrhart-s-volume-conjecture @prophetlabs
+1533 wp-sister-beiter-conjecture @Drogobo
+1533 wp-conference-graph @prophetlabs
+1534 wp-1-factorization-conjecture @prophetlabs
+1536 oeis-a000041 @ZenimXD
+1537 erdos-371 @mattdorman
+1537 erdos-1150 @mattdorman
+1537 erdos-260 @mattdorman
+1537 wp-chvatal-s-toughness-conjecture @ArjunCodess
+1538 opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture @Hennyrick
+1538 wp-are-there-infinitely-many-woodall-primes @ihateSAS
+1540 wp-are-there-infinitely-many-sexy-primes @ihateSAS
+1547 wp-aec @biondadave
+1548 arxiv-1902.03207 @my-other-github-account
+1548 oeis-a003185 @yuka30240
+1550 mse-2615963 @seanm27lol
+1550 wpc-zeta-5-irrational @OrangeHeadz
+1551 oeis-a000720 @Andyi955
+1555 oeis-a002387 
+1560 erdos-265 @Andyi955
+1574 oeis-a006093 @justusklocke-cloud
+1583 oeis-a382082 @LAPRAI
+1583 oeis-a066049 @LAPRAI
+1588 oeis-a158013 @LAPRAI
+1589 oeis-a182458 @LAPRAI
+1589 oeis-a182457 @LAPRAI
+1589 oeis-a255746 @LAPRAI
+1590 oeis-a003325 @justusklocke-cloud
+1593 oeis-a389525 @divmxnd0x
+1594 oeis-a361904 @LAPRAI
+1594 oeis-a176268 @LAPRAI
+1595 oeis-a389517 @divmxnd0x
+1596 oeis-a301925 @LAPRAI
+1596 oeis-a145824 @LAPRAI
+1596 oeis-a282410 @LAPRAI
+1596 oeis-a371029 
+1597 oeis-a387991 @divmxnd0x
+1598 wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion @grp06
+1598 oeis-a366274 @LAPRAI
+1598 oeis-a073825 
+1598 oeis-a092938 @LAPRAI
+1599 oeis-a330718 @LAPRAI
+1599 oeis-a129811 @sntntHb
+1600 oeis-a067126 @darealpandaboi
+1601 arxiv-1812.05930 @ryansolves
+1602 oeis-a247010 @sntntHb
+1602 oeis-a284760 @LAPRAI
+1602 oeis-a182519 @LAPRAI
+1602 oeis-a234347 @LAPRAI
+1602 oeis-a224962 @LAPRAI
+1603 oeis-a224908 @LAPRAI
+1603 oeis-a257924 @darealpandaboi
+1604 oeis-a206328 @sntntHb
+1604 arxiv-1909.07141 @tatashbar
+1604 oeis-a224748 @LAPRAI
+1604 oeis-a247341 @LAPRAI
+1604 oeis-a254690 @LAPRAI
+1605 oeis-a319248 @darealpandaboi
+1605 oeis-a275815 @physbuzz
+1605 oeis-a387947 @divmxnd0x
+1605 oeis-a292082 @LAPRAI
+1605 oeis-a303691 @LAPRAI
+1606 wp-1-3-2-3-conjecture @grp06
+1606 oeis-a168147 @sntntHb
+1607 oeis-a088508 @sntntHb
+1608 oeis-a103959 @sntntHb
+1608 oeis-a391038 @divmxnd0x
+1608 oeis-a232465 @sntntHb
+1609 oeis-a227899 @sntntHb
+1609 oeis-a228947 @sntntHb
+1609 oeis-a232463 @sntntHb
+1610 oeis-a389789 @divmxnd0x
+1611 oeis-a236464 @darealpandaboi
+1612 oeis-a387043 @divmxnd0x
+1612 mo-62548 @my-other-github-account
+1612 arxiv-2409.19103 @my-other-github-account
+1613 arxiv-2603.15098 @my-other-github-account
+1613 oeis-a392479 @divmxnd0x
+1614 oeis-a274334 @sntntHb
+1616 oeis-a085053 @hiattco
+1618 oeis-a083382 @hiattco
+1618 oeis-a001043 @gblacher2
+1618 erdos-993 @Ciphore
+1619 wp-regularity-of-solutions-of-vlasov-maxwell-equations @my-other-github-account
+1620 oeis-a292422 @ZedingZhang
+1621 oeis-a261361 @divmxnd0x
+1623 oeis-a136863 @niclorusso
+1650 oeis-a259531 @divmxnd0x
+1650 mo-342609 @prasledi
+1651 oeis-a259492 @divmxnd0x
+1653 oeis-a279027 @Mmexicann
+1654 mo-437849 @prasledi
+1655 oeis-a258803 @divmxnd0x
+1655 oeis-a234346 @darealpandaboi
+1655 oeis-a007377 @Mmexicann
+1656 oeis-a006716 @Mmexicann
+1656 oeis-a275675 @sntntHb
+1657 oeis-a260252 @divmxnd0x
+1657 oeis-a199800 @sntntHb
+1657 oeis-a020483 @sntntHb
+1657 wp-do-any-2-5-perfect-numbers-exist @mmiranda2
+1657 oeis-a262731 @darealpandaboi
+1658 oeis-a096303 @MMexicann
+1658 oeis-a243755 @niclorusso
+1659 oeis-a260232 @divmxnd0x
+1660 opg-behzads-conjecture @Dugongue
+1660 wp-are-there-any-wieferich-primes-in-base-47 @ihateSAS
+1660 oeis-a236574 @niclorusso
+1660 erdos-334 @jeonbik
+1660 wp-n-conjecture @Dugongue
+1661 oeis-a084562 @darealpandaboi
+1661 mo-350730 @prasledi
+1662 wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra @Dugongue
+1662 oeis-a383243 @niclorusso
+1663 oeis-a239884 @garrytaulu
+1663 wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques @Dugongue
+1663 oeis-a248054 @sntntHb
+1664 oeis-a217495 @sntntHb
+1665 oeis-a260120 @divmxnd0x
+1665 oeis-a353102 @niclorusso
+1665 oeis-a271983 @darealpandaboi
+1669 oeis-a237517 @sntntHb
+1672 wpc-local-smoothing-conjecture @my-other-github-account
+1672 oeis-a090075 @jared-jasinski
+1672 wpc-vp-vs-vnp @my-other-github-account
+1673 oeis-a294200 @darealpandaboi
+1673 opg-3-colourability-of-arrangements-of-great-circles @lzvxck
+1675 opg-turans-problem-for-hypergraphs @Dugongue
+1679 wp-marshall-hall-s-conjecture @Dugongue
+1679 mo-510668 
+1725 oeis-a258580 @divmxnd0x
+1727 oeis-a261437 @divmxnd0x
+1728 oeis-a260886 @divmxnd0x
+1728 oeis-a260219 @divmxnd0x
+1729 oeis-a260080 @divmxnd0x
+1734 oeis-a257364 @divmxnd0x
+1736 oeis-a260208 @divmxnd0x
+1737 oeis-a260197 @divmxnd0x
+1738 oeis-a257928 @divmxnd0x
+1739 oeis-a257856 @divmxnd0x
+1739 wp-are-there-any-wall-sun-sun-primes @sauronsoul-bit
+1740 oeis-a257663 @divmxnd0x
+1741 oeis-a257926 @divmxnd0x
+1743 oeis-a259764 @divmxnd0x
+1780 wp-bochner-riesz-conjecture 
+1781 oeis-a219037 @mbilenko03
+1781 opg-adams-conjecture @LordMike
+1781 oeis-a114786 @niclorusso
+1782 oeis-a257938 @divmxnd0x
+1783 mo-191889 @gwelb
+1783 oeis-a191363 @mbilenko03
+1783 oeis-a082871 @niclorusso
+1783 oeis-a366029 @mbilenko03
+1783 oeis-a386996 @mbilenko03
+1784 oeis-a114785 @niclorusso
+1784 oeis-a258168 @divmxnd0x
+1784 oeis-a260078 @divmxnd0x
+1785 oeis-a094639 @Dugongue
+1786 oeis-a114784 @niclorusso
+1787 oeis-a004044 @mbilenko03
+1787 oeis-a261625 @divmxnd0x
+1787 oeis-a003459 @mbilenko03
+1787 oeis-a046057 @mbilenko03
+1787 opg-cycle-double-covers-containing-predefined-2-regular-subgraphs @lzvxck
+1787 oeis-a055469 @chmillera-hub
+1788 oeis-a001438 @mbilenko03
+1788 oeis-a064807 @ShoQo
+1788 oeis-a114783 @niclorusso
+1789 oeis-a061357 @ShoQo
+1789 oeis-a109095 @chmillera-hub
+1789 oeis-a067523 @ShoQo
+1789 oeis-a000952 @mbilenko03
+1789 oeis-a260082 @divmxnd0x
+1789 opg-frankls-union-closed-sets-conjecture @Dugongue
+1790 oeis-a053695 @mbilenko03
+1790 oeis-a006794 @mbilenko03
+1790 oeis-a005234 @mbilenko03
+1791 erdos-301 @hermitokatt
+1791 oeis-a373617 @niclorusso
+1791 wp-frankl-conjecture @Dugongue
+1791 oeis-a260140 @divmxnd0x
+1791 opg-3-edge-coloring-conjecture @lzvxck
+1791 oeis-a028870 @ShoQo
+1792 opg-triangle-packing-vs-triangle-edge-transversal @Dugongue
+1792 oeis-a260947 @niclorusso
+1792 opg-chromatic-number-of-random-lifts-of-complete-graphs @lzvxck
+1793 oeis-a000009 @dhairyajangir
+1793 oeis-a260882 @divmxnd0x
+1793 oeis-a067730 @chmillera-hub
+1793 oeis-a373633 @niclorusso
+1793 oeis-a256836 @chmillera-hub
+1793 mo-479419 @Dugongue
+1794 oeis-a260888 @divmxnd0x
+1794 opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded @Dugongue
+1794 oeis-a260929 @divmxnd0x
+1794 mo-476578 @Dugongue
+1794 oeis-a236831 @niclorusso
+1795 mo-268590 @Dugongue
+1795 mo-423115 @tatashbar
+1795 oeis-a260928 @divmxnd0x
+1795 wp-are-there-infinitely-many-lucas-primes @sntntHb
+1797 oeis-a002145 @ShoQo
+1804 mse-1688329 @mgv27
+1833 mo-280192 @mgv27
+1834 oeis-a123487 @niclorusso
+1834 mo-235576 @mgv27
+1834 oeis-a117971 @niclorusso
+1834 mo-366273 @mgv27
+1835 opg-seymours-self-minor-conjecture @lzvxck
+1835 opg-uniquely-hamiltonian-graphs @lzvxck
+1835 mse-1061115 @mgv27
+1835 mse-419004 @mgv27
+1837 opg-goldbergs-conjecture @lzvxck
+1838 oeis-a253257 @divmxnd0x
+1838 oeis-a270928 @niclorusso
+1839 oeis-a110700 @niclorusso
+1839 mo-220902 @LordMike
+1840 opg-forcing-a-k-6-minor @lzvxck
+1840 oeis-a373421 @niclorusso
+1841 oeis-a373444 @niclorusso
+1841 wp-gold-partition-conjecture @LordMike
+1842 mo-300962 
+1842 oeis-a373611 @niclorusso
+1843 oeis-a254629 @divmxnd0x
+1843 oeis-a373615 @niclorusso
+1843 mse-2621776 @mgv27
+1843 opg-seymours-r-graph-conjecture @lzvxck
+1843 mo-316298 @LordMike
+1843 mse-3286093 @mgv27
+1844 mse-3925067 @mgv27
+1844 mse-5100758 @mgv27
+1844 mo-433862 @mgv27
+1845 mse-3369746 @mgv27
+1845 mse-4769164 @mgv27
+1845 oeis-a254631 @divmxnd0x
+1845 mse-4815847 @mgv27
+1846 mse-263131 @mgv27
+1847 mse-3257373 @mgv27
+1847 oeis-a256558 @divmxnd0x
+1847 opg-bouchets-6-flow-conjecture @lzvxck
+1847 oeis-a216944 @niclorusso
+1849 oeis-a071621 @niclorusso
+1849 oeis-a256587 @divmxnd0x
+1849 oeis-a331234 
+1851 oeis-a257109 @divmxnd0x
+1854 oeis-a256855 @divmxnd0x
+1855 wp-apex-graph @sntntHb
+1857 oeis-a257162 @divmxnd0x
+1858 wp-agrawal-s-conjecture @sntntHb
+1859 wp-are-there-infinitely-many-kummer-primes @sntntHb
+1860 oeis-a258140 @divmxnd0x
+1860 oeis-a187757 @niclorusso
+1861 oeis-a000215 @Heart-galaxy
+1861 oeis-a003327 @ShoQo
+1861 oeis-a000330 @Heart-galaxy
+1862 oeis-a260418 @divmxnd0x
+1862 oeis-a187758 @niclorusso
+1862 oeis-a004432 @ShoQo
+1863 wp-are-there-infinitely-many-wagstaff-primes @sntntHb
+1863 oeis-a230252 @niclorusso
+1892 opg-hoand-reed-conjecture @LAPRAI
+1893 oeis-a008848 @niclorusso
+1894 oeis-a064653 @divmxnd0x
+1894 opg-intersecting-two-perfect-matchings @LAPRAI
+1896 opg-non-edges-vs-feedback-edge-sets-in-digraphs @LAPRAI
+1896 oeis-a136967 @niclorusso
+1896 oeis-a064915 @divmxnd0x
+1897 oeis-a208494 @niclorusso
+1897 opg-arc-disjoint-out-branching-and-in-branching @LAPRAI
+1898 opg-antidirected-trees-in-digraphs @LAPRAI
+1898 oeis-a063793 @divmxnd0x
+1899 opg-arc-disjoint-directed-cycles-in-regular-directed-graphs @LAPRAI
+1899 oeis-a055234 @divmxnd0x
+1899 opg-splitting-a-digraph-with-minimum-outdegree-constraints @LAPRAI
+1899 oeis-a216495 @niclorusso
+1899 opg-decomposing-an-even-tournament-in-directed-paths @LAPRAI
+1899 wp-albertson-conjecture @sauronsoul-bit
+1899 opg-monochromatic-reachability-vs-rainbow-triangles @LAPRAI
+1900 opg-oriented-trees-in-n-chromatic-digraphs @LAPRAI
+1900 opg-strong-colorability @LAPRAI
+1900 opg-nearly-spanning-regular-subgraphs @LAPRAI
+1903 oeis-a066065 @divmxnd0x
+1904 oeis-a210642 @niclorusso
+1905 oeis-a255350 @divmxnd0x
+1905 oeis-a137051 @niclorusso
+1906 wp-are-there-infinitely-many-newman-shanks-williams-primes @LordMike
+1906 wp-can-every-integer-be-written-as-a-sum-of-four-perfect-cubes @sauronsoul-bit
+1907 oeis-a036229 @niclorusso
+1909 oeis-a036937 @niclorusso
+1909 oeis-a254573 @divmxnd0x
+1910 oeis-a241504 @niclorusso
+1910 oeis-a254661 @divmxnd0x
+1911 opg-erdos-posa-property-for-long-directed-cycles @LAPRAI
+1912 oeis-a241568 @niclorusso
+1913 oeis-a254668 @divmxnd0x
+1913 oeis-a216217 @niclorusso
+1920 oeis-a056828 @divmxnd0x
+1922 oeis-a005115 @sturdy4days
+1923 oeis-a005479 @niclorusso
+1928 opg-do-any-three-longest-paths-in-a-connected-graph-have-a-vertex-in-common @LAPRAI
+1929 oeis-a059917 @divmxnd0x
+1930 opg-decomposing-k-arc-strong-tournament-into-k-spanning-strong-digraphs @LAPRAI
+1931 oeis-a087714 @niclorusso
+1932 opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament @LAPRAI
+1935 wp-are-there-infinitely-many-palindromic-primes-to-every-base @ihateSAS
+1936 oeis-a070542 @divmxnd0x
+1937 opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2 @LAPRAI
+1937 erdos-1200 @timlantin
+1937 opg-high-girth-low-degree-4-chromatic-graphs @LAPRAI
+1938 erdos-928 @timlantin
+1938 oeis-a071636 @divmxnd0x
+1938 wp-are-there-infinitely-many-safe-and-sophie-germain-primes @ihateSAS
+1938 erdos-529 @timlantin
+1938 mo-273976 @nokiexow
+1939 opg-lovasz-path-removal-conjecture @LAPRAI
+1939 wp-do-any-odd-noncototients-exist @ihateSAS
+1940 wp-are-there-any-pairs-of-relatively-prime-amicable-numbers @ihateSAS
+1941 oeis-a401895 @niclorusso
+1941 oeis-a377224 @niclorusso
+1942 erdos-176 @biondadave
+1942 opg-matchings-extends-to-hamilton-cycles-in-hypercubes @LAPRAI
+1943 wp-are-there-infinitely-many-prime-quadruplets @ihateSAS
+1943 mo-282159 
+1943 opg-kriesells-conjecture @LAPRAI
+1944 wp-does-a-moore-graph-with-girth-5-and-degree-57-exist @ihateSAS
+1944 oeis-a117078 @niclorusso
+1944 oeis-a069837 @divmxnd0x
+1944 oeis-a006318 @caa1982
+1944 wp-are-there-infinitely-many-cousin-primes @ihateSAS
+1944 opg-friendly-partitions @LAPRAI
+1945 wp-are-there-infinitely-many-cluster-primes @ihateSAS
+1945 oeis-a007618 
+1946 mo-242286 @nokiexow
+1946 erdos-460 @YourFriendPollux
+1946 mo-439892 @nokiexow
+1946 oeis-a354072 @niclorusso
+1947 oeis-a070247 @divmxnd0x
+1947 erdos-738 @timlantin
+1947 opg-double-critical-graph-conjecture @LAPRAI
+1947 opg-3-flow-conjecture @biondadave
+1947 oeis-a354074 @niclorusso
+1947 oeis-a000001 @caa1982
+1947 opg-5-flow-conjecture @biondadave
+1948 oeis-a033188 @sturdy4days
+1948 oeis-a029790 @sturdy4days
+1949 opg-hamiltonian-cycles-in-line-graphs @LAPRAI
+1949 oeis-a056851 @divmxnd0x
+1949 erdos-132 @YourFriendPollux
+1949 oeis-a259544 @sturdy4days
+1950 erdos-708 @YourFriendPollux
+1950 opg-chords-of-longest-cycles @LAPRAI
+1950 wp-are-all-mersenne-numbers-of-prime-index-square-free @ihateSAS
+1951 oeis-a249902 @niclorusso
+1951 erdos-689 @YourFriendPollux
+1952 wp-are-there-infinitely-many-giuga-numbers @ihateSAS
+1952 opg-long-directed-cycles-in-digraph-with-minimum-in-and-out-degree @LAPRAI
+1952 oeis-a157200 @sturdy4days
+1953 mo-104415 @LDJAI
+1954 opg-directed-cycle-of-length-twice-the-minimum-outdegree @LAPRAI
+1954 oeis-a072567 @sturdy4days
+1955 erdos-580 @timlantin
+1955 oeis-a236102 @niclorusso
+1958 opg-kneser-poulsen-conjecture @LAPRAI
+1959 oeis-a137996 @niclorusso
+1959 wpc-prouhet-tarry-escott @Andyi955
+1959 oeis-a105403 @divmxnd0x
+1960 opg-57-regular-moore-graph @LAPRAI
+1961 mo-368734 @nokiexow
+1961 mo-485166 @nokiexow
+1962 opg-maceachen-conjecture @Hennyrick
+1966 oeis-a227864 @niclorusso
+1968 opg-caccetta-haggkvist-conjecture @LAPRAI
+1973 opg-subgroup-formed-by-elements-of-order-dividing-n @sturdy4days
+1974 wpc-four-prime-squares @LAPRAI
+1976 oeis-a270706 @sturdy4days
+1979 oeis-a257230 @niclorusso
+1982 wp-algebraically-closed @LAPRAI
+1984 oeis-a257231 @niclorusso
+1985 oeis-a000043 
+1985 oeis-a064591 @divmxnd0x
+1986 wp-are-the-nim-sequences-of-all-finite-octal-games-eventually-periodic @LAPRAI
+1991 oeis-a128666 @divmxnd0x
+1999 mse-1426354 @DomTheDeveloper
+1999 oeis-a070548 @DomTheDeveloper
+2000 oeis-a025064 @DomTheDeveloper
+2001 oeis-a181564 @DomTheDeveloper
+2006 oeis-a123371 @divmxnd0x
+2011 oeis-a242442 @niclorusso
+2013 mo-336569 @gxd12312
+2014 oeis-a224274 @niclorusso
+2016 oeis-a101292 @max-otc
+2021 oeis-a199331 @niclorusso
+2024 oeis-a157409 @niclorusso
+2026 oeis-a060199 @DomTheDeveloper
+2029 oeis-a084746 @divmxnd0x
+2036 wp-are-there-infinitely-many-cullen-primes @timlantin
+2036 oeis-a091182 @Halldon
+2036 oeis-a007053 @Halldon
+2038 oeis-a358616 @SiraTone
+2044 erdos-634 @adammcarter
+2046 opg-2-accessibility-of-primes @dk8827
+2046 opg-4-connected-graphs-are-not-uniquely-hamiltonian @dk8827
+2047 wp-yau-s-conjecture-on-the-first-eigenvalue @jianxiongw
+2047 gillibert-fair-traversal @Gillibert
+2048 oeis-a000166 @dk8827
+2049 wp-birch-and-swinnerton-dyer-conjecture @carterleffen
+4260 README.md @OMA

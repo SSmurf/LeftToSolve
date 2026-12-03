@@ -1,0 +1,40 @@
+oeis-a283964 fix w True a True HOLDS num[-0.749,1.540] -1 | 2 | (3 + Real.sqrt 3) / 2
+oeis-a283967 fix w True a True HOLDS num[-0.492,2.274] -1 | 3 | (7 + Real.sqrt 17) / 4
+oeis-a284506 fix w True a True HOLDS num[-2.841,3.080] -3 | 4 | (3 + Real.sqrt 3) / 2
+oeis-a284654 lim w True a True HOLDS num[-0.935,2.322] -1 | 3 | (3 + Real.sqrt 3) / 2
+oeis-a284657 lim w True a True HOLDS num[-0.968,2.310] -1 | 3 | (3 + Real.sqrt 3) / 2
+oeis-a284675 lim w True a True HOLDS num[2.303,3.303] 2 | 4 | (5 + Real.sqrt 13) / 2
+oeis-a284678 lim w True a True HOLDS num[2.303,3.303] 2 | 4 | (5 + Real.sqrt 13) / 2
+oeis-a284752 fix w True a True HOLDS num[-0.949,2.117] -1 | 3 | (3 + Real.sqrt 3) / 3
+oeis-a284773 fix w True a True HOLDS num[-0.312,1.228] -1 | 2 | (3 + Real.sqrt 3) / 3
+oeis-a284774 fix w True a True HOLDS num[-0.395,1.540] -1 | 2 | 1 + Real.sqrt 3
+oeis-a284852 fix w True a True HOLDS num[-1.201,1.865] -2 | 2 | (3 + Real.sqrt 3) / 3
+oeis-a284894 fix w True a True HOLDS num[2.414,5.812] 2 | 6 | 2 + Real.sqrt 2
+oeis-a284902 fix w True a True HOLDS num[-2.415,2.722] -3 | 3 | (3 + Real.sqrt 3) / 3
+oeis-a284903 fix w True a True HOLDS num[-2.983,5.184] -4 | 6 | 1 + Real.sqrt 3
+oeis-a284930 fix w True a True HOLDS num[1.426,3.406] 1 | 4 | 2 + Real.sqrt 2
+oeis-a284945 fix w True a True HOLDS num[-3.364,2.414] -4 | 3 | 2 + Real.sqrt 2
+oeis-a285032 SKIP r form: 1 + sqrt(1/2)
+oeis-a285035 SKIP r form: 1 + sqrt(1/2)
+oeis-a285082 SKIP r form: (1+sqrt(5))/2, the golden ratio
+oeis-a285085 SKIP r form: (1+sqrt(5))/2, the golden ratio (A001622)
+oeis-a285126 SKIP r form: 1.3903..
+oeis-a285127 SKIP r form: 3.5621..
+oeis-a285129 SKIP r form: 1.3903..
+oeis-a285130 SKIP r form: 3.5621..
+oeis-a285134 SKIP r form: 1 + sqrt(1/3)
+oeis-a285137 SKIP r form: 1 + sqrt(1/3)
+oeis-a285140 lim w True a True FAILS num[-1.261,1.806] -1 | 1 | (3 + Real.sqrt 3) / 3
+oeis-a285143 lim w True a True FAILS num[-1.312,1.755] -1 | 1 | (3 + Real.sqrt 3) / 3
+oeis-a285206 SKIP r form: 1 + sqrt(1/3)
+oeis-a285209 SKIP r form: 1 + sqrt(1/3)
+oeis-a285275 lim w True a True HOLDS num[0.011,5.812] 0 | 6 | 2 + Real.sqrt 2
+oeis-a285278 lim w True a True HOLDS num[0.020,5.801] 0 | 6 | 2 + Real.sqrt 2
+oeis-a285302 SKIP r form: 1 + sqrt(1/3)
+oeis-a285359 fix w True a True HOLDS num[-0.989,0.992] -1 | 1 | 2 + Real.sqrt 2
+oeis-a285419 lim w True a True HOLDS num[-0.307,4.272] -1 | 5 | 2 + Real.sqrt 3
+oeis-a285422 lim w True a True HOLDS num[-0.372,4.184] -1 | 5 | 2 + Real.sqrt 3
+oeis-a285670 fix w True a True HOLDS num[-0.587,1.046] -1 | 4 | (1 + Real.sqrt 17) / 4
+oeis-a287675 fibt w True a True HOLDS num[-0.309,2.000] -1 | 2 | (7 + Real.sqrt 5) / 4
+oeis-a287723 fibt w True a True HOLDS num[-0.309,1.000] -1 | 1 | (7 + Real.sqrt 5) / 4
+oeis-a287726 fibt w True a True HOLDS num[2.000,3.000] 2 | 3 | (7 + Real.sqrt 5) / 2

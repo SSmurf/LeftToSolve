@@ -1,0 +1,1 @@
+Disproof: for every r whose decimal expansion begins 3.5621, the inequality fails at n = 2 (a(2) = 3).

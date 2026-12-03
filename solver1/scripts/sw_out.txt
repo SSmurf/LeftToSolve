@@ -1,0 +1,1 @@
+MERGED mo-227446: mo-227446 OK 1d69b38 mo-227446 check: True accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound 1d69b38 Add proof: mo-227446 

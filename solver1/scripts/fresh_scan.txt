@@ -1,0 +1,260 @@
+oeis-a000531 PRs: 2 
+   37606 open oeis-a000531 thatoneguy006 2026-11-28T17:59:45Z  comments 0
+   28796 closed oeis-a000531 tczyzycki 2026-11-28T12:01:12Z merged comments 0
+oeis-a003285 PRs: 1 
+   15063 closed oeis-a003285 Dugongue 2026-11-28T00:03:02Z merged comments 0
+oeis-a005943 PRs: 2 
+   38475 open oeis-a005943 Aijy0264561 2026-11-28T18:36:54Z  comments 0
+   33931 closed oeis-a005943 Aijy0264561 2026-11-28T15:20:20Z merged comments 0
+oeis-a006255 PRs: 1 
+   15030 closed oeis-a006255 Dugongue 2026-11-28T00:02:14Z merged comments 0
+oeis-a007944 PRs: 1 
+   15100 closed oeis-a007944 Dugongue 2026-11-28T00:04:07Z merged comments 0
+oeis-a026163 PRs: 2 
+   37714 open oeis-a026163 caa1982 2026-11-28T18:04:42Z  comments 0
+   18666 closed oeis-a026163 vivanpoddar 2026-11-28T03:11:57Z merged comments 0
+oeis-a026364 PRs: 1 
+   15812 closed oeis-a026364 Dugongue 2026-11-28T00:22:26Z merged comments 0
+oeis-a027087 PRs: 2 
+   38460 open oeis-a027087 jleguina 2026-11-28T18:36:05Z  comments 0
+   34171 closed oeis-a027087 jleguina 2026-11-28T15:31:06Z merged comments 1
+oeis-a047160 PRs: 1 
+   16826 closed oeis-a047160 cjchaffin 2026-11-28T01:19:43Z merged comments 1
+oeis-a049125 PRs: 1 
+   15598 closed oeis-a049125 Dugongue 2026-11-28T00:17:04Z merged comments 0
+oeis-a054726 PRs: 1 
+   15616 closed oeis-a054726 Dugongue 2026-11-28T00:17:24Z merged comments 0
+oeis-a054978 PRs: 1 
+   34072 closed oeis-a054978 tczyzycki 2026-11-28T15:27:25Z merged comments 0
+oeis-a069429 PRs: 3 
+   21085 open oeis-a069429 Salofe 2026-11-28T05:45:52Z  comments 1
+   38287 open oeis-a069429-p2 Salofe 2026-11-28T18:28:04Z  comments 0
+   15713 closed oeis-a069429 Dugongue 2026-11-28T00:19:44Z merged comments 0
+oeis-a072342 PRs: 1 
+   15427 closed oeis-a072342 Dugongue 2026-11-28T00:12:30Z merged comments 0
+oeis-a072633 PRs: 1 
+   15433 closed oeis-a072633 Dugongue 2026-11-28T00:12:38Z merged comments 0
+oeis-a072849 PRs: 2 
+   36639 open oeis-a072849 bear20252026 2026-11-28T17:10:18Z  comments 0
+   17002 closed oeis-a072849 cjchaffin 2026-11-28T01:30:53Z merged comments 1
+oeis-a073272 PRs: 1 
+   15876 closed oeis-a073272 Dugongue 2026-11-28T00:24:05Z merged comments 0
+oeis-a074943 PRs: 1 
+   15408 closed oeis-a074943 Dugongue 2026-11-28T00:11:57Z merged comments 0
+oeis-a080262 PRs: 1 
+   15504 closed oeis-a080262 Dugongue 2026-11-28T00:14:39Z merged comments 0
+oeis-a083178 PRs: 2 
+   37749 open oeis-a083178 bear20252026 2026-11-28T18:05:40Z  comments 0
+   17377 closed oeis-a083178 esracummings31-blip 2026-11-28T01:54:20Z merged comments 0
+oeis-a087201 PRs: 1 
+   15639 closed oeis-a087201 Dugongue 2026-11-28T00:17:56Z merged comments 0
+oeis-a087318 PRs: 1 
+   15650 closed oeis-a087318 Dugongue 2026-11-28T00:18:12Z merged comments 0
+oeis-a090534 PRs: 1 
+   15898 closed oeis-a090534 Dugongue 2026-11-28T00:24:25Z merged comments 0
+oeis-a096291 PRs: 1 
+   15870 closed oeis-a096291 Dugongue 2026-11-28T00:23:48Z merged comments 0
+oeis-a098700 PRs: 1 
+   15853 closed oeis-a098700 Dugongue 2026-11-28T00:23:23Z merged comments 0
+oeis-a101364 PRs: 1 
+   15938 closed oeis-a101364 Dugongue 2026-11-28T00:25:17Z merged comments 0
+oeis-a102084 PRs: 1 
+   15951 closed oeis-a102084 Dugongue 2026-11-28T00:25:37Z merged comments 0
+oeis-a102237 PRs: 1 
+   34012 closed oeis-a102237 eltociear 2026-11-28T15:24:13Z merged comments 1
+oeis-a103176 PRs: 2 
+   38045 open oeis-a103176 Volkopat 2026-11-28T18:17:06Z  comments 0
+   17338 closed oeis-a103176 Volkopat 2026-11-28T01:52:37Z merged comments 0
+oeis-a103674 PRs: 1 
+   33966 closed oeis-a103674 eltociear 2026-11-28T15:21:46Z merged comments 1
+oeis-a111027 PRs: 1 
+   14593 closed oeis-a111027 keiichisince1986-bot 2026-11-27T23:40:12Z merged comments 0
+oeis-a156216 PRs: 2 
+   37910 open oeis-a156216 Volkopat 2026-11-28T18:12:23Z  comments 0
+   33717 closed oeis-a156216 Volkopat 2026-11-28T15:13:06Z merged comments 1
+oeis-a174171 PRs: 4 
+   38044 open oeis-a174171 caa1982 2026-11-28T18:17:03Z  comments 0
+   38039 open oeis-a174171 ivillar 2026-11-28T18:16:59Z  comments 0
+   34741 open oeis-a174171 Jakeybakeypants 2026-11-28T15:52:26Z  comments 0
+   17165 closed oeis-a174171 ivillar 2026-11-28T01:41:49Z merged comments 0
+oeis-a207969 PRs: 2 
+   38116 open oeis-a207969 Volkopat 2026-11-28T18:20:46Z  comments 0
+   33795 closed oeis-a207969 Volkopat 2026-11-28T15:15:34Z merged comments 1
+oeis-a219774 PRs: 2 
+   37849 open oeis-a219774 marcusbuffett 2026-11-28T18:10:20Z  comments 0
+   33665 closed oeis-a219774 marcusbuffett 2026-11-28T15:11:14Z merged comments 0
+oeis-a223632 PRs: 4 
+   38335 open oeis-a223632 physbuzz 2026-11-28T18:30:14Z  comments 0
+   35701 open oeis-a223632 prathameshnium 2026-11-28T16:29:47Z  comments 1
+   35676 open oeis-a223632 prathameshnium 2026-11-28T16:28:37Z  comments 0
+   33701 closed oeis-a223632 physbuzz 2026-11-28T15:12:29Z merged comments 1
+oeis-a223839 PRs: 2 
+   37773 open oeis-a223839 Genbox 2026-11-28T18:06:52Z  comments 1
+   34267 closed oeis-a223839 marcusbuffett 2026-11-28T15:35:02Z merged comments 1
+oeis-a224142 PRs: 4 
+   38550 open oeis-a224142 physbuzz 2026-11-28T18:40:29Z  comments 0
+   35516 open oeis-a224142 prathameshnium 2026-11-28T16:22:52Z  comments 0
+   35477 open oeis-a224142 prathameshnium 2026-11-28T16:21:36Z  comments 0
+   33797 closed oeis-a224142 physbuzz 2026-11-28T15:15:39Z merged comments 1
+oeis-a224148 PRs: 2 
+   38294 open oeis-a224148 marcusbuffett 2026-11-28T18:28:22Z  comments 0
+   33962 closed oeis-a224148 marcusbuffett 2026-11-28T15:21:30Z merged comments 1
+oeis-a229473 PRs: 2 
+   37644 open oeis-a229473 Volkopat 2026-11-28T18:00:59Z  comments 0
+   33352 closed oeis-a229473 Volkopat 2026-11-28T14:59:43Z merged comments 1
+oeis-a229506 PRs: 2 
+   38492 open oeis-a229506 Volkopat 2026-11-28T18:37:28Z  comments 0
+   34264 closed oeis-a229506 Volkopat 2026-11-28T15:34:50Z merged comments 1
+oeis-a229581 PRs: 3 
+   38441 open oeis-a229581 Volkopat 2026-11-28T18:35:17Z  comments 0
+   38436 open oeis-a229581 caa1982 2026-11-28T18:35:09Z  comments 0
+   34189 closed oeis-a229581 Volkopat 2026-11-28T15:31:55Z merged comments 1
+oeis-a229749 PRs: 2 
+   37660 open oeis-a229749 Volkopat 2026-11-28T18:01:55Z  comments 0
+   33387 closed oeis-a229749 Volkopat 2026-11-28T15:00:47Z merged comments 1
+oeis-a233766 PRs: 2 
+   38154 open oeis-a233766 ppleskov 2026-11-28T18:22:02Z  comments 0
+   33805 closed oeis-a233766 ppleskov 2026-11-28T15:15:50Z merged comments 1
+oeis-a237414 PRs: 1 
+   33530 closed oeis-a237414 chmillera-hub 2026-11-28T15:05:45Z merged comments 1
+oeis-a237666 PRs: 2 
+   38132 open oeis-a237666 KoaOkano 2026-11-28T18:21:24Z  comments 0
+   16869 closed oeis-a237666 KoaOkano 2026-11-28T01:22:41Z merged comments 0
+oeis-a243255 PRs: 3 
+   38040 open oeis-a243255 ivillar 2026-11-28T18:17:00Z  comments 0
+   36525 open oeis-a243255 Jakeybakeypants 2026-11-28T17:04:23Z  comments 1
+   16413 closed oeis-a243255 ivillar 2026-11-28T00:51:31Z merged comments 0
+oeis-a256776 PRs: 2 
+   15386 open oeis-a256776 unserus 2026-11-28T00:11:28Z  comments 1
+   15303 closed oeis-a256776 chmillera-hub 2026-11-28T00:09:26Z merged comments 0
+oeis-a262326 PRs: 2 
+   38353 open oeis-a262326 ceejcake 2026-11-28T18:31:13Z  comments 0
+   16089 closed oeis-a262326 Denyven 2026-11-28T00:33:10Z merged comments 0
+oeis-a269496 PRs: 3 
+   38416 open oeis-a269496 mattdorman 2026-11-28T18:34:06Z  comments 0
+   38412 open oeis-a269496 mattdorman 2026-11-28T18:33:56Z  comments 0
+   22824 closed oeis-a269496 etaubman 2026-11-28T07:41:28Z merged comments 0
+oeis-a271254 PRs: 1 
+   16971 closed oeis-a271254 clementtrecourt 2026-11-28T01:28:53Z merged comments 0
+oeis-a277548 PRs: 2 
+   38150 open oeis-a277548 KoaOkano 2026-11-28T18:21:56Z  comments 0
+   16926 closed oeis-a277548 KoaOkano 2026-11-28T01:25:57Z merged comments 0
+oeis-a278670 PRs: 3 
+   37893 open oeis-a278670 marcusbuffett 2026-11-28T18:11:46Z  comments 0
+   37886 open oeis-a278670 caa1982 2026-11-28T18:11:36Z  comments 0
+   33705 closed oeis-a278670 marcusbuffett 2026-11-28T15:12:35Z merged comments 1
+oeis-a278772 PRs: 3 
+   38476 open oeis-a278772 marcusbuffett 2026-11-28T18:36:56Z  comments 0
+   38471 open oeis-a278772 caa1982 2026-11-28T18:36:49Z  comments 0
+   34245 closed oeis-a278772 marcusbuffett 2026-11-28T15:34:13Z merged comments 1
+oeis-a281748 PRs: 2 
+   38604 open oeis-a281748 ppleskov 2026-11-28T18:43:17Z  comments 0
+   17098 closed oeis-a281748 clementtrecourt 2026-11-28T01:38:05Z merged comments 0
+oeis-a282453 PRs: 2 
+   38246 open oeis-a282453 camronh 2026-11-28T18:26:23Z  comments 0
+   17143 closed oeis-a282453 clementtrecourt 2026-11-28T01:40:43Z merged comments 0
+oeis-a282579 PRs: 2 
+   38595 open oeis-a282579 DevinWatson 2026-11-28T18:42:35Z  comments 0
+   17152 closed oeis-a282579 clementtrecourt 2026-11-28T01:41:07Z merged comments 0
+oeis-a295437 PRs: 2 
+   37614 open oeis-a295437 marcusbuffett 2026-11-28T18:00:06Z  comments 0
+   33311 closed oeis-a295437 marcusbuffett 2026-11-28T14:58:41Z merged comments 1
+oeis-a295458 PRs: 2 
+   37857 open oeis-a295458 marcusbuffett 2026-11-28T18:10:40Z  comments 0
+   33675 closed oeis-a295458 marcusbuffett 2026-11-28T15:11:27Z merged comments 1
+oeis-a306810 PRs: 3 
+   37862 open oeis-a306810 caa1982 2026-11-28T18:10:46Z  comments 0
+   37860 open oeis-a306810 justusklocke-cloud 2026-11-28T18:10:43Z  comments 0
+   16899 closed oeis-a306810 JeremyDevs 2026-11-28T01:24:28Z merged comments 0
+oeis-a310143 PRs: 2 
+   38272 open oeis-a310143 jleguina 2026-11-28T18:27:27Z  comments 0
+   33942 closed oeis-a310143 jleguina 2026-11-28T15:20:39Z merged comments 1
+oeis-a310185 PRs: 2 
+   38527 open oeis-a310185 jleguina 2026-11-28T18:38:58Z  comments 0
+   34266 closed oeis-a310185 jleguina 2026-11-28T15:35:02Z merged comments 1
+oeis-a310215 PRs: 2 
+   38006 open oeis-a310215 jleguina 2026-11-28T18:15:54Z  comments 0
+   33729 closed oeis-a310215 jleguina 2026-11-28T15:13:35Z merged comments 1
+oeis-a310389 PRs: 2 
+   38363 open oeis-a310389 jleguina 2026-11-28T18:31:47Z  comments 0
+   34004 closed oeis-a310389 jleguina 2026-11-28T15:23:58Z merged comments 1
+oeis-a310440 PRs: 2 
+   38376 open oeis-a310440 marcusbuffett 2026-11-28T18:32:21Z  comments 0
+   34090 closed oeis-a310440 marcusbuffett 2026-11-28T15:28:07Z merged comments 1
+oeis-a310458 PRs: 2 
+   37844 open oeis-a310458 marcusbuffett 2026-11-28T18:10:00Z  comments 0
+   33640 closed oeis-a310458 marcusbuffett 2026-11-28T15:10:19Z merged comments 1
+oeis-a310518 PRs: 2 
+   38114 open oeis-a310518 jleguina 2026-11-28T18:20:32Z  comments 0
+   33789 closed oeis-a310518 jleguina 2026-11-28T15:15:23Z merged comments 0
+oeis-a310683 PRs: 2 
+   38548 open oeis-a310683 jleguina 2026-11-28T18:40:14Z  comments 0
+   34278 closed oeis-a310683 jleguina 2026-11-28T15:35:30Z merged comments 1
+oeis-a310704 PRs: 2 
+   38014 open oeis-a310704 jleguina 2026-11-28T18:16:09Z  comments 0
+   33741 closed oeis-a310704 jleguina 2026-11-28T15:14:03Z merged comments 1
+oeis-a311508 PRs: 2 
+   38316 open oeis-a311508 jleguina 2026-11-28T18:29:13Z  comments 0
+   33963 closed oeis-a311508 jleguina 2026-11-28T15:21:35Z merged comments 1
+oeis-a312006 PRs: 2 
+   38556 open oeis-a312006 jleguina 2026-11-28T18:40:48Z  comments 0
+   34331 closed oeis-a312006 jleguina 2026-11-28T15:37:15Z merged comments 1
+oeis-a312411 PRs: 2 
+   38176 open oeis-a312411 jleguina 2026-11-28T18:23:00Z  comments 0
+   33817 closed oeis-a312411 jleguina 2026-11-28T15:16:17Z merged comments 1
+oeis-a312486 PRs: 2 
+   38348 open oeis-a312486 jleguina 2026-11-28T18:31:00Z  comments 0
+   33986 closed oeis-a312486 jleguina 2026-11-28T15:22:46Z merged comments 1
+oeis-a312549 PRs: 2 
+   38189 open oeis-a312549 marcusbuffett 2026-11-28T18:23:26Z  comments 0
+   33872 closed oeis-a312549 marcusbuffett 2026-11-28T15:18:07Z merged comments 1
+oeis-a313764 PRs: 2 
+   38264 open oeis-a313764 jleguina 2026-11-28T18:27:12Z  comments 0
+   33929 closed oeis-a313764 jleguina 2026-11-28T15:20:17Z merged comments 1
+oeis-a313836 PRs: 2 
+   37724 open oeis-a313836 jleguina 2026-11-28T18:04:59Z  comments 0
+   33456 closed oeis-a313836 jleguina 2026-11-28T15:03:04Z merged comments 1
+oeis-a313962 PRs: 2 
+   38220 open oeis-a313962 jleguina 2026-11-28T18:25:15Z  comments 0
+   33878 closed oeis-a313962 jleguina 2026-11-28T15:18:24Z merged comments 0
+oeis-a314259 PRs: 1 
+   33920 closed oeis-a314259 jleguina 2026-11-28T15:19:54Z merged comments 0
+oeis-a315693 PRs: 2 
+   38217 open oeis-a315693 jleguina 2026-11-28T18:25:00Z  comments 0
+   33866 closed oeis-a315693 jleguina 2026-11-28T15:17:57Z merged comments 1
+oeis-a315801 PRs: 2 
+   38356 open oeis-a315801 jleguina 2026-11-28T18:31:27Z  comments 0
+   33998 closed oeis-a315801 jleguina 2026-11-28T15:23:32Z merged comments 1
+oeis-a324615 PRs: 2 
+   37608 open oeis-a324615 Volkopat 2026-11-28T17:59:48Z  comments 0
+   22220 closed oeis-a324615 Volkopat 2026-11-28T07:08:09Z merged comments 0
+oeis-a343950 PRs: 1 
+   33439 closed oeis-a343950 keiichisince1986-bot 2026-11-28T15:02:28Z merged comments 1
+oeis-a347943 PRs: 1 
+   34055 closed oeis-a347943 eltociear 2026-11-28T15:26:28Z merged comments 1
+oeis-a349890 PRs: 2 
+   34139 closed oeis-a349890 avivorly 2026-11-28T15:30:28Z merged comments 0
+   34129 closed oeis-a349890 avivorly 2026-11-28T15:30:08Z merged comments 1
+oeis-a351495 PRs: 2 
+   38679 open oeis-a351495 npnelson 2026-11-28T18:47:13Z  comments 0
+   33507 closed statement: oeis-a351495 MistyDay86 2026-11-28T15:05:06Z merged comments 1
+oeis-a357291 PRs: 1 
+   34135 closed oeis-a357291 MacChan1203 2026-11-28T15:30:19Z merged comments 1
+oeis-a357558 PRs: 1 
+   14514 closed oeis-a357558 Jakeybakeypants 2026-11-27T23:35:26Z merged comments 1
+oeis-a366048 PRs: 1 
+   33549 closed oeis-a366048 keiichisince1986-bot 2026-11-28T15:06:25Z merged comments 1
+oeis-a386829 PRs: 5 
+   37786 open oeis-a386829 Solfanbtc 2026-11-28T18:07:18Z  comments 0
+   36345 open oeis-a386829 Salofe 2026-11-28T16:57:13Z  comments 0
+   35217 open oeis-a386829 vivanpoddar 2026-11-28T16:11:41Z  comments 0
+   37779 open oeis-a386829-p2 Salofe 2026-11-28T18:07:06Z  comments 0
+   15977 closed oeis-a386829 Sai-yr 2026-11-28T00:26:49Z merged comments 0
+oeis-a390795 PRs: 1 
+   33564 closed oeis-a390795 gblacher2 2026-11-28T15:06:54Z merged comments 1
+oeis-a394059 PRs: 1 
+   15905 closed oeis-a394059 luciusacarr 2026-11-28T00:24:34Z merged comments 0
+oeis-a396795 PRs: 2 
+   37927 open oeis-a396795 Volkopat 2026-11-28T18:13:01Z  comments 0
+   16173 closed oeis-a396795 Volkopat 2026-11-28T00:37:20Z merged comments 0
+DONE

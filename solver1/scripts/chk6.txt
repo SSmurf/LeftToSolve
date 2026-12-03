@@ -1,0 +1,7 @@
+a284746 accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound | axioms: None
+a285413 accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound | axioms: None
+a285428 accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound | axioms: None
+a285429 accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound | axioms: None
+a284015 accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound | axioms: None
+a285374 accepted kernel accepted; axioms within propext, Classical.choice, Quot.sound | axioms: None
+DONE
